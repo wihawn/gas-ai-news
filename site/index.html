@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Gas and AI news</title>
+<meta name="claude:search" content="A daily news page for someone at a gas company. It collects links to the day's natural gas and AI stories, each labeled gas, AI or both with a short reason, and puts stories where AI meets the gas industry first. A person filters by label, region and topic, searches and looks at what was set aside. A Llama 3.2 agent fills it.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#15140f);--ink:light-dark(#14130f,#f5f1e3);--soft:light-dark(#5b584c,#b5b09c);--line:light-dark(#dedaca,#3a382d);--pipe:light-dark(#ffc800,#e0ae00);--on:#14130f;--flame:light-dark(#0b4fd0,#8db4ff);--panel:light-dark(#fff6d1,#26231a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+.in{max-width:1120px;margin:0 auto;padding:0 20px}
+header{padding:28px 0 20px}
+.top{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:end;justify-content:space-between}
+h1{font-size:clamp(32px,6vw,50px);line-height:1.03;font-weight:800;margin:0;letter-spacing:-.02em}
+header p{margin:8px 0 0;color:var(--soft);max-width:62ch}
+button,select,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+.btn{min-height:44px;padding:0 18px;border:2px solid var(--ink);background:var(--ink);color:var(--bg);font-weight:700;border-radius:4px}
+.btn.plain{background:none;color:var(--ink)}
+.btn:disabled{opacity:.55;cursor:default}
+:focus-visible{outline:3px solid var(--flame);outline-offset:2px}
+[hidden]{display:none!important}
+.pipe{background:var(--pipe);color:var(--on);border-block:3px solid var(--on)}
+.pipe .in{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));padding:0}
+.pipe button{border:0;border-right:6px double var(--on);background:none;color:var(--on);padding:12px 14px;min-height:82px;text-align:left;font-weight:700;line-height:1.15}
+.pipe button:first-child{border-left:6px double var(--on)}
+.pipe b{display:block;font-size:30px;font-weight:800;line-height:1.05;font-variant-numeric:tabular-nums}
+.pipe button[aria-pressed=true]{background:var(--on);color:#ffc800}
+.pipe button:focus-visible{outline-color:#0b4fd0;outline-offset:-5px}
+.tools{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:10px;padding:18px 0 4px}
+.tools label{font-size:13px;color:var(--soft);display:block}
+.tools input,.tools select{width:100%;min-height:44px;font-size:16px;padding:8px 10px;border:1.5px solid var(--soft);border-radius:4px;background:var(--bg);margin-top:3px}
+section{padding:26px 0 6px}
+h2{font-size:24px;line-height:1.15;font-weight:800;margin:0 0 4px;padding-bottom:8px;border-bottom:3px solid var(--ink)}
+h2 small{font-size:16px;font-weight:500;color:var(--soft)}
+ul{list-style:none;margin:0;padding:0}
+#list ul:not(.aside){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px}
+li{border-bottom:1px solid var(--line);padding:16px 0}
+h3{font-size:18px;line-height:1.28;font-weight:700;margin:0}
+.big h3{font-size:22px;line-height:1.2}
+a{color:inherit;text-decoration-thickness:1.5px;text-underline-offset:3px;text-decoration-color:var(--soft)}
+a:hover{color:var(--flame);text-decoration-color:currentColor}
+.why{margin:6px 0 8px;max-width:62ch}
+.meta{margin:0;font-size:14px;color:var(--soft);display:flex;flex-wrap:wrap;gap:3px 14px;align-items:center}
+.tag{padding:1px 8px;border-radius:3px;background:var(--pipe);color:var(--on)}
+.ai .tag{background:var(--flame);color:var(--bg)}
+.both .tag{background:linear-gradient(90deg,#ffc800 50%,#8db4ff 50%);color:#14130f}
+.note,.empty{color:var(--soft);margin:8px 0 0;max-width:68ch}
+.aside a{font-weight:500}.aside li{padding:11px 0}.aside .meta{margin-top:3px}
+.run{background:var(--panel);padding:16px 18px;margin:0 0 20px;border-radius:4px}
+.run p{margin:0 0 8px}progress{width:100%;height:14px;accent-color:#0b4fd0}
+footer{border-top:3px solid var(--ink);margin:34px 0 50px;padding-top:12px;color:var(--soft);font-size:15px}footer p{margin:0;max-width:68ch}
+@media(max-width:760px){#list ul:not(.aside){grid-template-columns:minmax(0,1fr)}.tools{grid-template-columns:repeat(2,minmax(0,1fr))}.tools .wide{grid-column:1/-1}
+.pipe .in{grid-template-columns:repeat(6,minmax(0,1fr))}.pipe button{grid-column:span 2;min-height:68px;padding:9px 11px;border-width:0 3px 0 0!important;border-style:solid!important;border-color:var(--on)}.pipe button:nth-child(n+4){grid-column:span 3;border-top-width:3px!important}.pipe button:nth-child(3),.pipe button:nth-child(5){border-right-width:0!important}.pipe b{font-size:25px}}
+</style></head><body>
+<header class="in"><div class="top"><div><h1>Gas and AI news</h1><p id="status" role="status">Loading the latest stories…</p></div>
+<button class="btn" id="run" hidden>Run the agent now</button></div></header>
+<div class="in"><div class="run" id="runbox" hidden aria-live="polite"><p id="runmsg"></p><progress id="bar" max="1" value="0"></progress></div></div>
+<nav class="pipe" aria-label="Label"><div class="in" id="kinds">
+<button data-kind="all" aria-pressed="true"><b>0</b>All stories</button><button data-kind="both" aria-pressed="false"><b>0</b>AI and gas</button><button data-kind="gas" aria-pressed="false"><b>0</b>Gas</button><button data-kind="ai" aria-pressed="false"><b>0</b>AI</button><button data-kind="aside" aria-pressed="false"><b>0</b>Set aside</button>
+</div></nav>
+<main class="in">
+<div class="tools"><label class="wide">Search<input id="q" type="search" placeholder="Company, place or word"></label><label class="wide">Day<select id="day"></select></label><label>Region<select id="region"><option value="">All regions</option></select></label><label>Topic<select id="topic"><option value="">All topics</option></select></label></div>
+<div id="list"></div>
+<footer><p id="how">News runs use Llama 3.2, a free model that runs on your own computer or on GitHub. Topics, feeds and guidance are in settings.json.</p></footer>
+</main>
+<script src="view.js"></script><script src="app.js"></script>
+</body></html>

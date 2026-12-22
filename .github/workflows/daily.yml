@@ -1,0 +1,62 @@
+# Runs the agent on GitHub's free machines for public repositories, then updates the web page.
+# Llama 3.2 runs inside the job through Ollama, so there is no API key and no model bill.
+name: Daily news
+on:
+  schedule:
+    - cron: "30 1 * * *"      # 7:00 AM in India. GitHub can start late when it is busy.
+  workflow_dispatch: {}        # the "Run workflow" button
+permissions:
+  contents: write
+concurrency: { group: news, cancel-in-progress: false }
+jobs:
+  news:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    outputs: { private: "${{ steps.repo.outputs.private }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Test the code
+        run: python3 tests/test_agent.py && node tests/page.mjs
+      - name: Keep the model between runs
+        uses: actions/cache@v4
+        with: { path: ~/models, key: llama3.2-v1 }
+      - name: Start Llama 3.2
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          sudo systemctl stop ollama || true
+          mkdir -p ~/models
+          OLLAMA_MODELS=$HOME/models nohup ollama serve > /tmp/ollama.log 2>&1 &
+          for i in $(seq 30); do curl -fs http://127.0.0.1:11434/api/version && break; sleep 1; done
+          ollama pull llama3.2
+      - name: Check the model and every feed
+        run: python3 agent.py check
+      - name: Collect and sort the news
+        run: python3 -u agent.py run
+      - name: Save the day
+        run: |
+          git config user.name "news-agent"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          touch seen.json
+          git add site/data seen.json
+          git diff --cached --quiet || (git commit -m "News for $(TZ=Asia/Kolkata date +%F)" && git pull --rebase && git push)
+      - uses: actions/upload-artifact@v4
+        with: { name: site, path: site }
+      - id: repo
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: echo "private=$(gh api repos/$GITHUB_REPOSITORY -q .private)" >> "$GITHUB_OUTPUT"
+  page:
+    needs: news
+    if: needs.news.outputs.private == 'false'      # GitHub's free plan has web pages for public repositories only
+    runs-on: ubuntu-latest
+    permissions: { pages: write, id-token: write }
+    environment: { name: github-pages, url: "${{ steps.page.outputs.page_url }}" }
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { name: site, path: site }
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: site }
+      - id: page
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,22 @@
+{
+  "model": "llama3.2",
+  "timeZone": "Asia/Kolkata",
+  "windowHours": 48,
+  "maxStories": 120,
+  "maxArticlesOpened": 40,
+  "reader": "someone working at a gas company who wants the day's gas news, and above all what AI is doing to the gas industry",
+  "extra": "",
+  "feeds": [
+    {"name": "Natural Gas Intelligence", "url": "https://naturalgasintel.com/feed/"},
+    {"name": "LNG Prime", "url": "https://lngprime.com/feed/"},
+    {"name": "Offshore Energy", "trade": true, "url": "https://www.offshore-energy.biz/feed/"},
+    {"name": "Pipeline & Gas Journal", "trade": true, "url": "https://pgjonline.com/rss"},
+    {"name": "World Oil", "trade": true, "url": "https://www.worldoil.com/rss?feed=news"},
+    {"name": "OilPrice.com", "url": "https://oilprice.com/rss/main"},
+    {"name": "Rigzone", "trade": true, "url": "https://www.rigzone.com/news/rss/rigzone_latest.aspx"},
+    {"name": "Business Standard", "url": "https://www.business-standard.com/rss/industry-217.rss"},
+    {"name": "Utility Dive", "url": "https://www.utilitydive.com/feeds/news/"},
+    {"name": "Data Center Dynamics", "url": "https://www.datacenterdynamics.com/en/rss/"},
+    {"name": "TechCrunch AI", "url": "https://techcrunch.com/category/artificial-intelligence/feed/"}
+  ]
+}
