@@ -15,15 +15,16 @@ There is no API key and no bill for the model. Llama 3.2 is a free download that
 
 ## Run it every day for free on GitHub
 
-`.github/workflows/daily.yml` runs the agent at 7 AM India time and updates the web page. To run it now, open **Actions > Daily news > Run workflow**. GitHub's standard machines are free for public repositories, and the page needs **Settings > Pages > Source** set to **GitHub Actions** once.
+`.github/workflows/daily.yml` runs the agent at about 7 AM India time and updates the web page. To run it now, open **Actions > Daily news > Run workflow**. GitHub's standard machines are free for public repositories, and the page needs **Settings > Pages > Source** set to **GitHub Actions** once.
 
 ## How a run works
 
 | Step | What happens |
 |---|---|
 | Collect | Reads 11 feeds, keeps the last 48 hours, drops repeats. Follows each site's robots.txt. |
-| First look | Llama 3.2 judges the headline and feed text |
-| Second look | If the wording disagrees with Llama, or a trade paper's story looks unrelated, the agent opens the article and asks again |
+| First look | Llama 3.2 judges the headline and feed text. General feeds skip stories with no gas, energy or AI word. |
+| Second look | Where the wording disagrees with Llama, the agent opens the article and asks Llama one yes-or-no question |
+| Place and topic | Read from the names in the story, with Llama's answer as the fallback |
 | Guard | A reason that contains a number the story does not have is replaced by the story's own first line |
 | Save | `site/data/<day>.json`, including what was set aside and why |
 
@@ -39,5 +40,6 @@ There is no API key and no bill for the model. Llama 3.2 is a free download that
 
 - Llama 3.2 cannot search the web, so the page only sees what the feeds carry.
 - It is a small model and makes more labeling mistakes than a large one. Read the **Set aside** tab in the first few days.
+- Natural Gas Intelligence and Offshore Energy turn GitHub's machines away, so a run there goes without them.
 - India is thin: many Indian news sites block automated reading. Business Standard's industry feed is included.
 - The stories for 22 December 2026 were labeled by Claude, before the move to Llama.

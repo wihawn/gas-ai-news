@@ -28,11 +28,12 @@ TOPICS = ["LNG", "Prices and storage", "Pipelines and networks", "Production", "
 REGIONS = ["India", "Asia-Pacific", "Middle East", "Europe", "Africa", "Americas", "Global"]
 ANGLES = ["AI as a gas customer", "AI as a tool", "AI as a risk", "AI industry"]
 # Words used only to double-check Llama, never to decide alone.
-GAS_WORDS = re.compile(r"\b(natural gas|lng|fsru|flng|cng|png|biogas|biomethane|gas[- ](fired|field|fields|pipeline|pipelines|plant|plants|price|prices|futures|storage|supply|supplies|demand|grid|network|terminal|turbine|turbines|engine|engines|project|projects|production|producer|exports?|imports?|deal|development|assets?|distribution|utility|utilities|power|well|wells|flow|company|regulator|compression|trading|connections?)|liquefaction|regasification|feedgas|pipeline gas|oil and gas|ttf|henry hub|gail|petronet|pngrb|gazprom)\b", re.I)
+GAS_WORDS = re.compile(r"\b(natural gas|lng|fsru|flng|cng|png|biogas|biomethane|gas[- ](fired|field|fields|pipeline|pipelines|plant|plants|price|prices|futures|storage|supply|supplies|demand|grid|network|terminal|turbine|turbines|engine|engines|generators?|project|projects|production|producer|exports?|imports?|deal|development|assets?|distribution|utility|utilities|power|well|wells|flow|company|regulator|compression|trading|connections?)|liquefaction|regasification|feedgas|pipeline gas|oil and gas|ttf|henry hub|gail|petronet|pngrb|gazprom)\b", re.I)
 AI_WORDS = re.compile(r"\b(a\.?i\.?|artificial intelligence|machine learning|generative|chatbots?|llms?|data[- ]?cent(er|re)s?|openai|anthropic|nvidia|chatgpt|copilot|agentic)\b", re.I)
 
 ANY_GAS = re.compile(r"(?<!oil and )(?<!oil & )(?<!oil-and-)\b(gas|lng|cng|hydrogen|methane|biomethane)\b", re.I)
-ENERGY_WORDS = re.compile(r"\b(power|energy|electric\w*|grid|utility|utilities|discoms?|nuclear|turbines?|fuel|emissions?|carbon|cyber\w*|megawatts?|gigawatts?|\d+ ?[mg]w)\b", re.I)
+ENERGY_WORDS = re.compile(r"\b(power|energy|electric\w*|grid|utility|utilities|discoms?|nuclear|turbines?|generators?|fuel|emissions?|carbon|cyber\w*|megawatts?|gigawatts?|\d+ ?[mg]w)\b", re.I)
+OIL_HEAD = re.compile(r"\b(oil|brent|crude|wti|opec)\b", re.I)
 ADVERT = re.compile(r"^sponsored\b|/(whitepapers|marketwatch|sponsored|webinars)/", re.I)
 # Llama 3.2 is unreliable on places and topics, so names in the story decide first and its answer is the fallback.
 PLACES = {
@@ -293,6 +294,14 @@ def subject(c, fallback):
     return fallback if fallback in TOPICS else "Companies and deals"
 
 
+def angle(v, c):
+    if not v["ai"]:
+        return ""
+    if v["gas"] and re.search(r"data[- ]?cent(er|re)s?|gas[- ]fired|turbine|generator|power plant|campus", f"{c['title']} {c['note']}", re.I):
+        return "AI as a gas customer"
+    return v["angle"] if v.get("angle") in ANGLES and (v["gas"] or v["angle"] != "AI as a gas customer") else "AI industry"
+
+
 YESNO = {"type": "object", "properties": {"quote": {"type": "string"}, "answer": {"type": "string", "enum": ["yes", "no"]}}, "required": ["quote", "answer"]}
 QUESTIONS = {"gas": "Is natural gas or LNG a main subject of this story, or does the story say that gas will supply, fuel or be cut for something? Oil, ethane, gasoline and rig counts alone are not natural gas.",
              "ai": "Is artificial intelligence, or a data center, a main subject of this story?"}
@@ -327,6 +336,8 @@ def judge(c, budget):
         else:
             said[k] = ask_one(k, c)
         c["second"] = True
+    if OIL_HEAD.search(c["title"]) and not ANY_GAS.search(head):
+        said["gas"] = False                                # an oil story that mentions gas only further down
     v.update(said)
     if v["ai"] and not v["gas"]:
         v["useful"] = not ADVERT.search(c["title"]) and not ADVERT.search(c["url"]) and bool(ENERGY_WORDS.search(head))
@@ -376,7 +387,7 @@ def run(say=lambda **k: print(k.get("text", ""), flush=True)):
         try:
             home = urlsplit(f["url"]).hostname
             if not allowed(f["url"], home):
-                raise ValueError("the site does not allow automated reading")
+                raise ValueError("the site turned this computer away")
             items = read_feed(f, fetch(f["url"], home))
             if not items:
                 raise ValueError("no stories in the feed")
@@ -421,7 +432,7 @@ def run(say=lambda **k: print(k.get("text", ""), flush=True)):
         if not v["gas"] and v.get("useful") is not True:
             put(c, "AI news with no clear bearing on a gas company."); continue
         stories.append({"id": sha256(key(c["url"]).encode()).hexdigest()[:16], "url": c["url"], "title": c["title"], "source": c["source"], "published": c["published"],
-            "dateFrom": c["dateFrom"], "day": today, "gas": v["gas"], "ai": v["ai"], "angle": v["angle"] if v["ai"] and v.get("angle") in ANGLES else ("AI industry" if v["ai"] else ""),
+            "dateFrom": c["dateFrom"], "day": today, "gas": v["gas"], "ai": v["ai"], "angle": angle(v, c),
             "topic": subject(c, v.get("topic")), "region": place(c, v.get("region")),
             "importance": v["importance"] if v.get("importance") in (1, 2, 3) else 1, "why": grounded(v.get("why"), c),
             "basis": "article" if c.get("text") else "feed" if c["note"] else "headline", "run": stamp})
@@ -497,7 +508,7 @@ def main():
             try:
                 home = urlsplit(f["url"]).hostname
                 items = read_feed(f, fetch(f["url"], home)) if allowed(f["url"], home) else None
-                print(f"{f['name']}: " + ("the site does not allow it" if items is None else f"{len(items)} stories, newest {max((i['published'] for i in items), default='') or 'undated'}"))
+                print(f"{f['name']}: " + ("the site turned this computer away" if items is None else f"{len(items)} stories, newest {max((i['published'] for i in items), default='') or 'undated'}"))
             except Exception as e:
                 print(f"{f['name']}: failed ({plain(str(e), 120)})")
     else:

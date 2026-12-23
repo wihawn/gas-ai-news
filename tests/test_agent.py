@@ -68,6 +68,7 @@ assert got["Gas plant approved for AI campus in Texas"]["ai"] and "999" not in g
 assert got["Undated LNG terminal news"]["published"] == today and got["Private LNG page"]["published"] == ""
 assert "Same event" in aside["Texas approves gas plant for new AI campus"] and "Not about" in aside["Solar park opens"] and "AI news" in aside["New chatbot sings songs"]
 assert got["Power firm buys land for AI data center"]["gas"] and got["Power firm buys land for AI data center"]["topic"] == "Power and data centers" and "Crude exports to Asia climb" in aside
+assert A.angle({"ai": True, "gas": True, "angle": "AI as a risk"}, {"title": "DataOne fined for gas generators at data center", "note": ""}) == "AI as a gas customer" and A.GAS_WORDS.search("fine for operating gas generators")
 assert got["LNG imports rise in India"]["region"] == "India" and got["Gas plant approved for AI campus in Texas"]["region"] == "Americas" and got["Quiet deal at Barossa"]["region"] == "Asia-Pacific"
 assert "Old LNG story" not in {**got, **aside} and "Undated old gas field news" not in {**got, **aside}
 assert "https://a.com/private/x" not in opened                                       # the site's own rules are followed
