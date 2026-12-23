@@ -14,7 +14,7 @@
     {"name": "World Oil", "trade": true, "url": "https://www.worldoil.com/rss?feed=news"},
     {"name": "OilPrice.com", "url": "https://oilprice.com/rss/main"},
     {"name": "Rigzone", "trade": true, "url": "https://www.rigzone.com/news/rss/rigzone_latest.aspx"},
-    {"name": "Business Standard", "url": "https://www.business-standard.com/rss/industry-217.rss"},
+    {"name": "Business Standard", "general": true, "url": "https://www.business-standard.com/rss/industry-217.rss"},
     {"name": "Utility Dive", "url": "https://www.utilitydive.com/feeds/news/"},
     {"name": "Data Center Dynamics", "url": "https://www.datacenterdynamics.com/en/rss/"},
     {"name": "TechCrunch AI", "url": "https://techcrunch.com/category/artificial-intelligence/feed/"}

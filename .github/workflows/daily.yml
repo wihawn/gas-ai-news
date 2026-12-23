@@ -3,7 +3,7 @@
 name: Daily news
 on:
   schedule:
-    - cron: "30 1 * * *"      # 7:00 AM in India. GitHub can start late when it is busy.
+    - cron: "17 1 * * *"      # 6:47 AM in India. GitHub can start late when it is busy.
   workflow_dispatch: {}        # the "Run workflow" button
 permissions:
   contents: write
@@ -43,6 +43,8 @@ jobs:
           git diff --cached --quiet || (git commit -m "News for $(TZ=Asia/Kolkata date +%F)" && git pull --rebase && git push)
       - uses: actions/upload-artifact@v4
         with: { name: site, path: site }
+      - uses: actions/upload-artifact@v4
+        with: { name: inputs, path: work, retention-days: 3 }
       - id: repo
         env: { GH_TOKEN: "${{ github.token }}" }
         run: echo "private=$(gh api repos/$GITHUB_REPOSITORY -q .private)" >> "$GITHUB_OUTPUT"
