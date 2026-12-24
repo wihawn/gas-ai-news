@@ -1,9 +1,9 @@
 // The page: loads each day's stories from data/, filters them, and starts a Llama 3.2 run when agent.py is serving it.
 {
-  const V = NewsView, $ = (id) => document.getElementById(id), KINDS = [...$("kinds").children], WEEK = "week";
+  const V = NewsView, $ = (id) => document.getElementById(id), KINDS = [...$("kinds").children, $("aside")], WEEK = "week";
   const TOPICS = ["LNG", "Prices and storage", "Pipelines and networks", "Production", "Power and data centers", "Policy and safety", "Companies and deals", "Technology"];
   const REGIONS = ["India", "Asia-Pacific", "Middle East", "Europe", "Africa", "Americas", "Global"];
-  const st = { kind: "all", region: "", topic: "", q: "", day: "", days: [], runs: [], stories: [], week: [] };
+  const st = { kind: "all", region: "", topic: "", q: "", india: globalThis.location?.hash === "#india", day: "", days: [], runs: [], stories: [], week: [] };
   const fill = (el, vals, first) => { el.innerHTML = `<option value="">${first}</option>` + vals.map((v) => `<option>${V.esc(v)}</option>`).join(""); };
   fill($("region"), REGIONS, "All regions"); fill($("topic"), TOPICS, "All topics");
   const get = async (u) => { const r = await fetch(u, { cache: "no-store" }); if (!r.ok) throw new Error(r.status); return r.json(); };
@@ -15,17 +15,19 @@
   const aside = () => { const on = new Set(st.stories.map((s) => s.url)); return once(st.runs.flatMap((r) => r.aside || [])).filter((a) => !on.has(a.url)); };
 
   function draw() {
-    const away = aside(), n = { ...V.counts(st.stories), both: st.week.length, aside: away.length };
-    for (const b of KINDS) { b.firstChild.textContent = n[b.dataset.kind]; b.setAttribute("aria-pressed", String(b.dataset.kind === st.kind)); }
+    const away = aside(), home = st.india ? V.india : () => true, n = { ...V.counts(st.stories.filter(home)), both: st.week.filter(home).length, aside: away.length };
+    for (const b of KINDS) { b.querySelector("b").textContent = n[b.dataset.kind]; b.setAttribute("aria-pressed", String(b.dataset.kind === st.kind)); }
+    $("india").setAttribute("aria-pressed", String(st.india)); $("india").querySelector("b").textContent = (st.kind === "both" ? st.week : V.filter(st.stories, { kind: st.kind === "aside" ? "all" : st.kind })).filter(V.india).length;
+    for (const k of ["region", "topic"]) $(k).className = st[k] ? "set" : "";
     $("list").innerHTML = st.kind === "aside" ? V.aside(away, st) : V.stories(st.kind === "both" ? st.week : st.stories, st, st.week);
   }
   function head() {
     const out = aside().length, n = V.counts(st.stories), r = st.runs[0]; if (!r) return;
-    $("sticks").innerHTML = V.sticks(st.stories, out);
-    $("sticks").setAttribute("aria-label", `One match for every story read: ${n.gas} gas, ${n.both} where AI meets gas, ${n.ai} AI and power, ${out} set aside.`);
-    $("status").textContent = st.day === WEEK ? `The last seven days. ${n.all} stories worth your time, out of ${n.all + out} read.` : `${V.niceDay(st.day)}. ${n.all} stories worth your time, out of ${n.all + out} read.`;
+    $("matches").innerHTML = V.matches(st.stories);
+    $("matches").setAttribute("aria-label", `${n.all} stories: ${n.gas} gas, ${n.both} where AI meets gas, ${n.ai} AI and power.`);
+    $("status").textContent = `${st.day === WEEK ? "The last seven days" : V.niceDay(st.day)}. ${n.all} stories picked from ${n.all + out}.`;
     const lost = (r.failed || []).map((x) => x.split(":")[0]);
-    $("how").textContent = `Last sorted ${V.niceDay(r.day, { day: "numeric", month: "long" })} at ${clock(r.at)}, India time, by ${r.by}${r.feeds ? `, from ${r.feeds - lost.length} news feeds` : ""}.${lost.length ? ` Could not read ${lost.join(", ")}.` : ""}${r.unread ? ` ${r.unread} stories were left for the next run.` : ""}`;
+    $("how").textContent = `Last sorted ${V.niceDay(r.day, { day: "numeric", month: "long" })} at ${clock(r.at)}, India time${r.feeds ? `, from ${r.feeds - lost.length} news feeds` : ""}.${lost.length ? ` Could not read ${lost.join(", ")}.` : ""}${r.unread ? ` ${r.unread} stories were left for the next run.` : ""}`;
   }
   async function openDay(day) {
     try {
@@ -45,7 +47,9 @@
   }
   const again = () => { document.body.classList.remove("first"); draw(); };
   $("kinds").onclick = (e) => { const b = e.target.closest("button"); if (b) { st.kind = b.dataset.kind; again(); } };
-  $("list").onclick = (e) => { const b = e.target.closest("[data-all]"); if (b) { st.kind = b.dataset.all; again(); $("kinds").scrollIntoView({ block: "start" }); } };
+  $("aside").onclick = () => { st.kind = st.kind === "aside" ? "all" : "aside"; again(); globalThis.scrollTo?.(0, 0); };
+  $("india").onclick = () => { st.india = !st.india; if (st.kind === "aside") st.kind = "all"; globalThis.history?.replaceState(null, "", st.india ? "#india" : "./"); again(); };
+  $("list").onclick = (e) => { const b = e.target.closest("[data-all]"); if (b) { st.kind = b.dataset.all; again(); globalThis.scrollTo?.(0, 0); } };
   $("q").oninput = (e) => { st.q = e.target.value; again(); };
   $("region").onchange = (e) => { st.region = e.target.value; again(); };
   $("topic").onchange = (e) => { st.topic = e.target.value; again(); };

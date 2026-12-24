@@ -1,42 +1,33 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Gas and AI news</title>
-<meta name="description" content="The day's natural gas and AI news in one place, sorted each morning by a free model.">
+<meta name="description" content="The day's natural gas news, and what AI is doing to the industry. Sorted every morning.">
+<meta property="og:title" content="Gas and AI news"><meta property="og:description" content="The day's natural gas news, and what AI is doing to the industry."><meta property="og:type" content="website">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#c4201a">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23c4201a'/%3E%3Cpath d='M16 3c5 6 8 10 8 15a8 8 0 0 1-16 0c0-5 5-8 8-15z' fill='%23ffc629'/%3E%3Cpath d='M16 14c2 3 4 4 4 7a4 4 0 0 1-8 0c0-3 3-4 4-7z' fill='%231d3fd1'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#b81d18">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23b81d18'/%3E%3Cpath d='M16 4c5 6 8 10 8 15a8 8 0 0 1-16 0c0-5 5-8 8-15z' fill='%23ffc629'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,300..800&family=Shrikhand&display=swap">
 <link rel="stylesheet" href="style.css">
 </head><body class="first">
-<header class="label">
-  <div class="rays" aria-hidden="true"></div>
-  <div class="frame">
-    <div class="words"><h1><span>Gas</span> <i>and</i> <span>AI</span> <span>news</span></h1><p id="status" role="status">Loading the latest stories…</p></div>
-    <svg class="match" viewBox="0 0 300 300" aria-hidden="true">
-      <g class="traces" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M150 34V8M96 48 82 24M204 48l14-24M58 88 32 74M242 88l26-14M46 140H12M254 140h34M62 190l-22 12v26M238 190l22 12v26"/></g>
-      <g class="nodes" fill="currentColor"><circle cx="150" cy="8" r="7"/><circle cx="82" cy="24" r="6"/><circle cx="218" cy="24" r="6"/><circle cx="32" cy="74" r="6"/><circle cx="268" cy="74" r="6"/><circle cx="12" cy="140" r="7"/><circle cx="288" cy="140" r="7"/><circle cx="40" cy="230" r="6"/><circle cx="260" cy="230" r="6"/></g>
-      <g class="stick"><rect x="141" y="176" width="18" height="124" fill="#f6d9a4"/><rect x="153" y="176" width="6" height="124" fill="#cf9f5a"/><ellipse cx="150" cy="180" rx="17" ry="22" fill="#14233f"/></g>
-      <g class="flame"><path d="M152 44c10 34 56 60 56 106 0 34-26 58-58 58s-58-24-58-58c0-26 16-40 26-58 4 12 8 18 16 22 0-26 4-48 18-70z" fill="#ffc629"/><path d="M151 104c6 20 32 34 32 60 0 22-15 36-33 36s-33-14-33-36c0-24 26-32 34-60z" fill="#ff7a1a"/><path d="M150 146c4 12 17 18 17 33 0 12-8 20-17 20s-17-8-17-20c0-14 13-20 17-33z" fill="#1d3fd1"/></g>
-    </svg>
+<header><div class="in">
+  <div><h1>Gas and AI news</h1><p id="status" role="status">Loading the latest stories…</p></div>
+  <div class="matches" id="matches" role="img" aria-label=""></div>
+</div></header>
+<div class="bar"><div class="in">
+  <nav id="kinds" aria-label="Which stories to show"><button data-kind="all" aria-pressed="true">All <b></b></button><button data-kind="both" aria-pressed="false">AI meets gas <b></b></button><button data-kind="gas" aria-pressed="false">Gas <b></b></button><button data-kind="ai" aria-pressed="false">AI and power <b></b></button></nav>
+  <button id="india" class="india" aria-pressed="false">India <b></b></button>
+  <div class="tools">
+    <select id="day" aria-label="Day"></select>
+    <select id="topic" aria-label="Topic"></select>
+    <select id="region" aria-label="Region"></select>
+    <input id="q" type="search" placeholder="Search" aria-label="Search">
   </div>
-</header>
-<nav class="tray" aria-label="Which stories to show"><div class="in">
-  <div class="sticks" id="sticks" role="img" aria-label=""></div>
-  <div class="kinds" id="kinds"><button data-kind="all" aria-pressed="true"><b>0</b>All stories</button><button data-kind="both" aria-pressed="false"><b>0</b>AI meets gas, 7 days</button><button data-kind="gas" aria-pressed="false"><b>0</b>Gas</button><button data-kind="ai" aria-pressed="false"><b>0</b>AI and power</button><button data-kind="aside" aria-pressed="false"><b>0</b>Set aside</button></div>
-</div></nav>
-<div class="striker" aria-hidden="true"></div>
+</div></div>
 <main class="in">
 <div class="run" id="runbox" hidden aria-live="polite"><p id="runmsg"></p><progress id="bar" max="1" value="0"></progress></div>
-<div class="tools">
-  <label>Day<select id="day"></select></label>
-  <label>Region<select id="region"></select></label>
-  <label>Topic<select id="topic"></select></label>
-  <label>Search<input id="q" type="search" placeholder="Company or place"></label>
-  <button class="btn" id="run" hidden>Run the agent now</button>
-</div>
 <div id="list"></div>
-<footer><p id="how"></p><p>Llama 3.2, a free model, reads and labels every story. Its one-line notes can be wrong, so open the story before you rely on one. <a href="https://github.com/wihawn/gas-ai-news">How it works and how to change it</a></p></footer>
+<footer><p id="how"></p><p>Llama 3.2, a free model, reads and labels every story, and its notes can be wrong. Each match at the top is one of the day's stories, and the lit ones are where AI meets gas.</p>
+<p><button id="aside" data-kind="aside">See what was left out <b></b></button> <a href="https://github.com/wihawn/gas-ai-news">How it works</a> <button id="run" hidden>Run the agent now</button></p></footer>
 </main>
 <script src="view.js"></script><script src="app.js"></script>
 </body></html>
