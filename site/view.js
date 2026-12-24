@@ -19,17 +19,17 @@
   const link = (s, text = s.title) => safe(s.url) ? `<a href="${safe(s.url)}" target="_blank" rel="noopener noreferrer">${esc(text)}</a>` : esc(text);
   const short = (d) => niceDay(d, { day: "numeric", month: "short" });
 
-  // Source and date, then what AI changes where the story is about both. Notes show only on the stories at the top.
+  // Source and date. Notes show only on the stories at the top.
   function meta(s, o = {}) {
     const also = o.note === false ? "" : (s.also || []).slice(0, 3).map((a) => link(a, paper(a.source))).join(", ");
-    return `<p class="meta">${esc(paper(s.source))}${s.published ? `, ${short(s.published)}` : ""}${s.effect ? ` <span class="fx">${esc(s.effect[0].toUpperCase() + s.effect.slice(1))}</span>` : ""}${also ? `<br>More on this: ${also}` : ""}</p>`;
+    return `<p class="meta">${esc(paper(s.source))}${s.published ? `, ${short(s.published)}` : ""}${also ? `<br>More on this: ${also}` : ""}</p>`;
   }
   const inside = (s, o = {}) => `<h3>${link(s)}</h3>${o.note !== false && s.why && !same(s.why, s.title) ? `<p class="why">${esc(s.why)}</p>` : ""}${meta(s, o)}`;
   const item = (s, o) => `<li class="${kind(s)}">${inside(s, o)}</li>`;
   function box(title, list, o = {}) {
     if (!list.length) return "";
     const max = o.max ?? 5, cut = list.length > max + 1 ? max : list.length, li = (l) => `<ul>${l.map((s) => item(s, o)).join("")}</ul>`;
-    return `<section class="box rise" style="--n:${n++}"><h2>${esc(title)}<small>${list.length}</small></h2>${li(list.slice(0, cut))}${cut < list.length ? `<details><summary>${list.length - cut} more</summary>${li(list.slice(cut))}</details>` : ""}</section>`;
+    return `<section class="box rise" style="--n:${n++}"><h2>${esc(title)} <small>${list.length}</small></h2>${li(list.slice(0, cut))}${cut < list.length ? `<details><summary>${list.length - cut} more</summary>${li(list.slice(cut))}</details>` : ""}</section>`;
   }
   const byTopic = (list, o) => [...new Set(list.map((s) => s.topic))].map((t) => [t, list.filter((s) => s.topic === t)]).sort((a, b) => b[1].length - a[1].length).map(([t, x]) => box(t, x, o)).join("");
 

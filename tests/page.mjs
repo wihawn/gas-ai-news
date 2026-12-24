@@ -3,14 +3,14 @@ import assert from "node:assert"; import fs from "node:fs"; import "../site/view
 const V = NewsView, S = (o) => ({ url: "https://a.com/" + o.title, source: "A", published: "2026-12-24", day: "2026-12-24", gas: true, ai: false, angle: "", topic: "LNG", region: "Europe", importance: 2, why: "Because.", ...o });
 const list = [S({ title: "One", rank: 9 }), S({ title: "Two", rank: 8, region: "India" }), S({ title: "Three" }), S({ title: "Four" }), S({ title: "Five" }), S({ title: "Six", region: "India", rank: 0 }), S({ title: "Seven", topic: "Production" }), S({ title: "Chip", gas: false, ai: true }),
   S({ title: "Bad <img src=x onerror=1>", url: "javascript:alert(1)", also: [{ source: "<b>B</b>", url: "https://b.com/1", title: "x" }] })];
-const old = S({ title: "Yesterday both", ai: true, day: "2026-12-23", effect: "more gas demand" }), all = { kind: "all", region: "", topic: "", q: "" };
+const old = S({ title: "Yesterday both", ai: true, day: "2026-12-23" }), all = { kind: "all", region: "", topic: "", q: "" };
 const html = V.stories(list, all, [old]);
-assert.match(html, /class="lead[^>]*><h3><a[^>]*>One</); assert.match(html, /Where AI meets gas[\s\S]*Yesterday both[\s\S]*More gas demand/);
+assert.match(html, /class="lead[^>]*><h3><a[^>]*>One</); assert.match(html, /Where AI meets gas[\s\S]*Yesterday both/);
 assert(!html.includes("<img") && !html.includes("javascript:") && !html.includes("<b>B</b>"), "text from the web stays text");
 for (const s of [...list, old]) assert.equal(html.split(`<h3>${s.url.startsWith("https") ? `<a href="${V.esc(s.url)}" target="_blank" rel="noopener noreferrer">` : ""}${V.esc(s.title)}`).length, 2, `${s.title} shows once`);
 assert.match(V.stories(list, { ...all, kind: "ai" }), /Chip/); assert.doesNotMatch(V.stories(list, { ...all, region: "India" }), /Seven/); assert.match(V.stories(list, { ...all, q: "zzz" }), /No stories match/);
 for (const k of ["both", "gas", "ai"]) for (const s of [...list, old].filter((s) => V.kind(s) === k)) assert(V.stories([...list, old], { ...all, kind: k }).includes(V.esc(s.title)), `${s.title} under ${k}`);
-assert.match(html, /<h2>India<small>1</);
+assert.match(html, /<h2>India <small>1</);
 const ind = V.stories([...list, S({ title: "Shell sells unit to India's Aditya Birla" })], { ...all, india: true });
 assert(ind.includes(">Two<") && ind.includes(">Six<") && ind.includes("Aditya Birla") && !ind.includes(">One<"), "the India filter keeps stories in or about India");
 assert.match(V.stories([list[0]], { ...all, india: true }), /No stories about India/); assert.equal(V.matches(list).split("<i ").length - 1, 9);

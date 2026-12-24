@@ -26,7 +26,6 @@ There is no API key and no bill for the model. Llama 3.2 is a free download that
 | First look | Llama 3.2 judges the headline and feed text. |
 | Second look | Where the wording disagrees with Llama, and for every AI story, the agent opens the article and asks Llama one yes-or-no question. |
 | Another fuel | A story that names no gas in its headline and speaks more of oil, solar or water than of gas is left out. |
-| Effect | For AI stories, Llama picks what changes for the gas industry from a short list, or "unclear". |
 | One event, one entry | Reports whose headlines share two names or figures are joined, with links to the others. With one shared name, Llama decides. |
 | Order | `rank()` adds plain points: AI and gas together 3, India 2, big moves in price, supply or rules 2, a billion or more 1, each further report 1. Ship orders and similar small news lose 3. |
 | Guard | A note with a number that the story does not have is replaced by the story's own first line. |
