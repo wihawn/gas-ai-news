@@ -59,12 +59,12 @@ h2:before{content:"";position:absolute;left:0;top:-1px;width:58px;height:4px;bac
 
 .front{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,356px);padding-top:26px;align-items:stretch}
 .front>div{padding-right:32px;border-right:1px solid var(--line)}
-.front.one{grid-template-columns:minmax(0,900px)}.front.one>div{border:0;padding:0}
+.front.one{grid-template-columns:minmax(0,1fr)}.front.one>div{border:0;padding:0}
 .next{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
 .next li{padding:18px 22px 24px;border-top:1px solid var(--line);border-left:1px solid var(--line)}
 .next li:nth-child(3n+1){padding-left:0;border-left:0}.next li:nth-child(3n){padding-right:0}
 .next .why{font-size:16px}
-.week{margin-left:32px;background:var(--tint);padding:0 20px 18px}
+.week{align-self:start;margin-left:32px;background:var(--tint);padding:0 20px 18px}
 .week h2{margin:0 -20px;padding:14px 20px 4px;border-top:0;color:var(--claret)}.week h2:before{top:0;width:100%;background:var(--claret)}
 .week ul{list-style:none;margin:0;padding:0}
 .week li{padding:14px 0 16px}.week li+li{border-top:1px solid #dcc3ae}
