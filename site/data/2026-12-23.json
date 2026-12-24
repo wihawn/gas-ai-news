@@ -6,7 +6,7 @@
    "by": "Llama 3.2",
    "model": "llama3.2",
    "read": 130,
-   "kept": 22,
+   "kept": 18,
    "aside": [
     {
      "title": "Mt K Kapital, Japan's Marubeni to set up $450 mn India housing fund",
@@ -763,6 +763,34 @@
      "source": "Data Center Dynamics",
      "published": "2026-12-21",
      "why": "Not about gas or AI."
+    },
+    {
+     "title": "Norway’s Oil Production Plunges Nearly 9% as Europe Heads Into Peak Winter",
+     "url": "https://oilprice.com/Energy/Crude-Oil/Norways-Oil-Production-Plunges-Nearly-9-as-Europe-Heads-Into-Peak-Winter.html",
+     "source": "OilPrice.com",
+     "published": "2026-12-22",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Brent Surges to $94 in Pre-Christmas Rally",
+     "url": "https://oilprice.com/Energy/Crude-Oil/Brent-Surges-to-94-in-Pre-Christmas-Rally.html",
+     "source": "OilPrice.com",
+     "published": "2026-12-22",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+     "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+     "source": "TechCrunch AI",
+     "published": "2026-12-22",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "China Becomes Even More Dependent on USA Ethane",
+     "url": "https://www.rigzone.com/news/wire/china_becomes_even_more_dependent_on_usa_ethane-21-dec-2026-185363-article/",
+     "source": "Rigzone",
+     "published": "2026-12-21",
+     "why": "No mention of gas or AI."
     }
    ],
    "failed": [
@@ -789,42 +817,6 @@
    "importance": 2,
    "why": "Nigeria approves $2.5 billion floating LNG project to reduce gas flaring and increase LNG exports.",
    "basis": "feed",
-   "run": "20261223102648"
-  },
-  {
-   "id": "90962d6ac4630840",
-   "url": "https://oilprice.com/Energy/Crude-Oil/Norways-Oil-Production-Plunges-Nearly-9-as-Europe-Heads-Into-Peak-Winter.html",
-   "title": "Norway’s Oil Production Plunges Nearly 9% as Europe Heads Into Peak Winter",
-   "source": "OilPrice.com",
-   "published": "2026-12-22",
-   "dateFrom": "feed",
-   "day": "2026-12-23",
-   "gas": true,
-   "ai": false,
-   "angle": "",
-   "topic": "Production",
-   "region": "Europe",
-   "importance": 1,
-   "why": "Norway's crude oil output declined 9% year-on-year in November, falling short of forecasts.",
-   "basis": "article",
-   "run": "20261223102648"
-  },
-  {
-   "id": "c49e4678f5a7a620",
-   "url": "https://oilprice.com/Energy/Crude-Oil/Brent-Surges-to-94-in-Pre-Christmas-Rally.html",
-   "title": "Brent Surges to $94 in Pre-Christmas Rally",
-   "source": "OilPrice.com",
-   "published": "2026-12-22",
-   "dateFrom": "feed",
-   "day": "2026-12-23",
-   "gas": true,
-   "ai": false,
-   "angle": "",
-   "topic": "Policy and safety",
-   "region": "Americas",
-   "importance": 1,
-   "why": "Oil prices surged to $94 due to escalating Middle East tensions, threatening a global oil supply crisis.",
-   "basis": "article",
    "run": "20261223102648"
   },
   {
@@ -882,24 +874,6 @@
    "run": "20261223102648"
   },
   {
-   "id": "21a44cb53c1e6371",
-   "url": "https://www.worldoil.com/news/2026/12/22/bw-offshore-agrees-to-raise-stake-in-bw-opal-fpso-owner-to-75/",
-   "title": "BW Offshore agrees to raise stake in BW Opal FPSO owner to 75%",
-   "source": "World Oil",
-   "published": "2026-12-22",
-   "dateFrom": "feed",
-   "day": "2026-12-23",
-   "gas": true,
-   "ai": false,
-   "angle": "",
-   "topic": "Production",
-   "region": "Asia-Pacific",
-   "importance": 2,
-   "why": "BW Offshore buys 24% stake in FPSO owner for $86.75m, increasing stake to 75%.",
-   "basis": "feed",
-   "run": "20261223102648"
-  },
-  {
    "id": "0c30bb32c82e7cae",
    "url": "https://www.rigzone.com/news/totalenergies_bolsters_us_lng_foothold_with_new_nextdecade_deal-21-dec-2026-185362-article/",
    "title": "TotalEnergies Bolsters US LNG Foothold with New NextDecade Deal",
@@ -933,24 +907,6 @@
    "importance": 2,
    "why": "Mubadala Energy develops 2 Tcf of gas in place through FPSO, with first gas targeted for 2029.",
    "basis": "feed",
-   "run": "20261223102648"
-  },
-  {
-   "id": "50429541818ce86a",
-   "url": "https://pgjonline.com/news/2026/december/520-mile-desert-southwest-pipeline-public-comment-period-on-energy-transfer-project-closes-jan-4",
-   "title": "520-mile Desert Southwest Pipeline: Public comment period on Energy Transfer project closes Jan. 4",
-   "source": "Pipeline & Gas Journal",
-   "published": "2026-12-22",
-   "dateFrom": "page",
-   "day": "2026-12-23",
-   "gas": true,
-   "ai": false,
-   "angle": "",
-   "topic": "Pipelines and networks",
-   "region": "Americas",
-   "importance": 2,
-   "why": "The 520-mile Desert Southwest Pipeline project's public comment period closes on Jan. 4, with supporters citing energy demand and a local group raising water concerns.",
-   "basis": "article",
    "run": "20261223102648"
   },
   {
@@ -1005,24 +961,6 @@
    "importance": 2,
    "why": "UTM takes FID on Nigeria's first FLNG project, marking a significant milestone in the country's LNG development.",
    "basis": "feed",
-   "run": "20261223102648"
-  },
-  {
-   "id": "88bf63d7ac93840d",
-   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-   "source": "TechCrunch AI",
-   "published": "2026-12-22",
-   "dateFrom": "feed",
-   "day": "2026-12-23",
-   "gas": false,
-   "ai": true,
-   "angle": "AI as a tool",
-   "topic": "Technology",
-   "region": "Global",
-   "importance": 2,
-   "why": "OpenAI releases new cybersecurity model to help defenders patch systems more quickly",
-   "basis": "article",
    "run": "20261223102648"
   },
   {
@@ -1098,24 +1036,6 @@
    "run": "20261223102648"
   },
   {
-   "id": "0f9553391d135a71",
-   "url": "https://www.rigzone.com/news/wire/china_becomes_even_more_dependent_on_usa_ethane-21-dec-2026-185363-article/",
-   "title": "China Becomes Even More Dependent on USA Ethane",
-   "source": "Rigzone",
-   "published": "2026-12-21",
-   "dateFrom": "feed",
-   "day": "2026-12-23",
-   "gas": true,
-   "ai": false,
-   "angle": "",
-   "topic": "LNG",
-   "region": "Americas",
-   "importance": 2,
-   "why": "Chinese imports of U.S. ethane surged this year due to war-related disruptions to Middle East shipments.",
-   "basis": "article",
-   "run": "20261223102648"
-  },
-  {
    "id": "2118b37a04ec88e8",
    "url": "https://www.datacenterdynamics.com/en/news/dataone-hit-with-2m-fine-for-operating-gas-generators-at-vineland-new-jersey-data-center-without-a-permit/",
    "title": "DataOne hit with $2m fine for operating gas generators at Vineland, New Jersey, data center without a permit",
@@ -1127,7 +1047,7 @@
    "ai": true,
    "angle": "AI as a gas customer",
    "topic": "Power and data centers",
-   "region": "Europe",
+   "region": "Americas",
    "importance": 2,
    "why": "DataOne fined $2m for operating gas generators without permit at Vineland data center, posing safety risk.",
    "basis": "article",
@@ -1167,6 +1087,42 @@
    "importance": 2,
    "why": "US nuclear capacity is set to expand by 1GW through uprates driven by data center demand, a larger expansion may occur.",
    "basis": "feed",
+   "run": "20261223102648"
+  },
+  {
+   "id": "21a44cb53c1e6371",
+   "url": "https://www.worldoil.com/news/2026/12/22/bw-offshore-agrees-to-raise-stake-in-bw-opal-fpso-owner-to-75/",
+   "title": "BW Offshore agrees to raise stake in BW Opal FPSO owner to 75%",
+   "source": "World Oil",
+   "published": "2026-12-22",
+   "dateFrom": "feed",
+   "day": "2026-12-23",
+   "gas": true,
+   "ai": false,
+   "angle": "",
+   "topic": "Production",
+   "region": "Asia-Pacific",
+   "importance": 2,
+   "why": "BW Offshore buys 24% stake in FPSO owner for $86.75m, increasing stake to 75%.",
+   "basis": "feed",
+   "run": "20261223102648"
+  },
+  {
+   "id": "50429541818ce86a",
+   "url": "https://pgjonline.com/news/2026/december/520-mile-desert-southwest-pipeline-public-comment-period-on-energy-transfer-project-closes-jan-4",
+   "title": "520-mile Desert Southwest Pipeline: Public comment period on Energy Transfer project closes Jan. 4",
+   "source": "Pipeline & Gas Journal",
+   "published": "2026-12-22",
+   "dateFrom": "page",
+   "day": "2026-12-23",
+   "gas": true,
+   "ai": false,
+   "angle": "",
+   "topic": "Pipelines and networks",
+   "region": "Americas",
+   "importance": 2,
+   "why": "The 520-mile Desert Southwest Pipeline project's public comment period closes on Jan. 4, with supporters citing energy demand and a local group raising water concerns.",
+   "basis": "article",
    "run": "20261223102648"
   }
  ]

@@ -74,6 +74,7 @@ h3 a:visited{color:var(--soft)}
 .front .box{margin:30px 0 0}.front .box ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0 28px}
 .why{margin:7px 0 7px;max-width:60ch}
 .meta{margin:0;font-size:15px;line-height:1.4;color:var(--soft);font-stretch:90%}
+.meta span{white-space:nowrap}
 .meta span+span:before{content:"";display:inline-block;width:5px;height:5px;margin:0 8px .18em;border-radius:50%;background:var(--line)}
 .meta b{color:var(--ink);font-weight:650}
 .meta .fx{color:var(--blue);font-weight:650}
@@ -121,7 +122,7 @@ footer{border-top:3px solid var(--ink);margin:14px 0 48px;padding-top:14px;color
 .first .rise{animation:rise .6s calc(1.1s + var(--n,0)*80ms) cubic-bezier(.2,.8,.2,1) both}@keyframes rise{from{transform:translateY(26px);opacity:0}}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-@media(max-width:900px){.front{grid-template-columns:minmax(0,1fr)}.tools{grid-template-columns:1fr 1fr}.btn{grid-column:1/-1}}
+@media(max-width:900px){.front{grid-template-columns:minmax(0,1fr)}.front>div{display:contents}.lead{order:1}.week{order:2}.next{order:3;margin-top:4px}.front .box{order:4;margin:0}.tools{grid-template-columns:1fr 1fr}.btn{grid-column:1/-1}}
 @media(max-width:620px){
 .frame{grid-template-columns:minmax(0,1fr) 96px;padding:24px 20px;gap:6px;border-radius:20px}#status{grid-column:1/-1}.match{align-self:start;grid-area:1/2}.rays{left:calc(100% - 78px);top:92px}
 .words{display:contents}h1{font-size:clamp(50px,17vw,76px)}

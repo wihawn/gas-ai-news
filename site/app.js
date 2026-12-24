@@ -38,7 +38,7 @@
     try {
       st.days = (await get("data/index.json")).filter((d) => /^\d{4}-\d\d-\d\d$/.test(d)); cache.clear();
       if (!st.days.length) { $("status").textContent = "No stories yet. Run the agent to collect today's news."; return; }
-      $("day").innerHTML = st.days.map((d) => `<option value="${d}">${V.esc(V.niceDay(d))}</option>`).join("") + `<option value="${WEEK}">Last seven days</option>`;
+      $("day").innerHTML = st.days.map((d) => `<option value="${d}">${V.esc(V.niceDay(d, { weekday: "short", day: "numeric", month: "short" }))}</option>`).join("") + `<option value="${WEEK}">Last 7 days</option>`;
       await openDay(st.days[0]);
       setTimeout(() => document.body.classList.remove("first"), 5000);          // the opening animation plays once
     } catch { $("status").textContent = "No stories yet. Run the agent to collect today's news."; }
