@@ -3,7 +3,8 @@
 name: Daily news
 on:
   schedule:
-    - cron: "17 1 * * *"      # 6:47 AM in India. GitHub can start late when it is busy.
+    - cron: "41 20 * * *"     # 2:11 AM in India. GitHub can start hours late, and this still makes breakfast.
+    - cron: "17 1 * * *"      # 6:47 AM in India. A shorter second look that adds only what is new.
   workflow_dispatch:           # the "Run workflow" button
     inputs:
       again: { type: boolean, default: false, description: "Forget today's stories and sort the day afresh" }

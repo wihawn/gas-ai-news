@@ -565,7 +565,7 @@ def run(say=lambda **k: print(k.get("text", ""), flush=True)):
     recent = [x for f in sorted(DATA.glob("20??-??-??.json"))[-3:] for x in load(f, {}).get("stories", [])]
     kept = []
     for s in sorted(stories, key=rank, reverse=True):         # one entry for each event, with the other reports linked under it
-        old = next((x for x in recent if same_event(s["title"], x["title"]) or (x["day"] != today and twins(s, x, budget))), None)
+        old = next((x for x in recent if same_event(s["title"], x["title"]) or twins(s, x, budget)), None)
         if old:
             put(s, f'Already on the page: "{old["title"]}".'); continue
         twin = next((x for x in kept if twins(s, x, budget)), None)
