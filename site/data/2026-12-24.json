@@ -6,7 +6,7 @@
    "by": "Llama 3.2",
    "model": "llama3.2",
    "read": 526,
-   "kept": 55,
+   "kept": 57,
    "aside": [
     {
      "title": "Puravankara launches housing project in Bengaluru, targets ₹800 cr revenue",
@@ -3290,20 +3290,6 @@
      "source": "Oil & Gas Journal",
      "published": "2026-12-23",
      "why": "Already on the page: \"UTM takes FID on Nigeria’s first FLNG project\"."
-    },
-    {
-     "title": "European Gas Set for Longest Run of Weekly Declines Since 2023",
-     "url": "https://www.energyconnects.com/news/utilities/2026/december/european-gas-set-for-longest-run-of-weekly-declines-since-2023/",
-     "source": "Energy Connects",
-     "published": "2026-12-24",
-     "why": "Already on the page: \"FERC approves natural gas pipeline set to power Oracle's 2.5GW Project Jupiter data center in New Mexico\"."
-    },
-    {
-     "title": "Charif Souki in Lake Charles LNG move",
-     "url": "https://lngprime.com/americas/charif-souki-in-lake-charles-lng-move/202157/",
-     "source": "LNG Prime",
-     "published": "2026-12-24",
-     "why": "Already on the page: \"600-mile Permian pipeline: Souki's Phoenix Energy, Energy Transfer agree to revive Lake Charles LNG\"."
     }
    ],
    "failed": [],
@@ -3471,6 +3457,54 @@
    "rank": 6
   },
   {
+   "id": "e30a46c488682da7",
+   "url": "https://oilprice.com/Energy/Energy-General/European-Gas-Prices-Jump-as-Two-LNG-Tankers-Are-Hit-Near-Hormuz.html",
+   "title": "European Gas Prices Jump as Two LNG Tankers Are Hit Near Hormuz",
+   "source": "OilPrice.com",
+   "published": "2026-12-23",
+   "dateFrom": "feed",
+   "day": "2026-12-24",
+   "gas": true,
+   "ai": false,
+   "angle": "",
+   "topic": "Prices and storage",
+   "region": "Europe",
+   "importance": 2,
+   "why": "Two LNG tankers were struck near the Strait of Hormuz, raising concerns about LNG shipments and affecting European gas prices.",
+   "effect": "",
+   "also": [],
+   "basis": "feed",
+   "run": "20261224165017",
+   "rank": 6
+  },
+  {
+   "id": "2c50ef43c42e3ab5",
+   "url": "https://www.energyconnects.com/news/gas-lng/2026/december/nigeria-to-proceed-with-25-billion-floating-lng-project/",
+   "title": "Nigeria to Proceed With $2.5 Billion Floating LNG Project",
+   "source": "Energy Connects",
+   "published": "2026-12-22",
+   "dateFrom": "feed",
+   "day": "2026-12-24",
+   "gas": true,
+   "ai": false,
+   "angle": "",
+   "topic": "LNG",
+   "region": "Africa",
+   "importance": 2,
+   "why": "Nigeria's state-owned oil company and UTM Offshore Ltd reached a final investment decision on a $2.5 billion floating LNG project to boost gas exports and curb flaring.",
+   "effect": "",
+   "also": [
+    {
+     "title": "Nigeria Goes Ahead with $2.5B, 1.5MMtpa Floating LNG Project",
+     "url": "https://www.rigzone.com/news/wire/nigeria_goes_ahead_with_25b_15mmtpa_floating_lng_project-23-dec-2026-185380-article/",
+     "source": "Rigzone"
+    }
+   ],
+   "basis": "feed",
+   "run": "20261224165017",
+   "rank": 6
+  },
+  {
    "id": "5350cd1773187e53",
    "url": "https://www.theguardian.com/australia-news/2026/dec/24/victoria-coalition-ditch-gas-appliance-ban-politics-analysis",
    "title": "Victoria’s Coalition is ditching the ban on gas appliances. But that won’t fix the state’s looming energy problem",
@@ -3511,33 +3545,6 @@
    "basis": "feed",
    "run": "20261224165017",
    "rank": 5
-  },
-  {
-   "id": "e30a46c488682da7",
-   "url": "https://oilprice.com/Energy/Energy-General/European-Gas-Prices-Jump-as-Two-LNG-Tankers-Are-Hit-Near-Hormuz.html",
-   "title": "European Gas Prices Jump as Two LNG Tankers Are Hit Near Hormuz",
-   "source": "OilPrice.com",
-   "published": "2026-12-23",
-   "dateFrom": "feed",
-   "day": "2026-12-24",
-   "gas": true,
-   "ai": false,
-   "angle": "",
-   "topic": "Prices and storage",
-   "region": "Europe",
-   "importance": 2,
-   "why": "Two LNG tankers were struck near the Strait of Hormuz, raising concerns about LNG shipments and affecting European gas prices.",
-   "effect": "",
-   "also": [
-    {
-     "title": "European Natural Gas Prices Hold Decline",
-     "url": "https://www.hellenicshippingnews.com/european-natural-gas-prices-hold-decline-2/",
-     "source": "Hellenic Shipping News"
-    }
-   ],
-   "basis": "feed",
-   "run": "20261224165017",
-   "rank": 6
   },
   {
    "id": "9dc26824ddabcf23",
@@ -3601,33 +3608,6 @@
    "basis": "feed",
    "run": "20261224165017",
    "rank": 5
-  },
-  {
-   "id": "2c50ef43c42e3ab5",
-   "url": "https://www.energyconnects.com/news/gas-lng/2026/december/nigeria-to-proceed-with-25-billion-floating-lng-project/",
-   "title": "Nigeria to Proceed With $2.5 Billion Floating LNG Project",
-   "source": "Energy Connects",
-   "published": "2026-12-22",
-   "dateFrom": "feed",
-   "day": "2026-12-24",
-   "gas": true,
-   "ai": false,
-   "angle": "",
-   "topic": "LNG",
-   "region": "Africa",
-   "importance": 2,
-   "why": "Nigeria's state-owned oil company and UTM Offshore Ltd reached a final investment decision on a $2.5 billion floating LNG project to boost gas exports and curb flaring.",
-   "effect": "",
-   "also": [
-    {
-     "title": "Nigeria Goes Ahead with $2.5B, 1.5MMtpa Floating LNG Project",
-     "url": "https://www.rigzone.com/news/wire/nigeria_goes_ahead_with_25b_15mmtpa_floating_lng_project-23-dec-2026-185380-article/",
-     "source": "Rigzone"
-    }
-   ],
-   "basis": "feed",
-   "run": "20261224165017",
-   "rank": 6
   },
   {
    "id": "a79896f5752ad697",
@@ -3792,10 +3772,21 @@
    "importance": 2,
    "why": "XRG to acquire 10.67% stake in Browse Gas Project for $225 million, with further $175 million at risk by June 30, 2032.",
    "effect": "",
-   "also": [],
+   "also": [
+    {
+     "title": "Woodside to sell Browse LNG stake to XRG",
+     "url": "https://lngprime.com/australia-and-oceania/woodside-to-sell-browse-lng-stake-to-xrg/202135/",
+     "source": "LNG Prime"
+    },
+    {
+     "title": "XRG expands Australian gas portfolio with Browse project acquisition",
+     "url": "https://www.energyconnects.com/news/gas-lng/2026/december/xrg-expands-australian-gas-portfolio-with-browse-project-acquisition/",
+     "source": "Energy Connects"
+    }
+   ],
    "basis": "feed",
    "run": "20261224165017",
-   "rank": 4
+   "rank": 5
   },
   {
    "id": "a159b8c6c51bc58f",
@@ -3924,6 +3915,27 @@
    "rank": 4
   },
   {
+   "id": "e0fb8079b0da6eab",
+   "url": "https://pgjonline.com/news/2026/december/phmsa-awards-98-mm-to-replace-aging-gas-distribution-pipelines-in-21-states",
+   "title": "PHMSA awards $98 MM to replace aging gas distribution pipelines in 21 states",
+   "source": "Pipeline & Gas Journal",
+   "published": "2026-12-23",
+   "dateFrom": "page",
+   "day": "2026-12-24",
+   "gas": true,
+   "ai": false,
+   "angle": "",
+   "topic": "Pipelines and networks",
+   "region": "Americas",
+   "importance": 2,
+   "why": "PHMSA awards $98 MM to replace aging gas distribution pipelines in 21 states, addressing safety concerns.",
+   "effect": "",
+   "also": [],
+   "basis": "article",
+   "run": "20261224165017",
+   "rank": 4
+  },
+  {
    "id": "ae3c501722a0741d",
    "url": "https://oilprice.com/Energy/Natural-Gas/Shell-Joins-BP-in-the-Push-to-Develop-Venezuelas-Offshore-Gas-Wealth.html",
    "title": "Shell Joins BP in the Push to Develop Venezuela’s Offshore Gas Wealth",
@@ -4008,48 +4020,6 @@
    "rank": 3
   },
   {
-   "id": "d8fa4e8d6c424b49",
-   "url": "https://lngprime.com/australia-and-oceania/woodside-to-sell-browse-lng-stake-to-xrg/202135/",
-   "title": "Woodside to sell Browse LNG stake to XRG",
-   "source": "LNG Prime",
-   "published": "2026-12-24",
-   "dateFrom": "feed",
-   "day": "2026-12-24",
-   "gas": true,
-   "ai": false,
-   "angle": "",
-   "topic": "LNG",
-   "region": "Asia-Pacific",
-   "importance": 1,
-   "why": "Australian LNG player Woodside has agreed to sell a 10.67 percent stake in the Browse LNG project in Australia, which would deliver natural gas from the Calliance, Torosa, and Brecknock fields to the existing Karratha gas plant, to Adnoc’s…",
-   "effect": "",
-   "also": [],
-   "basis": "feed",
-   "run": "20261224165017",
-   "rank": 3
-  },
-  {
-   "id": "00fa47891ecd8fbe",
-   "url": "https://www.energyconnects.com/news/gas-lng/2026/december/xrg-expands-australian-gas-portfolio-with-browse-project-acquisition/",
-   "title": "XRG expands Australian gas portfolio with Browse project acquisition",
-   "source": "Energy Connects",
-   "published": "2026-12-24",
-   "dateFrom": "feed",
-   "day": "2026-12-24",
-   "gas": true,
-   "ai": false,
-   "angle": "",
-   "topic": "Companies and deals",
-   "region": "Asia-Pacific",
-   "importance": 1,
-   "why": "XRG acquires 10.67% stake in Browse Joint Venture from Woodside Energy, expanding its Australian gas portfolio.",
-   "effect": "",
-   "also": [],
-   "basis": "feed",
-   "run": "20261224165017",
-   "rank": 3
-  },
-  {
    "id": "170483190564b433",
    "url": "https://pgjonline.com/news/2026/december/corinth-pipeworks-wins-600-mm-natural-gas-pipeline-contract",
    "title": "Corinth Pipeworks wins $600-MM natural gas pipeline contract",
@@ -4090,33 +4060,6 @@
    "basis": "feed",
    "run": "20261224165017",
    "rank": 3
-  },
-  {
-   "id": "e0fb8079b0da6eab",
-   "url": "https://pgjonline.com/news/2026/december/phmsa-awards-98-mm-to-replace-aging-gas-distribution-pipelines-in-21-states",
-   "title": "PHMSA awards $98 MM to replace aging gas distribution pipelines in 21 states",
-   "source": "Pipeline & Gas Journal",
-   "published": "2026-12-23",
-   "dateFrom": "page",
-   "day": "2026-12-24",
-   "gas": true,
-   "ai": false,
-   "angle": "",
-   "topic": "Pipelines and networks",
-   "region": "Americas",
-   "importance": 2,
-   "why": "PHMSA awards $98 MM to replace aging gas distribution pipelines in 21 states, addressing safety concerns.",
-   "effect": "",
-   "also": [
-    {
-     "title": "PHMSA extends comment period on pipeline repair criteria rule",
-     "url": "https://pgjonline.com/news/2026/december/phmsa-extends-comment-period-on-pipeline-repair-criteria-rule",
-     "source": "Pipeline & Gas Journal"
-    }
-   ],
-   "basis": "article",
-   "run": "20261224165017",
-   "rank": 4
   },
   {
    "id": "b1358e8a7c1a3670",
@@ -4287,6 +4230,69 @@
    "rank": 2
   },
   {
+   "id": "adcd96ba9bef384e",
+   "url": "https://www.hellenicshippingnews.com/european-natural-gas-prices-hold-decline-2/",
+   "title": "European Natural Gas Prices Hold Decline",
+   "source": "Hellenic Shipping News",
+   "published": "",
+   "dateFrom": "feed",
+   "day": "2026-12-24",
+   "gas": true,
+   "ai": false,
+   "angle": "",
+   "topic": "Prices and storage",
+   "region": "Europe",
+   "importance": 1,
+   "why": "",
+   "effect": "",
+   "also": [],
+   "basis": "feed",
+   "run": "20261224165017",
+   "rank": 2
+  },
+  {
+   "id": "cc675d483ba40534",
+   "url": "https://www.energyconnects.com/news/utilities/2026/december/european-gas-set-for-longest-run-of-weekly-declines-since-2023/",
+   "title": "European Gas Set for Longest Run of Weekly Declines Since 2023",
+   "source": "Energy Connects",
+   "published": "2026-12-24",
+   "dateFrom": "feed",
+   "day": "2026-12-24",
+   "gas": true,
+   "ai": false,
+   "angle": "",
+   "topic": "Prices and storage",
+   "region": "Europe",
+   "importance": 1,
+   "why": "",
+   "effect": "",
+   "also": [],
+   "basis": "feed",
+   "run": "20261224165017",
+   "rank": 2
+  },
+  {
+   "id": "5ac8ac5254b8944e",
+   "url": "https://lngprime.com/americas/charif-souki-in-lake-charles-lng-move/202157/",
+   "title": "Charif Souki in Lake Charles LNG move",
+   "source": "LNG Prime",
+   "published": "2026-12-24",
+   "dateFrom": "feed",
+   "day": "2026-12-24",
+   "gas": true,
+   "ai": false,
+   "angle": "",
+   "topic": "LNG",
+   "region": "Global",
+   "importance": 1,
+   "why": "",
+   "effect": "",
+   "also": [],
+   "basis": "feed",
+   "run": "20261224165017",
+   "rank": 2
+  },
+  {
    "id": "5529e13d727bba0a",
    "url": "https://oilprice.com/Latest-Energy-News/World-News/PJM-Watchdog-Wants-Data-Center-Hookups-Stopped-Immediately.html",
    "title": "PJM Watchdog Wants Data Center Hookups Stopped Immediately",
@@ -4343,6 +4349,27 @@
    "region": "Americas",
    "importance": 1,
    "why": "IREN's AI deployment at Childress campus was delayed by a late change to the network, costing $1.4 million.",
+   "effect": "",
+   "also": [],
+   "basis": "article",
+   "run": "20261224165017",
+   "rank": 1
+  },
+  {
+   "id": "0f2a79e52aff7793",
+   "url": "https://pgjonline.com/news/2026/december/phmsa-extends-comment-period-on-pipeline-repair-criteria-rule",
+   "title": "PHMSA extends comment period on pipeline repair criteria rule",
+   "source": "Pipeline & Gas Journal",
+   "published": "",
+   "dateFrom": "page",
+   "day": "2026-12-24",
+   "gas": true,
+   "ai": false,
+   "angle": "",
+   "topic": "Pipelines and networks",
+   "region": "Americas",
+   "importance": 1,
+   "why": "",
    "effect": "",
    "also": [],
    "basis": "article",

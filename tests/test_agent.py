@@ -34,7 +34,7 @@ item = lambda t, u, date, note="": f"<item><title>{t}</title><link>{u}</link>{f'
 FEED = '<?xml version="1.0"?><rss version="2.0"><channel><title>Feed</title><link>https://a.com</link>' + "".join([
     item("LNG imports rise in India", "https://a.com/imports?utm_source=rss", d(1), "India&#8217;s LNG imports rose 13% in November from a year before."),
     item("Gas plant approved for AI campus in Texas", "https://a.com/campus", d(2), "Regulators approved a gas-fired plant for an AI data center. It has 500 MW."),
-    item("Texas approves gas plant for new AI campus", "https://a.com/campus2", d(2), "Short."),
+    item("Gas plant approved for AI campus in Texas, regulators say", "https://a.com/campus2", d(2), "Short."),
     item("New chatbot sings songs", "https://a.com/bot", d(1), "An AI chatbot for parties."),
     item("Solar park opens", "https://a.com/solar", d(1), "A solar park opened."),
     item("Quiet deal at Barossa", "https://a.com/quiet", d(1), "A vessel stake was sold."),
@@ -107,7 +107,11 @@ assert not A.skip(S("PJM Watchdog Wants Data Center Hookups Stopped", "The grid 
 assert A.place(S("European Gas Drops as US Rules Out Immediate Strike on Iran"), "") == "Europe" and A.subject(S("European Gas Drops as US Rules Out Strike"), "") == "Prices and storage"
 assert A.subject(S("ONGC gas discovery to begin commercial production"), "LNG") == "Production" and A.GAS_WORDS.search("ONGC makes fresh oil, gas discovery in Assam-Arakan Basin")
 assert not A.IN_USE.search("Shale deals to exceed $100 billion as AI and LNG drive investment") and A.IN_USE.search("Utility uses AI to find leaks") and A.angle({"ai": True, "gas": False}, S("PJM shortfall")) == ""
-pairs = {"pairs": 9}
+pairs = {"pairs": 9}; none = {"pairs": 0}
+assert A.twins(S("XRG expands Australian gas portfolio with Browse project acquisition", "The firm bought into the Browse Joint Venture."), S("Woodside to sell Browse LNG stake to XRG"), none) and not A.twins(S("NextDecade deal keeping Baker Hughes busy through 2046", "It hired Baker Hughes."), S("Baker Hughes scores Rio Grande LNG work", "The firm, Baker Hughes, won."), none)
+for x, y in [("PHMSA extends comment period on pipeline repair criteria rule", "PHMSA awards $98 MM to replace aging gas distribution pipelines in 21 states"), ("European Gas Set for Longest Run of Weekly Declines Since 2023", "FERC approves natural gas pipeline set to power Oracle's data center"),
+             ("European Natural Gas Prices Hold Decline", "European Gas Prices Jump as Two LNG Tankers Are Hit Near Hormuz"), ("Venture Global, PTT seal 20-year LNG SPA", "Venture Global inks 20-year LNG SPA with Marubeni")]:
+    assert not A.twins(S(x), S(y), none), x
 assert A.twins(S("XRG to Acquire Stake in Browse Gas Project", "XRG will buy 10.67% from Woodside."), S("Woodside to sell Browse LNG stake to XRG", "It sold 10.67 percent."), pairs) and not A.twins(S("GECF: LNG imports down in November", "Asia fell."), S("China’s LNG imports down 4.2 percent in November"), {"pairs": 0})
 assert not A.twins(S("Venture Global, PTT seal 20-year LNG SPA"), S("Venture Global inks 20-year LNG SPA with Marubeni"), pairs)
 assert A.twins(S("Nigeria Bets $2.5 Billion on Turning Wasted Gas Into Exports", "UTM and NNPC approved the FLNG."), S("UTM FLNG, NNPC take FID on $2.5-billion project", "The Nigeria plant"), pairs) and not A.twins(S("QatarEnergy signs Korea deal"), S("Eni awards France contract"), pairs)

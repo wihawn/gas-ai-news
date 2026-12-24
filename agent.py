@@ -49,7 +49,7 @@ PLACES = {
 PLACES = {k: re.compile(rf"(?<![\w.])(?:{v})(?!\w)", re.I) for k, v in PLACES.items()}
 SUBJECTS = [(t, re.compile(rf"\b(?:{w})\b", re.I)) for t, w in [
     ("Power and data centers", r"data[- ]?cent(?:er|re)s?|gas[- ]fired|power plants?|turbines?"),
-    ("Prices and storage", r"gas (?:prices?|drops?|falls?|jumps?|rises?|slips?|climbs?|surges?|futures)|under-?recover\w*"),
+    ("Prices and storage", r"gas (?:prices?|drops?|falls?|jumps?|rises?|slips?|climbs?|surges?|futures)|weekly declines?|under-?recover\w*"),
     ("Policy and safety", r"sanctions?|regulators? (?:sue|fine|ban)\w*|explosion|leak|struck|attack\w*|incident|crisis|methane rules?|tariffs?"),
     ("Companies and deals", r"mergers?|deals expected|stake in"),
     ("Prices and storage", r"spot prices?|futures|ttf|henry hub"),
@@ -442,7 +442,8 @@ def key(url):
 
 
 SMALL = set("a an and are as at be by for from has have in into is it its of on or over s says that the to up was were will with after amid new this year first".split())
-COMMON = set("lng gas natural oil energy power data center centre ai us u project company plan report billion million million bn mm world news market global deal 2026 2027 2028 december november january natural export import supply demand price capacity percent tonne year agreement sale expand investment billion crore lakh rs offshore state global joint venture its has liquefied purchase spa term one two three four five six nine ten order wins win award contract hit".split())
+COMMON = set("lng gas natural oil energy power data center centre ai us u project company plan report billion million million bn mm world news market global deal 2026 2027 2028 december november january natural export import supply demand price capacity percent tonne year agreement sale expand investment billion crore lakh rs offshore state global joint venture its has liquefied purchase spa term one two three four five six nine ten order wins win award contract hit pipeline storage stake record set start begin get sell buy drop fall rise jump climb slip decline prices plant boom flng fsru cargo ship tanker acquire report could need still big high low against back rule out data-center developer firm site build operator worker production field discovery drilling".split())
+COMMON |= {re.sub(r"s$", "", w) for w in COMMON} | set("mile energy ban govt government seek take fid but off grid".split())
 def words(t):
     return {re.sub(r"s$", "", w) for w in re.findall(r"\d+(?:\.\d+)?|[a-z]+", t.lower().replace("’", "'").replace("'s", "").replace(",", "")) if w not in SMALL}
 
@@ -454,20 +455,33 @@ def same_event(a, b):
     return x == y or (n >= 4 and len((x & y) - COMMON) >= 3 and n / max(1, min(len(x), len(y))) >= 0.8)
 
 
-PLACE_WORD = re.compile("|".join(rx.pattern.split("(?:", 1)[1].rsplit(")(?!", 1)[0] for rx in PLACES.values()) + "|middle|east|west|north|south|asia\\w*|pacific|gulf|union", re.I)
+PLACE_WORD = re.compile("|".join(rx.pattern.split("(?:", 1)[1].rsplit(")(?!", 1)[0] for rx in PLACES.values()) + "|middle|east|west|north|south|asia\\w*|pacific|gulf|union|rio|grande", re.I)
 def names(c):
     """Names and figures in a story: what two reports of one event have in common."""
     return {w for w in words(" ".join(re.findall(r"\b[A-Z][\w&-]+|\d+(?:\.\d+)?", f"{c['title']} {c.get('note', '')}"))) if len(w) > 1 and w not in COMMON and not PLACE_WORD.fullmatch(w)}
 
 
 SAME = {"type": "object", "properties": {"first": {"type": "string"}, "second": {"type": "string"}, "answer": {"type": "string", "enum": ["same", "different"]}}, "required": ["first", "second", "answer"]}
+def strong(title):
+    """The words of a headline that point to one event: names and figures, not "pipeline", "20-year" or a country."""
+    return {w for w in words(re.sub(r"\b\d+[- ]year\b", "", title)) - COMMON if len(w) > 1 and not PLACE_WORD.fullmatch(w)}
+
+
+def separate(title, shared):
+    """How many separate names the shared words make: "Baker Hughes" is one name, not two."""
+    hits = [bool(words(w) & shared) for w in title.replace("-", " ").split()]
+    return sum(h and not (i and hits[i - 1]) for i, h in enumerate(hits))
+
+
 def twins(a, b, budget):
-    """Do two stories report one event? Wording decides the clear cases and Llama the close ones."""
+    """Do two stories report one event? Two shared names settle it. With one, Llama decides."""
     if same_event(a["title"], b["title"]):
         return True
-    x, y = ({w for w in words(t["title"]) - COMMON if not PLACE_WORD.fullmatch(w)} for t in (a, b))
-    close = len(x & y) >= 2 or len(names(a) & names(b)) >= 3
-    if not close or budget["pairs"] <= 0:
+    proper = {w for t in (a, b) for w in words(" ".join(re.findall(r"(?<=[a-z,] )[A-Z][\w-]+|\b[A-Z]{2,}\b|\d+(?:\.\d+)?", t.get("note", "") + " " + " ".join(re.findall(r"\b[A-Z]{3,}\b|\d+\.\d+", t["title"])))))}
+    shared = strong(a["title"]) & strong(b["title"]) & proper
+    if min(separate(a["title"], shared), separate(b["title"], shared)) >= 2:
+        return True
+    if not shared or len(names(a) & names(b)) < 3 or budget["pairs"] <= 0:
         return False
     budget["pairs"] -= 1
     print(f"    same event? {a['title'][:60]} / {b['title'][:60]}", end="", flush=True)
