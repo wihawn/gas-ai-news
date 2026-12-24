@@ -104,7 +104,11 @@ for t, n in [("Norway’s Oil Production Plunges Nearly 9%", "Oil output fell. G
 assert not A.mostly_other(S("BW Offshore agrees to raise stake in BW Opal", "", "The FPSO serves the Barossa gas field. The gas goes to Darwin LNG.")) and not A.mostly_other(S("Two LNG tankers hit", "Oil oil oil"))
 assert A.skip(S("Indian banks seek cyber insurance as AI risks mount", general=True)) and A.skip(S("Oil Falls as Trump Eases Iran Strike Fears", trade=True)) and A.skip(S("Rupee rises 8 paise", general=True))
 assert not A.skip(S("PJM Watchdog Wants Data Center Hookups Stopped", "The grid is short of capacity.", general=True)) and not A.skip(S("PHMSA extends comment period on pipeline repair criteria rule", trade=True))
+assert A.place(S("European Gas Drops as US Rules Out Immediate Strike on Iran"), "") == "Europe" and A.subject(S("European Gas Drops as US Rules Out Strike"), "") == "Prices and storage"
+assert A.subject(S("ONGC gas discovery to begin commercial production"), "LNG") == "Production" and A.GAS_WORDS.search("ONGC makes fresh oil, gas discovery in Assam-Arakan Basin")
+assert not A.IN_USE.search("Shale deals to exceed $100 billion as AI and LNG drive investment") and A.IN_USE.search("Utility uses AI to find leaks") and A.angle({"ai": True, "gas": False}, S("PJM shortfall")) == ""
 pairs = {"pairs": 9}
+assert A.twins(S("XRG to Acquire Stake in Browse Gas Project", "XRG will buy 10.67% from Woodside."), S("Woodside to sell Browse LNG stake to XRG", "It sold 10.67 percent."), pairs) and not A.twins(S("GECF: LNG imports down in November", "Asia fell."), S("China’s LNG imports down 4.2 percent in November"), {"pairs": 0})
 assert not A.twins(S("Venture Global, PTT seal 20-year LNG SPA"), S("Venture Global inks 20-year LNG SPA with Marubeni"), pairs)
 assert A.twins(S("Nigeria Bets $2.5 Billion on Turning Wasted Gas Into Exports", "UTM and NNPC approved the FLNG."), S("UTM FLNG, NNPC take FID on $2.5-billion project", "The Nigeria plant"), pairs) and not A.twins(S("QatarEnergy signs Korea deal"), S("Eni awards France contract"), pairs)
 R = lambda t, **k: A.rank({"title": t, "note": "", "gas": True, "ai": False, "region": "Global", "importance": 2, **k})

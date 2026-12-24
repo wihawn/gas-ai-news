@@ -22,7 +22,7 @@
     const parts = [`<span><b>${esc(s.source)}</b></span>`, s.published ? `<span>${short(s.published)}</span>` : "", o.place === false ? "" : `<span>${esc(s.region)}</span>`,
       s.angle ? `<span>${esc(s.angle)}</span>` : "", s.effect ? `<span class="fx">Effect: ${esc(s.effect)}</span>` : ""];
     const also = (s.also || []).slice(0, 4).map((a) => link(a, a.source)).join(", ");
-    return `<p class="meta"><i class="dot" title="${NAMES[kind(s)]}"></i>${parts.join("")}</p>${also ? `<p class="meta">Also in ${also}</p>` : ""}`;
+    return `<p class="meta"><i class="dot" title="${NAMES[kind(s)]}"></i>${parts.join("")}</p>${also ? `<p class="meta">More on this: ${also}</p>` : ""}`;
   }
   const inside = (s, o) => `<h3>${link(s)}</h3>${s.why && !same(s.why, s.title) ? `<p class="why">${esc(s.why)}</p>` : ""}${meta(s, o)}`;
   const item = (s, o) => `<li class="${kind(s)}">${inside(s, o)}</li>`;
