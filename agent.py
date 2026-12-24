@@ -492,6 +492,18 @@ class Page(SimpleHTTPRequestHandler):
         self.reply(202, STATE)
 
 
+def try_feeds(feeds, examples=0):
+    for f in feeds:
+        try:
+            home = urlsplit(f["url"]).hostname
+            items = read_feed(f, fetch(f["url"], home)) if allowed(f["url"], home) else None
+            print(f"{f['name']}: " + ("the site turned this computer away" if items is None else f"{len(items)} stories, newest {max((i['published'] for i in items), default='') or 'undated'}"), flush=True)
+            for i in (items or [])[:examples]:
+                print(f"    {i['published']} {i['title'][:110]} | {len(i['note'])} letters of feed text")
+        except Exception as e:
+            print(f"{f['name']}: failed ({plain(str(e), 120)})", flush=True)
+
+
 def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else "help"
     if cmd == "run":
@@ -504,13 +516,9 @@ def main():
     elif cmd == "check":
         t = time.time(); ok = llama("Answer in JSON.", "Is LNG natural gas?", {"type": "object", "properties": {"yes": {"type": "boolean"}}, "required": ["yes"]})
         print(f"Llama 3.2 answered in {time.time() - t:.1f} seconds: {ok}")
-        for f in CFG["feeds"]:
-            try:
-                home = urlsplit(f["url"]).hostname
-                items = read_feed(f, fetch(f["url"], home)) if allowed(f["url"], home) else None
-                print(f"{f['name']}: " + ("the site turned this computer away" if items is None else f"{len(items)} stories, newest {max((i['published'] for i in items), default='') or 'undated'}"))
-            except Exception as e:
-                print(f"{f['name']}: failed ({plain(str(e), 120)})")
+        try_feeds(CFG["feeds"])
+    elif cmd == "feeds":                            # test a list of feeds without the model
+        try_feeds(json.loads(Path(sys.argv[2]).read_text("utf-8")) if len(sys.argv) > 2 else CFG["feeds"], 4)
     else:
         print(__doc__)
 

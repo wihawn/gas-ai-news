@@ -1,4 +1,4 @@
-# Runs the agent on GitHub's free machines for public repositories, then updates the web page.
+# Runs the agent on GitHub's free machines for public repositories. page.yml then updates the web page.
 # Llama 3.2 runs inside the job through Ollama, so there is no API key and no model bill.
 name: Daily news
 on:
@@ -12,7 +12,6 @@ jobs:
   news:
     runs-on: ubuntu-latest
     timeout-minutes: 180
-    outputs: { private: "${{ steps.repo.outputs.private }}" }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -42,23 +41,4 @@ jobs:
           git add site/data seen.json
           git diff --cached --quiet || (git commit -m "News for $(TZ=Asia/Kolkata date +%F)" && git pull --rebase && git push)
       - uses: actions/upload-artifact@v4
-        with: { name: site, path: site }
-      - uses: actions/upload-artifact@v4
         with: { name: inputs, path: work, retention-days: 3 }
-      - id: repo
-        env: { GH_TOKEN: "${{ github.token }}" }
-        run: echo "private=$(gh api repos/$GITHUB_REPOSITORY -q .private)" >> "$GITHUB_OUTPUT"
-  page:
-    needs: news
-    if: needs.news.outputs.private == 'false'      # GitHub's free plan has web pages for public repositories only
-    runs-on: ubuntu-latest
-    permissions: { pages: write, id-token: write }
-    environment: { name: github-pages, url: "${{ steps.page.outputs.page_url }}" }
-    steps:
-      - uses: actions/download-artifact@v4
-        with: { name: site, path: site }
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with: { path: site }
-      - id: page
-        uses: actions/deploy-pages@v4
