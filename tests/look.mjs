@@ -15,6 +15,6 @@ for (const [name, width, height, scheme] of views) {
   const H = Math.min(out.height, name === "phone" ? 3400 : 3000);
   await p.screenshot({ path: `shots/${name}.webp`, type: "webp", quality: 55, clip: { x: 0, y: 0, width, height: H }, captureBeyondViewport: true });
   if (name === "phone") { await p.click("#aside"); await p.screenshot({ path: `shots/${name}-aside.webp`, type: "webp", quality: 55 }); }
-  if (name === "desk") { await p.click("#india"); await p.screenshot({ path: "shots/india.webp", type: "webp", quality: 55 }); }
+  if (name === "desk") { await p.click("#home"); await p.screenshot({ path: "shots/india.webp", type: "webp", quality: 55 }); }
 }
 await b.close();

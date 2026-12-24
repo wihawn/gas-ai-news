@@ -23,7 +23,7 @@ globalThis.fetch = async (u, o) => { if (o?.method === "POST") { posted++; asser
 await import("../site/app.js"); const tick = () => new Promise((r) => setTimeout(r, 60)); await tick();
 assert(els.run.hidden, "no run button on a plain web host"); assert.match(els.list.innerHTML, /<section/); console.log(els.status.textContent, "|", els.how.textContent);
 els.day.onchange({ target: { value: "week" } }); await tick(); assert.match(els.status.textContent, /last seven days/i); assert.match(els.list.innerHTML, /<section/);
-els.india.onclick(); assert.equal(els.india.attrs["aria-pressed"], "true"); assert.match(els.list.innerHTML, /front one/); els.india.onclick();
+els.home.onclick(); assert.equal(els.home.attrs["aria-pressed"], "true"); assert.match(els.list.innerHTML, /front one/); els.home.onclick();
 els.aside.onclick(); assert.match(els.list.innerHTML, /Left out/); els.kinds.onclick({ target: { closest: () => ({ dataset: { kind: "gas" } }) } }); assert.match(els.list.innerHTML, /<article/);
 status = { running: false, text: "Done.", done: 1, total: 1, error: "" }; await els.run.onclick(); await tick(); assert.equal(posted, 1); assert.equal(els.runmsg.textContent, "Done."); assert.equal(els.run.hidden, false);
 console.log("Page tests passed."); process.exit(0);

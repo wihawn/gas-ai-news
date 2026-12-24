@@ -17,7 +17,7 @@
   function draw() {
     const away = aside(), home = st.india ? V.india : () => true, n = { ...V.counts(st.stories.filter(home)), both: st.week.filter(home).length, aside: away.length };
     for (const b of KINDS) { b.querySelector("b").textContent = n[b.dataset.kind]; b.setAttribute("aria-pressed", String(b.dataset.kind === st.kind)); }
-    $("india").setAttribute("aria-pressed", String(st.india)); $("india").querySelector("b").textContent = (st.kind === "both" ? st.week : V.filter(st.stories, { kind: st.kind === "aside" ? "all" : st.kind })).filter(V.india).length;
+    $("home").setAttribute("aria-pressed", String(st.india)); $("home").querySelector("b").textContent = (st.kind === "both" ? st.week : V.filter(st.stories, { kind: st.kind === "aside" ? "all" : st.kind })).filter(V.india).length;
     for (const k of ["region", "topic"]) $(k).className = st[k] ? "set" : "";
     $("list").innerHTML = st.kind === "aside" ? V.aside(away, st) : V.stories(st.kind === "both" ? st.week : st.stories, st, st.week);
   }
@@ -48,7 +48,7 @@
   const again = () => { document.body.classList.remove("first"); draw(); };
   $("kinds").onclick = (e) => { const b = e.target.closest("button"); if (b) { st.kind = b.dataset.kind; again(); } };
   $("aside").onclick = () => { st.kind = st.kind === "aside" ? "all" : "aside"; again(); globalThis.scrollTo?.(0, 0); };
-  $("india").onclick = () => { st.india = !st.india; if (st.kind === "aside") st.kind = "all"; globalThis.history?.replaceState(null, "", st.india ? "#india" : "./"); again(); };
+  $("home").onclick = () => { st.india = !st.india; if (st.kind === "aside") st.kind = "all"; globalThis.history?.replaceState(null, "", st.india ? "#india" : "./"); again(); };
   $("list").onclick = (e) => { const b = e.target.closest("[data-all]"); if (b) { st.kind = b.dataset.all; again(); globalThis.scrollTo?.(0, 0); } };
   $("q").oninput = (e) => { st.q = e.target.value; again(); };
   $("region").onchange = (e) => { st.region = e.target.value; again(); };
