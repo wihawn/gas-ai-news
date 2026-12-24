@@ -26,7 +26,11 @@
   }
   const inside = (s, o) => `<h3>${link(s)}</h3>${s.why && !same(s.why, s.title) ? `<p class="why">${esc(s.why)}</p>` : ""}${meta(s, o)}`;
   const item = (s, o) => `<li class="${kind(s)}">${inside(s, o)}</li>`;
-  const box = (title, list, cls = "", o) => list.length ? `<section class="box rise ${cls}${list.length > 6 ? " long" : ""}" style="--n:${n++}"><h2>${esc(title)} <small>${list.length}</small></h2><ul>${list.map((s) => item(s, o)).join("")}</ul></section>` : "";
+  function box(title, list, cls = "", o = {}) {
+    if (!list.length) return "";
+    const cut = list.length > (o.max ?? 5) + 1 ? o.max ?? 5 : list.length, li = (l) => `<ul>${l.map((s) => item(s, o)).join("")}</ul>`;
+    return `<section class="box rise ${cls}" style="--n:${n++}"><h2>${esc(title)} <small>${list.length}</small></h2>${li(list.slice(0, cut))}${cut < list.length ? `<details class="more"><summary>${list.length - cut} more</summary>${li(list.slice(cut))}</details>` : ""}</section>`;
+  }
 
   // week: the AI and gas stories of the last seven days, because most days have only one or two
   function stories(list, f, week = []) {
@@ -35,14 +39,16 @@
     const plain = f.kind === "all" && !f.region && !f.topic && !f.q, both = l.filter((s) => kind(s) === "both");
     let html = "", rest = l;
     if (plain) {
-      const top = l.filter((s) => s.gas).slice(0, 5), used = new Set(top.map((s) => s.url)), old = week.filter((s) => !used.has(s.url)).sort((a, b) => b.day.localeCompare(a.day) || order(a, b)).slice(0, 7);
+      const top = l.filter((s) => s.gas).slice(0, 7), used = new Set(top.map((s) => s.url)), old = week.filter((s) => !used.has(s.url)).sort((a, b) => b.day.localeCompare(a.day) || order(a, b)), few = old.slice(0, 5);
       for (const s of old) used.add(s.url);
-      if (top.length) html += `<div class="front${old.length ? "" : " one"}"><div><article class="lead rise ${kind(top[0])}" style="--n:${n++}">${inside(top[0])}</article>${top.length > 1 ? `<ul class="next rise" style="--n:${n++}">${top.slice(1).map((s) => item(s)).join("")}</ul>` : ""}</div>${old.length ? `<aside class="week rise" style="--n:${n++}"><h2>Where AI meets gas</h2><p>What AI is doing to the industry, from the last seven days.</p><ul>${old.map((s) => item(s)).join("")}</ul></aside>` : ""}</div>`;
+      const india = l.filter((s) => s.gas && s.region === "India" && !used.has(s.url));
+      for (const s of india) used.add(s.url);
+      if (top.length) html += `<div class="front${old.length ? "" : " one"}"><div><article class="lead rise ${kind(top[0])}" style="--n:${n++}">${inside(top[0])}</article>${top.length > 1 ? `<ul class="next rise" style="--n:${n++}">${top.slice(1).map((s) => item(s)).join("")}</ul>` : ""}${box("India", india, "india", { place: false, max: 8 })}</div>${old.length ? `<aside class="week rise" style="--n:${n++}"><h2>Where AI meets gas</h2><p>What AI is doing to the industry, from the last seven days.</p><ul>${few.map((s) => item(s)).join("")}</ul>${old.length > few.length ? `<button class="all" data-all="both">See all ${old.length}</button>` : ""}</aside>` : ""}</div>`;
       rest = l.filter((s) => !used.has(s.url));
     }
     const india = rest.filter((s) => s.gas && s.region === "India"), gas = rest.filter((s) => s.gas && !india.includes(s) && (plain || kind(s) === "gas"));
     const topics = [...new Set(gas.map((s) => s.topic))].map((t) => [t, gas.filter((s) => s.topic === t)]).sort((a, b) => b[1].length - a[1].length);
-    html += `<div class="boxes">${plain ? "" : box("Where AI meets gas", both.filter((s) => !india.includes(s)))}${box("India", india, "india", { place: false })}${topics.map(([t, x]) => box(t, x)).join("")}${box("AI and power", rest.filter((s) => kind(s) === "ai"), "dim")}</div>`;
+    html += `<div class="boxes">${plain ? "" : box("Where AI meets gas", both.filter((s) => !india.includes(s)), "", { max: 99 })}${box("India", india, "india", { place: false })}${topics.map(([t, x]) => box(t, x)).join("")}${box("AI and power", rest.filter((s) => kind(s) === "ai"), "dim")}</div>`;
     return html;
   }
   function aside(list, f) {

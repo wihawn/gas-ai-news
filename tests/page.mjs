@@ -1,7 +1,7 @@
 // Run with: node tests/page.mjs   Checks the page code on a small stand-in for the browser.
 import assert from "node:assert"; import fs from "node:fs"; import "../site/view.js";
 const V = NewsView, S = (o) => ({ url: "https://a.com/" + o.title, source: "A", published: "2026-12-24", day: "2026-12-24", gas: true, ai: false, angle: "", topic: "LNG", region: "Europe", importance: 2, why: "Because.", ...o });
-const list = [S({ title: "One", rank: 9 }), S({ title: "Two", rank: 8, region: "India" }), S({ title: "Three" }), S({ title: "Four" }), S({ title: "Five" }), S({ title: "Six", region: "India" }), S({ title: "Seven", topic: "Production" }), S({ title: "Chip", gas: false, ai: true }),
+const list = [S({ title: "One", rank: 9 }), S({ title: "Two", rank: 8, region: "India" }), S({ title: "Three" }), S({ title: "Four" }), S({ title: "Five" }), S({ title: "Six", region: "India", rank: 0 }), S({ title: "Seven", topic: "Production" }), S({ title: "Chip", gas: false, ai: true }),
   S({ title: "Bad <img src=x onerror=1>", url: "javascript:alert(1)", also: [{ source: "<b>B</b>", url: "https://b.com/1", title: "x" }] })];
 const old = S({ title: "Yesterday both", ai: true, day: "2026-12-23", effect: "more gas demand" }), all = { kind: "all", region: "", topic: "", q: "" };
 const html = V.stories(list, all, [old]);

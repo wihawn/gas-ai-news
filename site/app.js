@@ -15,9 +15,9 @@
   const aside = () => { const on = new Set(st.stories.map((s) => s.url)); return once(st.runs.flatMap((r) => r.aside || [])).filter((a) => !on.has(a.url)); };
 
   function draw() {
-    const away = aside(), n = { ...V.counts(st.stories), aside: away.length };
+    const away = aside(), n = { ...V.counts(st.stories), both: st.week.length, aside: away.length };
     for (const b of KINDS) { b.firstChild.textContent = n[b.dataset.kind]; b.setAttribute("aria-pressed", String(b.dataset.kind === st.kind)); }
-    $("list").innerHTML = st.kind === "aside" ? V.aside(away, st) : V.stories(st.stories, st, st.week);
+    $("list").innerHTML = st.kind === "aside" ? V.aside(away, st) : V.stories(st.kind === "both" ? st.week : st.stories, st, st.week);
   }
   function head() {
     const out = aside().length, n = V.counts(st.stories), r = st.runs[0]; if (!r) return;
@@ -45,6 +45,7 @@
   }
   const again = () => { document.body.classList.remove("first"); draw(); };
   $("kinds").onclick = (e) => { const b = e.target.closest("button"); if (b) { st.kind = b.dataset.kind; again(); } };
+  $("list").onclick = (e) => { const b = e.target.closest("[data-all]"); if (b) { st.kind = b.dataset.all; again(); $("kinds").scrollIntoView({ block: "start" }); } };
   $("q").oninput = (e) => { st.q = e.target.value; again(); };
   $("region").onchange = (e) => { st.region = e.target.value; again(); };
   $("topic").onchange = (e) => { st.topic = e.target.value; again(); };

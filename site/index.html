@@ -23,16 +23,16 @@
 </header>
 <nav class="tray" aria-label="Which stories to show"><div class="in">
   <div class="sticks" id="sticks" role="img" aria-label=""></div>
-  <div class="kinds" id="kinds"><button data-kind="all" aria-pressed="true"><b>0</b>All stories</button><button data-kind="both" aria-pressed="false"><b>0</b>AI meets gas</button><button data-kind="gas" aria-pressed="false"><b>0</b>Gas</button><button data-kind="ai" aria-pressed="false"><b>0</b>AI and power</button><button data-kind="aside" aria-pressed="false"><b>0</b>Set aside</button></div>
+  <div class="kinds" id="kinds"><button data-kind="all" aria-pressed="true"><b>0</b>All stories</button><button data-kind="both" aria-pressed="false"><b>0</b>AI meets gas, 7 days</button><button data-kind="gas" aria-pressed="false"><b>0</b>Gas</button><button data-kind="ai" aria-pressed="false"><b>0</b>AI and power</button><button data-kind="aside" aria-pressed="false"><b>0</b>Set aside</button></div>
 </div></nav>
 <div class="striker" aria-hidden="true"></div>
 <main class="in">
 <div class="run" id="runbox" hidden aria-live="polite"><p id="runmsg"></p><progress id="bar" max="1" value="0"></progress></div>
 <div class="tools">
-  <label class="wide">Day<select id="day"></select></label>
+  <label>Day<select id="day"></select></label>
   <label>Region<select id="region"></select></label>
   <label>Topic<select id="topic"></select></label>
-  <label class="wide">Search<input id="q" type="search" placeholder="Company, place or word"></label>
+  <label>Search<input id="q" type="search" placeholder="Company, place or word"></label>
   <button class="btn" id="run" hidden>Run the agent now</button>
 </div>
 <div id="list"></div>
