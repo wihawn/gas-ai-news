@@ -12,10 +12,17 @@ jobs:
     runs-on: ubuntu-latest
     environment: { name: github-pages, url: "${{ steps.page.outputs.page_url }}" }
     steps:
+      - id: on                    # skip quietly until Settings > Pages > Source is set to GitHub Actions
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh api "repos/$GITHUB_REPOSITORY/pages" -q .build_type > t && echo "yes=1" >> "$GITHUB_OUTPUT" || echo "::notice::The web page is not switched on in Settings > Pages yet."
       - uses: actions/checkout@v4
+        if: steps.on.outputs.yes
         with: { ref: main }
       - uses: actions/configure-pages@v5
+        if: steps.on.outputs.yes
       - uses: actions/upload-pages-artifact@v3
+        if: steps.on.outputs.yes
         with: { path: site }
       - id: page
+        if: steps.on.outputs.yes
         uses: actions/deploy-pages@v4

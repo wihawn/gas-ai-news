@@ -2,3 +2,7 @@ __pycache__/
 *.tmp
 .DS_Store
 work/
+
+node_modules/
+package*.json
+shots/

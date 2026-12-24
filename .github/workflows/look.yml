@@ -1,0 +1,16 @@
+# Takes pictures of the page in Chrome, to check how it looks on a computer and a phone. Changes nothing.
+name: Look at the page
+on: { workflow_dispatch: {} }
+permissions: { contents: read }
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 -m http.server 8080 -d site > /dev/null 2>&1 &
+          sleep 1
+          npm init -y > /dev/null && PUPPETEER_SKIP_DOWNLOAD=1 npm i --silent puppeteer-core@23 > /dev/null
+          node tests/look.mjs "$(command -v google-chrome)"
+          for f in shots/*; do echo "=== $f"; base64 "$f"; done; echo "=== end"
