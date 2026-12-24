@@ -15,22 +15,30 @@ There is no API key and no bill for the model. Llama 3.2 is a free download that
 
 ## Run it every day for free on GitHub
 
-`.github/workflows/daily.yml` runs the agent at about 7 AM India time and updates the web page. To run it now, open **Actions > Daily news > Run workflow**. GitHub's standard machines are free for public repositories, and the page needs **Settings > Pages > Source** set to **GitHub Actions** once.
+`.github/workflows/daily.yml` runs the agent each morning, and `page.yml` then updates the web page. GitHub starts scheduled runs late when it is busy, sometimes by hours. To run it now, open **Actions > Daily news > Run workflow**. Tick the box there to sort the day afresh. GitHub's standard machines are free for public repositories, and the page needs **Settings > Pages > Source** set to **GitHub Actions** once.
 
 ## How a run works
 
 | Step | What happens |
 |---|---|
-| Collect | Reads 11 feeds, keeps the last 48 hours, drops repeats. Follows each site's robots.txt. |
-| First look | Llama 3.2 judges the headline and feed text. General feeds skip stories with no gas, energy or AI word. |
-| Second look | Where the wording disagrees with Llama, the agent opens the article and asks Llama one yes-or-no question |
-| Place and topic | Read from the names in the story, with Llama's answer as the fallback |
-| Guard | A reason that contains a number the story does not have is replaced by the story's own first line |
-| Save | `site/data/<day>.json`, including what was set aside and why |
+| Collect | Reads 38 feeds, 14 of them Indian, and keeps the last 48 hours. Follows each site's robots.txt. |
+| Skip by wording | Stories whose headline and summary hold nothing about gas or about AI and power are set aside without the model. |
+| First look | Llama 3.2 judges the headline and feed text. |
+| Second look | Where the wording disagrees with Llama, and for every AI story, the agent opens the article and asks Llama one yes-or-no question. |
+| Another fuel | A story that names no gas in its headline and speaks more of oil, solar or water than of gas is left out. |
+| Effect | For AI stories, Llama picks what changes for the gas industry from a short list, or "unclear". |
+| One event, one entry | Reports of the same event are joined, with links to the others. Llama settles the close cases. |
+| Order | `rank()` adds plain points: AI and gas together 3, India 2, big moves in price, supply or rules 2, a billion or more 1, each further report 1. Ship orders and similar small news lose 3. |
+| Guard | A note with a number that the story does not have is replaced by the story's own first line. |
+| Save | `site/data/<day>.json`, including what was set aside and why. |
 
 ## Change it
 
-`settings.json` holds the feeds, time window, reader and extra guidance. Add a feed with a name and an https address. `"trade": true` gives its stories the second look. The labeling rules are in `SYSTEM` in `agent.py`.
+`settings.json` holds the feeds, time window, reader and extra guidance. Add a feed with a name and an https address. `"trade": true` is for oil and gas trade papers, whose stories always get a look by the model. `"general": true` is for papers that cover everything. **Actions > Try feeds** tests the feeds without the model. The labeling rules are in `SYSTEM` in `agent.py`.
+
+## The page
+
+`site/` is plain HTML, CSS and JavaScript. The look comes from old Indian matchbox labels: red and turmeric inks, printed rays, a striker strip, and one match for every story read, lit if it was kept. **Actions > Look at the page** takes pictures of it in Chrome.
 
 ## Tests
 
@@ -40,6 +48,5 @@ There is no API key and no bill for the model. Llama 3.2 is a free download that
 
 - Llama 3.2 cannot search the web, so the page only sees what the feeds carry.
 - It is a small model and makes more labeling mistakes than a large one. Read the **Set aside** tab in the first few days.
-- Natural Gas Intelligence and Offshore Energy turn GitHub's machines away, so a run there goes without them.
-- India is thin: many Indian news sites block automated reading. Business Standard's industry feed is included.
+- Natural Gas Intelligence, Offshore Energy, Financial Express and Indian Express turn GitHub's machines away, so they are not in the list.
 - The stories for 22 December 2026 were labeled by Claude, before the move to Llama.
