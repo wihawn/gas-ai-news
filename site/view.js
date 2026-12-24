@@ -7,6 +7,7 @@
   const rank = (s) => s.rank ?? s.importance * 2 + (s.gas && s.ai ? 3 : 0) - (s.gas ? 0 : 2);
   const order = (a, b) => rank(b) - rank(a) || (b.published || "").localeCompare(a.published || "") || a.title.localeCompare(b.title);
   const same = (a, b) => (a || "").toLowerCase().replace(/[^a-z0-9]/g, "") === (b || "").toLowerCase().replace(/[^a-z0-9]/g, "");
+  const paper = (x) => String(x ?? "").split(",")[0];              // "BusinessLine, companies" is one paper's section
   let n = 0;                                                       // the place of each block in the opening animation
 
   const india = (s) => s.region === "India" || /\b(India|Indian|India’s|India's)\b/.test(s.title);
@@ -20,8 +21,8 @@
 
   // Source and date, then what AI changes where the story is about both. Notes show only on the stories at the top.
   function meta(s, o = {}) {
-    const also = o.note === false ? "" : (s.also || []).slice(0, 3).map((a) => link(a, a.source)).join(", ");
-    return `<p class="meta">${esc(s.source)}${s.published ? `, ${short(s.published)}` : ""}${s.effect ? ` <span class="fx">${esc(s.effect[0].toUpperCase() + s.effect.slice(1))}</span>` : ""}${also ? `<br>More on this: ${also}` : ""}</p>`;
+    const also = o.note === false ? "" : (s.also || []).slice(0, 3).map((a) => link(a, paper(a.source))).join(", ");
+    return `<p class="meta">${esc(paper(s.source))}${s.published ? `, ${short(s.published)}` : ""}${s.effect ? ` <span class="fx">${esc(s.effect[0].toUpperCase() + s.effect.slice(1))}</span>` : ""}${also ? `<br>More on this: ${also}` : ""}</p>`;
   }
   const inside = (s, o = {}) => `<h3>${link(s)}</h3>${o.note !== false && s.why && !same(s.why, s.title) ? `<p class="why">${esc(s.why)}</p>` : ""}${meta(s, o)}`;
   const item = (s, o) => `<li class="${kind(s)}">${inside(s, o)}</li>`;
@@ -41,7 +42,7 @@
       const top = l.slice(0, 7), rest = l.slice(7);
       return `<div class="front one"><div><article class="lead rise ${kind(top[0])}" style="--n:${n++}">${inside(top[0])}</article>${top.length > 1 ? `<ul class="next rise" style="--n:${n++}">${top.slice(1).map((s) => item(s)).join("")}</ul>` : ""}</div></div>${rest.length ? `<div class="boxes">${byTopic(rest, { note: false, max: 20 })}</div>` : ""}`;
     }
-    const gas = l.filter((s) => s.gas), top = (gas.length ? gas : l).slice(0, 5), used = new Set(top.map((s) => s.url));
+    const gas = l.filter((s) => s.gas), top = (gas.length ? gas : l).slice(0, 7), used = new Set(top.map((s) => s.url));
     const both = week.filter((s) => !used.has(s.url)).sort((a, b) => b.day.localeCompare(a.day) || order(a, b)), few = both.slice(0, 4);
     for (const s of both) used.add(s.url);
     const rest = l.filter((s) => !used.has(s.url)), home = rest.filter((s) => s.gas && india(s));
@@ -52,7 +53,7 @@
     const q = (f.q || "").trim().toLowerCase(), l = (list || []).filter((s) => !q || [s.title, s.source, s.why].join(" ").toLowerCase().includes(q)), groups = new Map();
     for (const s of l) { const g = /^(Already|Same)/.test(s.why) ? "Repeats of a story already shown" : s.why; groups.set(g, [...(groups.get(g) || []), s]); }
     return `<section class="asides"><h2>Left out</h2><p>${l.length} stories that the agent read and set aside, by reason.</p>${[...groups].sort((a, b) => b[1].length - a[1].length).map(([g, x]) =>
-      `<details${q || x.length < 9 ? " open" : ""}><summary>${esc(g)} (${x.length})</summary><ul>${x.map((s) => `<li>${link(s)}<p class="meta"><span>${esc(s.source)}</span>${s.published ? `<span>${short(s.published)}</span>` : ""}</p></li>`).join("")}</ul></details>`).join("")}</section>`;
+      `<details${q || x.length < 9 ? " open" : ""}><summary>${esc(g)} (${x.length})</summary><ul>${x.map((s) => `<li>${link(s)}<p class="meta"><span>${esc(paper(s.source))} </span>${s.published ? `<span>${short(s.published)}</span>` : ""}</p></li>`).join("")}</ul></details>`).join("")}</section>`;
   }
   const counts = (list) => ({ all: list.length, both: list.filter((s) => kind(s) === "both").length, gas: list.filter((s) => kind(s) === "gas").length, ai: list.filter((s) => kind(s) === "ai").length });
   // one match for each story of the day, best first: the lit ones are where AI meets gas
