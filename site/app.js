@@ -23,9 +23,7 @@
   }
   function head() {
     const out = aside().length, n = V.counts(st.stories), r = st.runs[0]; if (!r) return;
-    $("matches").innerHTML = V.matches(st.stories);
-    $("matches").setAttribute("aria-label", `${n.all} stories: ${n.gas} gas, ${n.both} where AI meets gas, ${n.ai} AI and power.`);
-    $("status").textContent = `${st.day === WEEK ? "The last seven days" : V.niceDay(st.day)}. ${n.all} stories picked from ${n.all + out}.`;
+    $("status").textContent = `${n.all} stories picked from ${n.all + out}`;
     const lost = (r.failed || []).map((x) => x.split(":")[0]);
     $("how").textContent = `Last sorted ${V.niceDay(r.day, { day: "numeric", month: "long" })} at ${clock(r.at)}, India time${r.feeds ? `, from ${r.feeds - lost.length} news feeds` : ""}.${lost.length ? ` Could not read ${lost.join(", ")}.` : ""}${r.unread ? ` ${r.unread} stories were left for the next run.` : ""}`;
   }
@@ -40,7 +38,7 @@
     try {
       st.days = (await get("data/index.json")).filter((d) => /^\d{4}-\d\d-\d\d$/.test(d)); cache.clear();
       if (!st.days.length) { $("status").textContent = "No stories yet. Run the agent to collect today's news."; return; }
-      $("day").innerHTML = st.days.map((d) => `<option value="${d}">${V.esc(V.niceDay(d, { weekday: "short", day: "numeric", month: "short" }))}</option>`).join("") + `<option value="${WEEK}">Last 7 days</option>`;
+      $("day").innerHTML = st.days.map((d) => `<option value="${d}">${V.esc(V.niceDay(d, { weekday: "long", day: "numeric", month: "long" }))}</option>`).join("") + `<option value="${WEEK}">Last 7 days</option>`;
       await openDay(st.days[0]);
       setTimeout(() => document.body.classList.remove("first"), 5000);          // the opening animation plays once
     } catch { $("status").textContent = "No stories yet. Run the agent to collect today's news."; }
@@ -49,7 +47,8 @@
   $("kinds").onclick = (e) => { const b = e.target.closest("button"); if (b) { st.kind = b.dataset.kind; again(); } };
   $("aside").onclick = () => { st.kind = st.kind === "aside" ? "all" : "aside"; again(); globalThis.scrollTo?.(0, 0); };
   $("home").onclick = () => { st.india = !st.india; if (st.kind === "aside") st.kind = "all"; globalThis.history?.replaceState(null, "", st.india ? "#india" : "./"); again(); };
-  $("list").onclick = (e) => { const b = e.target.closest("[data-all]"); if (b) { st.kind = b.dataset.all; again(); globalThis.scrollTo?.(0, 0); } };
+  $("list").onclick = (e) => { const b = e.target.closest("[data-all]"); if (b) { st.kind = b.dataset.all; again(); globalThis.scrollTo?.(0, 0); }
+    const t = e.target.closest("[data-topic]"); if (t) { st.topic = $("topic").value = t.dataset.topic; again(); globalThis.scrollTo?.(0, 0); } };
   $("q").oninput = (e) => { st.q = e.target.value; again(); };
   $("region").onchange = (e) => { st.region = e.target.value; again(); };
   $("topic").onchange = (e) => { st.topic = e.target.value; again(); };

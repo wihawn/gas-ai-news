@@ -37,7 +37,7 @@ There is no API key and no bill for the model. Llama 3.2 is a free download that
 
 ## The page
 
-`site/` is plain HTML, CSS and JavaScript. The look borrows the inks of old Indian matchbox labels, used sparingly. Each match at the top is one of the day's stories, and the lit ones are where AI meets gas. The India button keeps stories in or about India, and `#india` at the end of the address opens the page that way. **Actions > Look at the page** takes pictures of it in Chrome.
+`site/` is plain HTML, CSS and JavaScript. The look follows the design language of financial newspapers: pink paper, serif headlines, claret topic labels, thin rules and flat square buttons. The name, the match and the typefaces are its own. The India button keeps stories in or about India, and `#india` at the end of the address opens the page that way. **Actions > Look at the page** takes pictures of it in Chrome.
 
 ## Tests
 
