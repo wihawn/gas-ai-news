@@ -1,6 +1,9 @@
-# Tests the feeds in candidates.json from GitHub's machines. Changes nothing and uses no model.
+# Tests a list of feeds from GitHub's machines. Changes nothing and uses no model.
 name: Try feeds
-on: { workflow_dispatch: {} }
+on:
+  workflow_dispatch:
+    inputs:
+      file: { type: string, default: settings.json, description: "A .json file with a list of feeds, or settings.json" }
 permissions: { contents: read }
 jobs:
   try:
@@ -10,4 +13,5 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: python3 -u agent.py feeds candidates.json
+      - run: python3 -u agent.py feeds "$FILE"
+        env: { FILE: "${{ inputs.file }}" }

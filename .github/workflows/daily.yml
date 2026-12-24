@@ -4,7 +4,9 @@ name: Daily news
 on:
   schedule:
     - cron: "17 1 * * *"      # 6:47 AM in India. GitHub can start late when it is busy.
-  workflow_dispatch: {}        # the "Run workflow" button
+  workflow_dispatch:           # the "Run workflow" button
+    inputs:
+      again: { type: boolean, default: false, description: "Forget today's stories and sort the day afresh" }
 permissions:
   contents: write
 concurrency: { group: news, cancel-in-progress: false }
@@ -32,7 +34,7 @@ jobs:
       - name: Check the model and every feed
         run: python3 agent.py check
       - name: Collect and sort the news
-        run: python3 -u agent.py run
+        run: python3 -u agent.py ${{ inputs.again && 'again' || 'run' }}
       - name: Save the day
         run: |
           git config user.name "news-agent"

@@ -19,7 +19,9 @@ class Ollama(BaseHTTPRequestHandler):
                "angle": "AI as a gas customer", "importance": 2, "why": "India bought 13% more LNG than a year ago, which helps importers." if "imports" in head else "This plant adds 999 GW of new demand for gas in the region."}
         if "Quiet" in head: out["gas"] = "Article:" in t               # only the article shows the gas angle
         if "Solar" in head: out["gas"] = True                          # a wrong answer that the wording check must catch
-        if "answer" in b["format"]["properties"]: out = {"quote": "x", "answer": "no" if "scarcely" in t else "yes"}
+        if "second" in b["format"]["properties"]: out = {"first": "x", "second": "y", "answer": "different" if "Marubeni" in t else "same"}
+        elif "effect" in b["format"]["properties"]: out = {"quote": "x", "effect": "more gas demand"}
+        elif "answer" in b["format"]["properties"]: out = {"quote": "x", "answer": "no" if "scarcely" in t else "yes"}
         text = json.dumps(out)
         if mode["bad"]: mode["bad"] -= 1; text = "not json"
         r = json.dumps({"model": mode["model"], "message": {"role": "assistant", "content": text}, "done": True}).encode()
@@ -66,7 +68,8 @@ assert set(got) == {"LNG imports rise in India", "Gas plant approved for AI camp
 assert got["LNG imports rise in India"]["url"] == "https://a.com/imports" and "13%" in got["LNG imports rise in India"]["why"]
 assert got["Gas plant approved for AI campus in Texas"]["ai"] and "999" not in got["Gas plant approved for AI campus in Texas"]["why"]      # an invented number never reaches the page
 assert got["Undated LNG terminal news"]["published"] == today and got["Private LNG page"]["published"] == ""
-assert "Same event" in aside["Texas approves gas plant for new AI campus"] and "Not about" in aside["Solar park opens"] and "AI news" in aside["New chatbot sings songs"]
+assert [a["url"] for a in got["Gas plant approved for AI campus in Texas"]["also"]] == ["https://a.com/campus2"]
+assert aside["Solar park opens"] and "AI news" in aside["New chatbot sings songs"]
 assert got["Power firm buys land for AI data center"]["gas"] and got["Power firm buys land for AI data center"]["topic"] == "Power and data centers" and "Crude exports to Asia climb" in aside
 assert A.angle({"ai": True, "gas": True, "angle": "AI as a risk"}, {"title": "DataOne fined for gas generators at data center", "note": ""}) == "AI as a gas customer" and A.GAS_WORDS.search("fine for operating gas generators")
 assert got["LNG imports rise in India"]["region"] == "India" and got["Gas plant approved for AI campus in Texas"]["region"] == "Americas" and got["Quiet deal at Barossa"]["region"] == "Asia-Pacific"
@@ -89,9 +92,25 @@ good, A.OLLAMA = A.OLLAMA, "http://127.0.0.1:9"; stops(ask, "Ollama is not runni
 for bad in ("http://a.com/x", "https://evil.com/x", "https://a.com.evil.com/x", "https://127.0.0.1/x"):
     try: real_fetch(bad, "a.com"); raise AssertionError(bad)
     except urllib.error.URLError: pass
-titles = [("NextDecade Introduces First Natural Gas at Rio Grande LNG, Marking Major Startup Milestone", "NextDecade’s Rio Grande LNG gets first gas", True),
+titles = [("Woodside ships first LNG cargo from Scarborough", "Woodside ships first Scarborough LNG cargo", True), ("Venture Global, PTT seal 20-year LNG SPA", "Venture Global inks 20-year LNG SPA with Marubeni", False),
           ("Baker Hughes scores Rio Grande LNG work", "NextDecade’s Rio Grande LNG gets first gas", False), ("India’s LNG imports climb in November", "China’s LNG imports down 4.2 percent in November", False)]
 for a, b, want in titles: assert A.same_event(a, b) is want, (a, b)
+
+# real headlines that earlier versions sorted wrongly
+S = lambda t, n="", text="", **k: {"title": t, "note": n, "text": text, "url": "https://a.com/x", **k}
+for t, n in [("Norway’s Oil Production Plunges Nearly 9%", "Oil output fell. Gas production also dropped."), ("Shell to Exit Silicon Ranch, Completes Sprng Energy Sale", "It sold a solar and wind firm. Shell also sells gas."),
+             ("China Becomes Even More Dependent on USA Ethane", "Imports of ethane surged. It is made from natural gas."), ("ADNOC, TAQA Achieve First Water at Treatment Plant", "The water plant serves oil and gas fields.")]:
+    assert A.mostly_other(S(t, n)), t
+assert not A.mostly_other(S("BW Offshore agrees to raise stake in BW Opal", "", "The FPSO serves the Barossa gas field. The gas goes to Darwin LNG.")) and not A.mostly_other(S("Two LNG tankers hit", "Oil oil oil"))
+assert A.skip(S("Indian banks seek cyber insurance as AI risks mount", general=True)) and A.skip(S("Oil Falls as Trump Eases Iran Strike Fears", trade=True)) and A.skip(S("Rupee rises 8 paise", general=True))
+assert not A.skip(S("PJM Watchdog Wants Data Center Hookups Stopped", "The grid is short of capacity.", general=True)) and not A.skip(S("PHMSA extends comment period on pipeline repair criteria rule", trade=True))
+pairs = {"pairs": 9}
+assert not A.twins(S("Venture Global, PTT seal 20-year LNG SPA"), S("Venture Global inks 20-year LNG SPA with Marubeni"), pairs)
+assert A.twins(S("Nigeria Bets $2.5 Billion on Turning Wasted Gas Into Exports", "UTM and NNPC approved the FLNG."), S("UTM FLNG, NNPC take FID on $2.5-billion project", "The Nigeria plant"), pairs) and not A.twins(S("QatarEnergy signs Korea deal"), S("Eni awards France contract"), pairs)
+R = lambda t, **k: A.rank({"title": t, "note": "", "gas": True, "ai": False, "region": "Global", "importance": 2, **k})
+assert R("European Gas Prices Jump as Two LNG Tankers Are Hit") > R("Cosco to order nine LNG-powered car carriers") and R("Gas plant for data center", ai=True) > R("eBay plans data center", gas=False, ai=True)
+assert A.place(S("DataOne fined at Vineland, New Jersey, data center"), "Europe") == "Americas" and A.place(S("Govt eases rules, Rs 742 crore plan"), "Global") == "India"
+assert A.clip("One two three. Four five six seven eight nine ten.", 20) == "One two three." and A.clip("aaa bbb ccc ddd", 9).endswith("…")
 
 pg = {"url": "https://p.com/news/2026/december/x", "title": "Pipeline wins approval"}
 assert A.day_on_page("<b>5/1/2027 expo</b><h1>Pipeline wins approval</h1><i>12/21/2026</i>", pg) == "2026-12-21" and A.day_on_page("<h1>Pipeline wins approval</h1><i>5/1/2027</i>", pg) == ""
