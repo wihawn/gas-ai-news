@@ -2,6 +2,357 @@
  "runs": [
   {
    "day": "2026-12-25",
+   "at": "2026-12-25T07:43:58+00:00",
+   "by": "Llama 3.2",
+   "model": "llama3.2",
+   "read": 49,
+   "kept": 1,
+   "aside": [
+    {
+     "title": "Fuel retailers face ₹1.4 trillion funding needs in FY27 as costs rise",
+     "url": "https://www.business-standard.com/industry/news/fuel-retailers-face-1-4-trillion-funding-needs-in-fy27-as-costs-rise-126122500161_1.html",
+     "source": "Business Standard",
+     "published": "2026-12-25",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Delhi 4th globally in prime home price growth, Mumbai 5th: Knight Frank",
+     "url": "https://www.business-standard.com/industry/news/delhi-4th-globally-in-prime-home-price-growth-mumbai-5th-knight-frank-126122500175_1.html",
+     "source": "Business Standard",
+     "published": "2026-12-25",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "India needs ₹2.5 trn annual investment in renewables to meet 500-GW target",
+     "url": "https://www.business-standard.com/industry/news/india-needs-2-5-trn-annual-investment-in-renewables-to-meet-500-gw-target-126122500159_1.html",
+     "source": "Business Standard",
+     "published": "2026-12-25",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Indian retail sector eyes 10% growth in 2027 as smaller cities drive demand",
+     "url": "https://www.business-standard.com/industry/news/indian-retail-sector-eyes-10-growth-in-2027-as-smaller-cities-drive-demand-126122500120_1.html",
+     "source": "Business Standard",
+     "published": "2026-12-25",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "China’s MiniMax is using its most advanced frontier model to enhance domestic chip design",
+     "url": "https://siliconangle.com/2026/12/24/chinas-minimax-is-using-its-most-advanced-frontier-model-to-enhance-domestic-chip-design/",
+     "source": "SiliconANGLE",
+     "published": "2026-12-25",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "Chinese podcast platform blocks Anthropic’s ‘aggressive’ web crawlers, accusing it of double standards",
+     "url": "https://siliconangle.com/2026/12/24/chinese-podcast-platform-blocks-anthropics-aggressive-web-crawlers-accusing-it-of-double-standards/",
+     "source": "SiliconANGLE",
+     "published": "2026-12-25",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "Govt extends order for Tata Power's Mundra plant to run at full capacity till May 2027",
+     "url": "https://economictimes.indiatimes.com/industry/energy/power/govt-extends-order-for-tata-powers-mundra-plant-to-run-at-full-capacity-till-may-2027/articleshow/137034939.cms",
+     "source": "The Economic Times, oil and gas",
+     "published": "2026-12-25",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Weather volatility puts India’s consumer companies on alert after a year of extremes",
+     "url": "https://www.livemint.com/industry/manufacturing/weather-volatility-puts-indias-consumer-companies-on-alert-after-a-year-of-extremes-11797517968080.html",
+     "source": "Mint, industry",
+     "published": "2026-12-25",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Saints, gurus and folklore: Will faith-based films continue to fill seats in 2027?",
+     "url": "https://www.livemint.com/industry/media/the-year-that-faith-filled-seats-and-patience-rewarded-theatres-11797235291543.html",
+     "source": "Mint, industry",
+     "published": "2026-12-25",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Jewellers face a test of volume growth after a year of price-led gains",
+     "url": "https://www.livemint.com/industry/retail/jewellers-face-a-test-of-volume-growth-after-a-year-of-price-led-gains-11797518521917.html",
+     "source": "Mint, industry",
+     "published": "2026-12-25",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Keralam Maritime Board opens minor ports to more bunkering operators",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/keralam-maritime-board-opens-minor-ports-to-more-bunkering-operators/article71855620.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-25",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Maruti Suzuki sees production impact of up to 35,000 units in FY27 due to a fire at its supplier's facility",
+     "url": "https://www.livemint.com/companies/news/maruti-suzuki-sees-production-impact-of-up-to-35-000-units-in-fy27-due-to-fire-incident-at-supplier-11798183106878.html",
+     "source": "Mint, companies",
+     "published": "2026-12-25",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Oil Industry seeks removal of windfall tax on fuel exports",
+     "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/oil-industry-seeks-removal-of-windfall-tax-on-fuel-exports/137033214",
+     "source": "ET EnergyWorld",
+     "published": "2026-12-25",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "All flights at Srinagar airport cancelled due to fresh snowfall",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/all-flights-at-srinagar-airport-cancelled-due-to-fresh-snowfall/article71855741.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-25",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Rising costs, cautious consumers: FMCG makers face a testing 2027",
+     "url": "https://www.livemint.com/industry/rising-costs-cautious-consumers-fmcg-makers-face-a-testing-2027-11797746785222.html",
+     "source": "Mint, industry",
+     "published": "2026-12-25",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "SpiceJet faces fresh trouble as AAI asks airline to vacate airport offices",
+     "url": "https://www.business-standard.com/industry/aviation/spicejet-faces-fresh-trouble-as-aai-asks-airline-to-vacate-airport-offices-126122500177_1.html",
+     "source": "Business Standard, industry",
+     "published": "2026-12-25",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "The job of running India’s consumer giants is getting harder",
+     "url": "https://www.livemint.com/industry/the-job-of-running-india-s-consumer-giants-is-getting-harder-11797761066021.html",
+     "source": "Mint, industry",
+     "published": "2026-12-25",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "India-US trade deal: IIFT chief seeks 10% tariff parity for labour-intensive sectors",
+     "url": "https://www.thehindubusinessline.com/economy/india-us-trade-deal-iift-chief-seeks-10-tariff-parity-for-labour-intensive-sectors/article71855735.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-25",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "BOI halts fund transfers after cyber scare; SBI Life flags security event",
+     "url": "https://www.business-standard.com/companies/news/boi-halts-fund-transfers-after-cyber-scare-sbi-life-flags-security-event-126122500091_1.html",
+     "source": "Business Standard, industry",
+     "published": "2026-12-25",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Govt weighs easing pilot, fleet and route rules to attract new airlines",
+     "url": "https://www.business-standard.com/industry/aviation/govt-weighs-easing-pilot-fleet-and-route-rules-to-attract-new-airlines-126122500086_1.html",
+     "source": "Business Standard, industry",
+     "published": "2026-12-25",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "India needs ₹2.5 lakh cr annual investment in renewables from 2027 to meet 500-GW target",
+     "url": "https://www.thehindubusinessline.com/economy/india-needs-25-lakh-cr-annual-investment-in-renewables-from-2027-to-meet-500-gw-target/article71855699.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-25",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Oil industry seeks removal of windfall tax on fuel exports",
+     "url": "https://www.thehindubusinessline.com/markets/commodities/oil-industry-seeks-removal-of-windfall-tax-on-fuel-exports/article71855657.ece",
+     "source": "BusinessLine, commodities",
+     "published": "2026-12-25",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Does your child qualify for free Anthropic share? Check Trump Account eligibility, birth years and $1,000 federal grant",
+     "url": "https://www.livemint.com/companies/news/does-your-child-qualify-for-free-anthropic-share-check-trump-account-eligibility-birth-years-and-1-000-federal-grant-11798171723611.html",
+     "source": "Mint, companies",
+     "published": "2026-12-25",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "DRI summons Samsung SWA CEO in probe into alleged TV parts tax evasion",
+     "url": "https://www.business-standard.com/industry/news/dri-summons-samsung-swa-ceo-in-probe-into-alleged-tv-parts-tax-evasion-126122500102_1.html",
+     "source": "Business Standard",
+     "published": "2026-12-25",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "India’s trade agreements open new export opportunities; focus shifts to implementation in 2027",
+     "url": "https://www.thehindubusinessline.com/economy/indias-trade-agreements-open-new-export-opportunities-focus-shifts-to-implementation-in-2027/article71855618.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-25",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "CBI books Maharashtra sugar cooperative in alleged ₹17.15-crore loan diversion",
+     "url": "https://www.thehindubusinessline.com/economy/agri-business/cbi-books-maharashtra-sugar-cooperative-in-alleged-1715-crore-loan-diversion/article71855429.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-25",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Cars24 eyes ₹40,000 crore revenue by FY31 as India’s used-car market accelerates",
+     "url": "https://www.thehindubusinessline.com/companies/cars24-eyes-40000-crore-revenue-by-fy31-as-used-car-market-shifts-into-fast-lane/article71852108.ece",
+     "source": "BusinessLine, companies",
+     "published": "2026-12-25",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Shanghai-Rotterdam shipping costs surge 39% in a month; further increases likely",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/shanghai-rotterdam-shipping-costs-surge-39-in-a-month-further-increases-likely/article71855610.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-25",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Over a quarter of global sectors face worsening credit outlook in 2027: Fitch",
+     "url": "https://www.thehindubusinessline.com/economy/over-a-quarter-of-global-sectors-face-worsening-credit-outlook-in-2027-fitch/article71855609.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-25",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Dr Reddy’s CEO Erez Israeli resigns, to step down on March 31, 2027",
+     "url": "https://www.thehindubusinessline.com/companies/dr-reddys-ceo-erez-israeli-resigns-to-step-down-on-march-31-2027/article71855519.ece",
+     "source": "BusinessLine, companies",
+     "published": "2026-12-25",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Retail sector eyes 10% growth in 2027 as smaller cities, AI and quick commerce drive expansion",
+     "url": "https://www.thehindubusinessline.com/economy/retail-sector-eyes-10-growth-in-2027-as-smaller-cities-ai-and-quick-commerce-drive-expansion/article71855630.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-25",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "Govt says AI creating new job opportunities; no data maintained on AI-related job losses",
+     "url": "https://www.thehindubusinessline.com/economy/govt-says-ai-creating-new-job-opportunities-no-data-maintained-on-ai-related-job-losses/article71855793.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-25",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "Kamarajar Port signs 30-year pact with Bothra Shipping to upgrade and operate General Cargo Berth-1",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/kamarajar-port-ltd-signs-30-year-pact-with-bothra-shipping-to-upgrade-and-operate-general-cargo-berth-1/article71855524.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-25",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Natural diamonds witnessing an uptrend after slowdown in recent years, says IGI",
+     "url": "https://www.thehindubusinessline.com/markets/commodities/natural-diamonds-witnessing-an-uptrend-after-slowdown-in-recent-years-says-igi/article71853147.ece",
+     "source": "BusinessLine, commodities",
+     "published": "2026-12-25",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Chennai Metro becomes first in India to implement anti-drag system across its entire fleet",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/chennai-metro-becomes-first-in-india-to-implement-anti-drag-system-across-its-entire-fleet/article71855533.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-25",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "EQT-backed AI services firm Straive files for ₹3,000 crore IPO in India",
+     "url": "https://www.business-standard.com/companies/news/eqt-backed-ai-services-firm-straive-files-for-3-000-crore-ipo-in-india-126122500181_1.html",
+     "source": "Business Standard, companies",
+     "published": "2026-12-25",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "Trump announces 100% tariff on anthracite coal imports",
+     "url": "https://www.thehindubusinessline.com/markets/commodities/trump-announces-100-tariff-on-anthracite-coal-imports/article71855434.ece",
+     "source": "BusinessLine, commodities",
+     "published": "2026-12-25",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "IndiGo extends Riyadh flight suspension until January 15; Dammam services to resume on January 7",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/indigo-extends-riyadh-flight-suspension-until-january-15-dammam-services-to-resume-on-january-7/article71855498.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-25",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Govt extends Tata Power's Mundra plant full-capacity order until May 2027",
+     "url": "https://www.business-standard.com/industry/news/govt-extends-tata-power-s-mundra-plant-full-capacity-order-until-may-2027-126122500257_1.html",
+     "source": "Business Standard",
+     "published": "2026-12-25",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "GSTAT allows ITC to Bharti Airtel for goods and services used at cell sites",
+     "url": "https://www.thehindubusinessline.com/economy/gstat-allows-itc-to-bharti-airtel-for-goods-and-services-used-at-cell-sites/article71855683.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-25",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Zouk raises Rs 135 crore led by Tata Capital to expand offline retail",
+     "url": "https://www.thehindubusinessline.com/companies/zouk-raises-rs-135-crore-led-by-tata-capital-to-expand-offline-retail/article71855433.ece",
+     "source": "BusinessLine, companies",
+     "published": "2026-12-25",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "More deals for influencers this year-end, but the money is not keeping pace",
+     "url": "https://www.livemint.com/industry/media/brand-deals-content-creators-inflencer-marketing-budgets-social-media-india-11798171834180.html",
+     "source": "Mint, industry",
+     "published": "2026-12-25",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Greaves Cotton targets ₹5,000 crore ‘core’ revenue by 2030 with 16-18% annual growth",
+     "url": "https://www.thehindubusinessline.com/companies/greaves-cotton-targets-5000-crore-core-revenue-by-2030-with-16-18-annual-growth/article71855750.ece",
+     "source": "BusinessLine, companies",
+     "published": "2026-12-25",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Tata Power deploys first battery-integrated EV charging station on NH48",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/tata-power-deploys-first-battery-integrated-ev-charging-station-on-nh48/article71855431.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-25",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Flydubai captain Smit Machchhar returns to Mumbai, says ‘happy to be back home’",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/flydubai-captain-smit-machchhar-returns-to-mumbai-says-happy-to-be-back-home/article71855430.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-25",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Hormuz tensions escalate as three vessels hit, Iran claims US drones downed",
+     "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/hormuz-tensions-escalate-as-three-vessels-hit-iran-claims-us-drones-downed/137032747",
+     "source": "ET EnergyWorld",
+     "published": "2026-12-25",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Oil industry seeks tax relief on fuel exports ahead of Budget 2027-28",
+     "url": "https://www.business-standard.com/industry/news/oil-industry-seeks-tax-relief-on-fuel-exports-ahead-of-budget-2027-28-126122500138_1.html",
+     "source": "Business Standard",
+     "published": "2026-12-25",
+     "why": "Not about gas or AI."
+    },
+    {
+     "title": "Gorakhpur to get ₹125 cr biogas plant at Suthni",
+     "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/gorakhpur-to-get-125-cr-biogas-plant-at-suthni/137032788",
+     "source": "ET EnergyWorld",
+     "published": "2026-12-25",
+     "why": "Not about gas or AI."
+    }
+   ],
+   "failed": [
+    "PSU Watch: no stories in the feed"
+   ],
+   "feeds": 38,
+   "unread": 0
+  },
+  {
+   "day": "2026-12-25",
    "at": "2026-12-25T00:51:16+00:00",
    "by": "Llama 3.2",
    "model": "llama3.2",
@@ -1064,6 +1415,26 @@
    "basis": "article",
    "run": "20261225061325",
    "rank": 1
+  },
+  {
+   "id": "da7a89061d55328f",
+   "url": "https://www.thehindubusinessline.com/economy/data-centres-nuclear-projects-drive-nearly-half-of-indias-capex-pipeline-raise-concentration-risks-ubi/article71855791.ece",
+   "title": "Data centres, nuclear projects drive nearly half of India's capex pipeline, raise concentration risks: UBI",
+   "source": "BusinessLine, economy",
+   "published": "2026-12-25",
+   "dateFrom": "feed",
+   "day": "2026-12-25",
+   "gas": false,
+   "ai": true,
+   "angle": "",
+   "topic": "Power and data centers",
+   "region": "India",
+   "importance": 1,
+   "why": "Data centres and nuclear projects drive nearly half of India's capex pipeline, raising concentration risks, according to a report.",
+   "also": [],
+   "basis": "article",
+   "run": "20261225131146",
+   "rank": 0
   }
  ]
 }
