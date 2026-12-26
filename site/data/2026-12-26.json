@@ -2,6 +2,189 @@
  "runs": [
   {
    "day": "2026-12-26",
+   "at": "2026-12-26T07:21:24+00:00",
+   "by": "Llama 3.2",
+   "model": "llama3.2",
+   "read": 26,
+   "kept": 2,
+   "aside": [
+    {
+     "title": "Andhra CM N Chandrababu Naidu inaugurates Bengaluru-based Ethereal's ₹578 crore rocket testing facility | Details",
+     "url": "https://www.livemint.com/companies/news/andhra-cm-n-chandrababu-naidu-inaugurates-bengaluru-based-ethereals-rs-578-crore-rocket-testing-facility-details-11798255527817.html",
+     "source": "Mint, companies",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Karur Vysya Bank briefly suspends services on mobile banking app; restores later | What customers should know",
+     "url": "https://www.livemint.com/companies/news/karur-vysya-bank-briefly-suspends-services-on-mobile-banking-app-restores-later-what-customers-should-know-11798263541319.html",
+     "source": "Mint, companies",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Indian OMCs face ₹1.4 lakh crore funding requirement in FY27 amid crude price volatility: CareEdge",
+     "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/indian-omcs-face-1-4-lakh-crore-funding-requirement-in-fy27-amid-crude-price-volatility-careedge/137054706",
+     "source": "ET EnergyWorld",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Chips are rolling out. Now India has to build an industry",
+     "url": "https://www.thehindu.com/business/Industry/chips-are-rolling-out-now-india-has-to-build-an-industry/article71855963.ece",
+     "source": "The Hindu, industry",
+     "published": "2026-12-25",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Beyond tariffs: India‘s next seafood revolution starts at the pond",
+     "url": "https://www.thehindubusinessline.com/economy/agri-business/beyond-tariffs-indias-next-seafood-revolution-starts-at-the-pond/article71856663.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Toyota Sets 2027 Production Target at 10 Million Cars",
+     "url": "https://www.livemint.com/companies/toyota-sets-2027-production-target-at-10-million-cars-11798255154733.html",
+     "source": "Mint, companies",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "2026: A review of India’s agricultural achievements, key industry developments, challenges and priorities for 2027",
+     "url": "https://www.thehindubusinessline.com/economy/agri-business/2026-a-review-of-indias-agricultural-achievements-key-industry-developments-challenges-and-priorities-for-2027/article71856759.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "From seafarers to shipyards: India’s maritime wake up call",
+     "url": "https://www.thehindu.com/business/Industry/from-seafarers-to-shipyards-indias-maritime-wake-up-call/article71857062.ece",
+     "source": "The Hindu, industry",
+     "published": "2026-12-25",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "SpiceJet crisis: Why cash-trapped airline has been asked to vacate office space at some airports — What we know so far",
+     "url": "https://www.livemint.com/companies/news/spicejet-crisis-why-cash-trapped-airline-has-been-asked-to-vacate-office-space-at-some-airports-what-we-know-so-far-11798266986202.html",
+     "source": "Mint, companies",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "UltraTech Cement gets ₹42 crore GST relief, but faces ₹3.33 crore interest and penalty | Here is why",
+     "url": "https://www.livemint.com/companies/news/ultratech-cement-gets-42-crore-gst-relief-but-faces-3-33-crore-interest-and-penalty-here-is-why-11798264107225.html",
+     "source": "Mint, companies",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "IITs, NITs emerge as chip talent hubs as semiconductor hiring gains pace",
+     "url": "https://www.business-standard.com/industry/news/iit-nit-campus-placements-semiconductor-hiring-chip-design-vlsi-engineering-jobs-india-126122600193_1.html",
+     "source": "Business Standard",
+     "published": "2026-12-26",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "Bombay HC crackdown on 100 entities selling fake Purplle cosmetics on Amazon, Flipkart, Meesho — what's the case?",
+     "url": "https://www.livemint.com/companies/news/bombay-hc-crackdown-on-100-entities-selling-fake-purplle-cosmetics-on-amazon-flipkart-meesho-whats-the-case-11798251516789.html",
+     "source": "Mint, companies",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Russian government says new equipment at oil plants will boost fuel supply",
+     "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/russian-government-says-new-equipment-at-oil-plants-will-boost-fuel-supply/137052080",
+     "source": "ET EnergyWorld",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Kavach, signalling upgrades help cut consequential train accidents by 95% in a decade",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/kavach-signalling-upgrades-help-cut-consequential-train-accidents-by-95-in-a-decade/article71858429.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Farmers’ health Capital in MSP: The need for Budget 2027",
+     "url": "https://www.thehindubusinessline.com/economy/agri-business/farmers-health-capital-in-msp-the-need-for-budget-2027/article71856789.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Coinbase ‘exploited’, ‘$86 million’ siphoned off, but chief says 'small amount' taken: Here's what happened",
+     "url": "https://www.livemint.com/companies/coinbase-exploited-86-million-siphoned-off-but-chief-says-small-amount-taken-heres-what-happened-11798255982359.html",
+     "source": "Mint, companies",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Mint Explainer | Rhenium in gold and why it’s a purity risk for buyers",
+     "url": "https://www.livemint.com/industry/india-gold-adulteration-rhenium-in-gold-purity-testing-indian-jewellery-trade-11798172503420.html",
+     "source": "Mint, industry",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Japan residents sue GLP to halt data centre project, first suit against developer",
+     "url": "https://www.livemint.com/companies/japan-residents-sue-glp-to-halt-data-centre-project-first-suit-against-developer-11798256147161.html",
+     "source": "Mint, companies",
+     "published": "2026-12-26",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "From monsoon shocks to shrinking farm share: How 2026 tested Indian agriculture and what must change in 2027",
+     "url": "https://www.thehindubusinessline.com/economy/agri-business/from-monsoon-shocks-to-shrinking-farm-share-how-2026-tested-indian-agriculture-and-what-must-change-in-2027/article71857211.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Indian animal agriculture in 2026: Key trends, challenges, and the road ahead for 2027",
+     "url": "https://www.thehindubusinessline.com/economy/agri-business/indian-animal-agriculture-in-2026-key-trends-challenges-and-the-road-ahead-for-2027/article71857237.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "All flights suspended at Srinagar airport for 2nd consecutive day amid snowfall",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/all-flights-suspended-at-srinagar-airport-for-2nd-consecutive-day-amid-snowfall/article71858397.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Indian oil companies face rising debt risks in FY27 as crude costs, LPG losses and capex pile up",
+     "url": "https://www.livemint.com/companies/news/indian-oil-companies-face-rising-debt-risks-in-fy27-as-crude-costs-lpg-losses-and-capex-pile-up-11798266552377.html",
+     "source": "Mint, companies",
+     "published": "2026-12-26",
+     "why": "Not about gas or AI."
+    },
+    {
+     "title": "Trader Mercuria Hires Former BP CEO Auchincloss as Chairman",
+     "url": "https://www.energyconnects.com/news/oil/2026/december/trader-mercuria-hires-former-bp-ceo-auchincloss-as-chairman/",
+     "source": "Energy Connects",
+     "published": "2026-12-24",
+     "why": "Not about gas or AI."
+    },
+    {
+     "title": "Safety concerns shadow India's 1,100-MT coal production target for 2027",
+     "url": "https://www.business-standard.com/industry/news/safety-concerns-shadow-india-s-1-100-mt-coal-production-target-for-2027-126122600154_1.html",
+     "source": "Business Standard",
+     "published": "2026-12-26",
+     "why": "Not about gas or AI."
+    }
+   ],
+   "failed": [
+    "PSU Watch: no stories in the feed"
+   ],
+   "feeds": 38,
+   "unread": 0
+  },
+  {
+   "day": "2026-12-26",
    "at": "2026-12-26T00:40:44+00:00",
    "by": "Llama 3.2",
    "model": "llama3.2",
@@ -777,6 +960,46 @@
    "basis": "article",
    "run": "20261226060419",
    "rank": 1
+  },
+  {
+   "id": "b0d804b28e932c31",
+   "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/gujarat-cm-launches-gujarat-city-gas-distribution-policy-2026-on-good-governance-day/137052029",
+   "title": "Gujarat CM launches 'Gujarat City Gas Distribution Policy, 2026' on Good Governance Day",
+   "source": "ET EnergyWorld",
+   "published": "2026-12-26",
+   "dateFrom": "feed",
+   "day": "2026-12-26",
+   "gas": true,
+   "ai": false,
+   "angle": "",
+   "topic": "Pipelines and networks",
+   "region": "India",
+   "importance": 2,
+   "why": "Gujarat CM launches new policy to promote city gas distribution, aiming to increase gas supply and reduce dependence on piped gas.",
+   "also": [],
+   "basis": "feed",
+   "run": "20261226124855",
+   "rank": 5
+  },
+  {
+   "id": "265435dd76e11460",
+   "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/gujarat-rolls-out-policy-to-provide-6000-to-ujjwala-households-switching-from-lpg-to-png/137053880",
+   "title": "Gujarat rolls out policy to provide ₹6,000 to Ujjwala households switching from LPG to PNG",
+   "source": "ET EnergyWorld",
+   "published": "2026-12-26",
+   "dateFrom": "feed",
+   "day": "2026-12-26",
+   "gas": true,
+   "ai": false,
+   "angle": "",
+   "topic": "Pipelines and networks",
+   "region": "India",
+   "importance": 2,
+   "why": "Gujarat launches policy to provide ₹6,000 to Ujjwala households switching from LPG to PNG, aiming to promote PNG usage.",
+   "also": [],
+   "basis": "feed",
+   "run": "20261226124855",
+   "rank": 4
   }
  ]
 }
