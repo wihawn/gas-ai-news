@@ -121,7 +121,7 @@ assert A.place(S("DataOne fined at Vineland, New Jersey, data center"), "Europe"
 assert A.clip("One two three. Four five six seven eight nine ten.", 20) == "One two three." and A.clip("aaa bbb ccc ddd", 9).endswith("…")
 
 pg = {"url": "https://p.com/news/2026/december/x", "title": "Pipeline wins approval"}
-assert A.day_on_page("<b>5/1/2027 expo</b><h1>Pipeline wins approval</h1><i>12/21/2026</i>", pg) == "2026-12-21" and A.day_on_page("<h1>Pipeline wins approval</h1><i>5/1/2027</i>", pg) == ""
+assert A.day_on_page("<b>5/1/2099 expo</b><h1>Pipeline wins approval</h1><i>12/21/2026</i>", pg) == "2026-12-21" and A.day_on_page("<h1>Pipeline wins approval</h1><i>5/1/2099</i>", pg) == ""
 web = ThreadingHTTPServer(("127.0.0.1", 0), A.Page); threading.Thread(target=web.serve_forever, daemon=True).start(); base = f"http://127.0.0.1:{web.server_port}"
 def code(path, method="GET", **h):
     try: return urllib.request.urlopen(urllib.request.Request(base + path, method=method, headers=h)).status
