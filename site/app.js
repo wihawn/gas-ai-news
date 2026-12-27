@@ -3,7 +3,7 @@
   const V = NewsView, $ = (id) => document.getElementById(id), KINDS = [...$("kinds").children, $("aside")], WEEK = "week";
   const TOPICS = ["LNG", "Prices and storage", "Pipelines and networks", "Production", "Power and data centers", "Policy and safety", "Companies and deals", "Technology"];
   const REGIONS = ["India", "Asia-Pacific", "Middle East", "Europe", "Africa", "Americas", "Global"];
-  const st = { kind: "all", region: "", topic: "", q: "", india: globalThis.location?.hash === "#india", day: "", days: [], runs: [], stories: [], week: [] };
+  const st = { kind: "all", region: "", topic: "", q: "", india: globalThis.location?.hash === "#india", day: "", days: [], runs: [], stories: [], week: [], recent: [] };
   const fill = (el, vals, first) => { el.innerHTML = `<option value="">${first}</option>` + vals.map((v) => `<option>${V.esc(v)}</option>`).join(""); };
   fill($("region"), REGIONS, "All regions"); fill($("topic"), TOPICS, "All topics");
   const get = async (u) => { const r = await fetch(u, { cache: "no-store" }); if (!r.ok) throw new Error(r.status); return r.json(); };
@@ -19,7 +19,7 @@
     for (const b of KINDS) { b.querySelector("b").textContent = n[b.dataset.kind]; b.setAttribute("aria-pressed", String(b.dataset.kind === st.kind)); }
     $("home").setAttribute("aria-pressed", String(st.india)); $("home").querySelector("b").textContent = (st.kind === "both" ? st.week : V.filter(st.stories, { kind: st.kind === "aside" ? "all" : st.kind })).filter(V.india).length;
     for (const k of ["region", "topic"]) $(k).className = st[k] ? "set" : "";
-    $("list").innerHTML = st.kind === "aside" ? V.aside(away, st) : V.stories(st.kind === "both" ? st.week : st.stories, st, st.week);
+    $("list").innerHTML = st.kind === "aside" ? V.aside(away, st) : V.stories(st.kind === "both" ? st.week : st.stories, st, st.week, st.recent);
   }
   function head() {
     const out = aside().length, n = V.counts(st.stories), r = st.runs[0]; if (!r) return;
@@ -30,7 +30,8 @@
   async function openDay(day) {
     try {
       const last = day === WEEK ? st.days[0] : day, week = await Promise.all(span(last).map((d) => load(d).catch(() => ({ runs: [], stories: [] })))), d = day === WEEK ? { runs: week.flatMap((x) => x.runs), stories: once(week.flatMap((x) => x.stories)) } : await load(day);
-      Object.assign(st, { day, runs: d.runs, stories: d.stories, week: once(week.flatMap((x) => x.stories)).filter((s) => s.gas && s.ai) });
+      Object.assign(st, { day, runs: d.runs, stories: d.stories, week: once(week.flatMap((x) => x.stories)).filter((s) => s.gas && s.ai),
+        recent: day === WEEK ? [] : once(week.flatMap((x) => x.stories)).filter((s) => s.day < day && s.day >= before(day, 3)) });
       $("day").value = day; draw(); head();
     } catch { $("status").textContent = "That day could not be loaded. Reload the page to try again."; }
   }

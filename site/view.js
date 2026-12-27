@@ -36,10 +36,11 @@
   const byTopic = (list, o) => [...new Set(list.map((s) => s.topic))].map((t) => [t, list.filter((s) => s.topic === t)]).sort((a, b) => b[1].length - a[1].length).map(([t, x]) => box(t, x, o)).join("");
 
   // week: the AI and gas stories of the last seven days, because most days have only one or two
-  function stories(list, f, week = []) {
+  // recent: the few days before, which fill the front on a quiet day, under a heading that says so
+  function stories(list, f, week = [], recent = []) {
     const l = filter(list, f).sort(order); n = 0;
-    if (!l.length) return `<p class="empty">${f.india && !f.q ? "No stories about India here. Try All, or another day." : "No stories match. Clear the search or pick another label."}</p>`;
     const plain = f.kind === "all" && !f.india && !f.region && !f.topic && !f.q;
+    if (!l.length && !(plain && recent.length)) return `<p class="empty">${f.india && !f.q ? "No stories about India here. Try All, or another day." : "No stories match. Clear the search or pick another label."}</p>`;
     if (!plain) {                                                  // a filtered view: the best few with notes, then the rest as a list
       const top = l.slice(0, 7), rest = l.slice(7);
       return `<div class="front one"><div><article class="lead rise ${kind(top[0])}" style="--n:${n++}">${inside(top[0], { tag: 1 })}</article>${top.length > 1 ? `<ul class="next rise" style="--n:${n++}">${top.slice(1).map((s) => item(s, { tag: 1 })).join("")}</ul>` : ""}</div></div>${rest.length ? `<div class="boxes">${byTopic(rest, { note: false, max: 20 })}</div>` : ""}`;
@@ -47,8 +48,10 @@
     const gas = l.filter((s) => s.gas), top = (gas.length ? gas : l).slice(0, 7), used = new Set(top.map((s) => s.url));
     const both = week.filter((s) => !used.has(s.url)).sort((a, b) => b.day.localeCompare(a.day) || order(a, b)), few = both.slice(0, 4);
     for (const s of both) used.add(s.url);
+    const more = gas.length < 6 ? recent.filter((s) => s.gas && !used.has(s.url)).sort(order).slice(0, top.length > 1 ? 6 : 9) : [];
+    const before = more.length ? `<section class="recent rise" style="--n:${n++}"><h2>From the days before</h2><ul class="next">${more.map((s) => item(s, { tag: 1 })).join("")}</ul></section>` : "";
     const rest = l.filter((s) => !used.has(s.url)), home = rest.filter((s) => s.gas && india(s));
-    return `<div class="front${few.length ? "" : " one"}"><div><article class="lead rise ${kind(top[0])}" style="--n:${n++}">${inside(top[0], { tag: 1 })}</article>${top.length > 1 ? `<ul class="next rise" style="--n:${n++}">${top.slice(1).map((s) => item(s, { tag: 1 })).join("")}</ul>` : ""}</div>${few.length ? `<aside class="week rise" style="--n:${n++}"><h2>Where AI meets gas</h2><ul>${few.map((s) => item(s)).join("")}</ul>${both.length > few.length ? `<button class="all" data-all="both">See all ${week.length} from the last seven days</button>` : ""}</aside>` : ""}</div>
+    return `<div class="front${few.length ? "" : " one"}"><div>${top.length ? `<article class="lead rise ${kind(top[0])}" style="--n:${n++}">${inside(top[0], { tag: 1 })}</article>` : `<p class="empty">No new stories on this day.</p>`}${top.length > 1 ? `<ul class="next rise" style="--n:${n++}">${top.slice(1).map((s) => item(s, { tag: 1 })).join("")}</ul>` : ""}${before}</div>${few.length ? `<aside class="week rise" style="--n:${n++}"><h2>Where AI meets gas</h2><ul>${few.map((s) => item(s)).join("")}</ul>${both.length > few.length ? `<button class="all" data-all="both">See all ${week.length} from the last seven days</button>` : ""}</aside>` : ""}</div>
 <div class="boxes">${box("India", home, { note: false })}${byTopic(rest.filter((s) => s.gas && !home.includes(s)), { note: false })}${box("AI and power", rest.filter((s) => !s.gas), { note: false })}</div>`;
   }
   function aside(list, f) {

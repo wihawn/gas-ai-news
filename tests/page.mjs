@@ -36,6 +36,6 @@ status = { running: false, text: "Done.", done: 1, total: 1, error: "" }; await 
 for (const n of [1, 0]) {
   site(["2026-12-27", n], ["2026-12-26", 11]); els.kinds.onclick({ target: { closest: () => ({ dataset: { kind: "all" } }) } });
   await els.run.onclick(); await tick(); assert.equal(els.day.value, "2026-12-27"); assert.match(els.status.textContent, new RegExp(`^${n} stories picked`));
-  assert.match(els.list.innerHTML, n ? /Story 0 of 2026-12-27/ : /class="empty"/);
+  assert.match(els.list.innerHTML, n ? /Story 0 of 2026-12-27/ : /class="empty">No new stories on this day/); assert.match(els.list.innerHTML, /From the days before[\s\S]*of 2026-12-26/);
 }
 console.log("Page tests passed."); process.exit(0);
