@@ -31,6 +31,7 @@ REGIONS = ["India", "Asia-Pacific", "Middle East", "Europe", "Africa", "Americas
 ANGLES = ["AI as a gas customer", "AI as a tool", "AI as a risk", "AI industry"]
 # Words used only to double-check Llama, never to decide alone.
 GAS_WORDS = re.compile(r"\b(natural gas|lng|fsru|flng|cng|png|biogas|biomethane|gas[- ](fired|field|fields|pipeline|pipelines|plant|plants|price|prices|futures|storage|supply|supplies|demand|grid|network|terminal|turbine|turbines|engine|engines|generators?|project|projects|production|producer|exports?|imports?|deal|development|assets?|distribution|utility|utilities|power|well|wells|flow|company|regulator|compression|trading|connections?)|liquefaction|regasification|feedgas|pipeline gas|oil and gas|ttf|henry hub|gail|petronet|pngrb|gazprom|ongc|igl|mgl|gspl|gspc|phmsa|piped gas|city gas|lpg)\b", re.I)
+SECTOR = re.compile(r"\boil (?:and|&) gas (?:sector|industry|outlook|companies|policy|in 20\d\d)\b", re.I)
 AI_WORDS = re.compile(r"\b(a\.?i\.?|artificial intelligence|machine learning|generative|chatbots?|llms?|data[- ]?cent(er|re)s?|openai|anthropic|nvidia|chatgpt|copilot|agentic)\b", re.I)
 
 ANY_GAS = re.compile(r"(?<!oil and )(?<!oil & )(?<!oil-and-)\b(gas|lng|cng|lpg|methane|biomethane)\b(?! station| price at the pump)", re.I)
@@ -399,6 +400,8 @@ def judge(c, budget):
             v["useful"] = bool(ENERGY_WORDS.search(whole)) and ask_one("power", c)
     if re.search(r"\b(phmsa|pngrb)\b", c["title"], re.I):
         said["gas"] = True                                 # the US and Indian gas pipeline regulators
+    if SECTOR.search(c["title"]):
+        said["gas"] = True                                 # an outlook on the oil and gas industry, which Llama calls "not gas"
     v.update(said)
     return v
 
