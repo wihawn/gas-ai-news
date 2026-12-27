@@ -101,6 +101,7 @@ S = lambda t, n="", text="", **k: {"title": t, "note": n, "text": text, "url": "
 for t, n in [("Norway’s Oil Production Plunges Nearly 9%", "Oil output fell. Gas production also dropped."), ("Shell to Exit Silicon Ranch, Completes Sprng Energy Sale", "It sold a solar and wind firm. Shell also sells gas."),
              ("China Becomes Even More Dependent on USA Ethane", "Imports of ethane surged. It is made from natural gas."), ("ADNOC, TAQA Achieve First Water at Treatment Plant", "The water plant serves oil and gas fields.")]:
     assert A.mostly_other(S(t, n)), t
+assert all(A.SECTOR.search(t) for t in ("India's oil & gas sector in 2027: The big risks", "Oil and Gas in 2026: OGJ editors on markets")) and not A.SECTOR.search("ONGC strikes two oil and gas discoveries")
 assert not A.mostly_other(S("BW Offshore agrees to raise stake in BW Opal", "", "The FPSO serves the Barossa gas field. The gas goes to Darwin LNG.")) and not A.mostly_other(S("Two LNG tankers hit", "Oil oil oil"))
 assert A.skip(S("Indian banks seek cyber insurance as AI risks mount", general=True)) and A.skip(S("Oil Falls as Trump Eases Iran Strike Fears", trade=True)) and A.skip(S("Rupee rises 8 paise", general=True))
 assert not A.skip(S("PJM Watchdog Wants Data Center Hookups Stopped", "The grid is short of capacity.", general=True)) and not A.skip(S("PHMSA extends comment period on pipeline repair criteria rule", trade=True))
