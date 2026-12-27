@@ -1,0 +1,412 @@
+{
+ "runs": [
+  {
+   "day": "2026-12-27",
+   "at": "2026-12-27T00:03:15+00:00",
+   "by": "Llama 3.2",
+   "model": "llama3.2",
+   "read": 54,
+   "kept": 1,
+   "aside": [
+    {
+     "title": "Housing sales fall 8% to 103,000 units across 9 cities in Oct-Dec: Report",
+     "url": "https://www.business-standard.com/industry/news/housing-sales-fall-8-to-103-000-units-across-9-cities-in-oct-dec-report-126122600464_1.html",
+     "source": "Business Standard",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Coworking firms lease record 17.9 mn sq ft office space in 2026: Colliers",
+     "url": "https://www.business-standard.com/industry/news/coworking-firms-lease-record-17-9-mn-sq-ft-office-space-in-2026-colliers-126122600417_1.html",
+     "source": "Business Standard",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Infosys, TCS new H-1B approvals jump in FY26, but registrations fall 90%",
+     "url": "https://www.business-standard.com/industry/news/infosys-tcs-new-h-1b-approvals-jump-in-fy26-but-registrations-fall-90-126122600268_1.html",
+     "source": "Business Standard",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Roots Ventures-backed Tradomate secures Sebi's stockbroker licence",
+     "url": "https://www.business-standard.com/companies/news/roots-ventures-backed-tradomate-secures-sebi-s-stockbroker-licence-126122600636_1.html",
+     "source": "Business Standard, companies",
+     "published": "2026-12-26",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "Grasim Industries plans to raise up to ₹1,380 crore from ADB via NCD issue",
+     "url": "https://www.business-standard.com/companies/news/grasim-industries-plans-to-raise-up-to-1-380-crore-from-adb-via-ncd-issue-126122600317_1.html",
+     "source": "Business Standard, companies",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "The Hidden Cost of the World’s Nuclear Revival",
+     "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Hidden-Cost-of-the-Worlds-Nuclear-Revival.html",
+     "source": "OilPrice.com",
+     "published": "2026-12-27",
+     "why": "About another fuel, with no mention of gas or AI."
+    },
+    {
+     "title": "Your security budget shouldn’t be set by the people who feel safest",
+     "url": "https://siliconangle.com/2026/12/26/your-security-budget-shouldnt-be-set-by-the-people-who-feel-safest/",
+     "source": "SiliconANGLE",
+     "published": "2026-12-26",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "Inside The U.S. Oil Play Unlocking Iraq’s 12 Million Bpd Megafield Reset",
+     "url": "https://oilprice.com/Energy/Crude-Oil/Inside-The-US-Oil-Play-Unlocking-Iraqs-12-Million-Bpd-Megafield-Reset.html",
+     "source": "OilPrice.com",
+     "published": "2026-12-27",
+     "why": "About another fuel, with no mention of gas or AI."
+    },
+    {
+     "title": "Don’t suppress the Jevons paradox. In the AI era, own it instead",
+     "url": "https://siliconangle.com/2026/12/26/dont-suppress-the-jevons-paradox-in-the-ai-era-own-it-instead/",
+     "source": "SiliconANGLE",
+     "published": "2026-12-26",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "Delhi Metro's Kashmere Gate station turns 24: 4.3-lakh passengers, cashless parking, 3-line interchange – how it evolved",
+     "url": "https://www.livemint.com/industry/infrastructure/delhi-metros-kashmere-gate-station-turns-24-4-3-lakh-passengers-cashless-parking-3-line-interchange-how-it-evolved-11798298966893.html",
+     "source": "Mint, industry",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Delhi property e-auction: NBCC sells 71 Sarojini Nagar apartments for ₹1,892 crore on govt's behalf; what company said",
+     "url": "https://www.livemint.com/industry/real-estate/delhi-property-e-auction-nbcc-sells-71-sarojini-nagar-apartments-for-1-892-crore-on-govts-behalf-what-company-said-11798278221902.html",
+     "source": "Mint, industry",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Hyderabad-Vijayawada highway to get 6 lanes: All about ₹10,287 cr project & how people will benefit; what CM Naidu said",
+     "url": "https://www.livemint.com/industry/infrastructure/hyderabadvijayawada-highway-to-get-6-lanes-all-about-10-287-crore-project-how-people-will-benefit-what-cm-sai-11798286991378.html",
+     "source": "Mint, industry",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Who is Erez Israeli? Meet Dr. Reddy’s CEO who is stepping down after nearly nine years; here's why he resigned",
+     "url": "https://www.livemint.com/companies/people/who-is-erez-israeli-meet-dr-reddy-s-ceo-who-is-stepping-down-after-nearly-nine-years-heres-why-he-resigned-11798269512043.html",
+     "source": "Mint, companies",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Mexico’s Utility Grants Approval To 46 Renewable Energy Projects",
+     "url": "https://www.energyconnects.com/news/utilities/2026/december/mexico-s-utility-grants-approval-to-46-renewable-energy-projects/",
+     "source": "Energy Connects",
+     "published": "2026-12-25",
+     "why": "About another fuel, with no mention of gas or AI."
+    },
+    {
+     "title": "₹6.39 crore salary, hundreds of applicants a week; yet these AI jobs still can’t find enough takers — Here’s why",
+     "url": "https://www.livemint.com/companies/news/639-crore-salary-hundreds-of-applicants-a-week-yet-ai-safety-jobs-still-can-t-find-enough-takers-here-s-why-11798300953643.html",
+     "source": "Mint, companies",
+     "published": "2026-12-26",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "Call to harmonise economic progress with India’s cultural and spiritual heritage",
+     "url": "https://www.thehindu.com/news/national/andhra-pradesh/kanchi-shankaracharya-praises-sri-city-md-for-local-job-creation/article71859542.ece",
+     "source": "The Hindu, industry",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "DRDO asks Bharat Forge-led consortium to form SPV for ₹15,000 crore AMCA fighter prototype project",
+     "url": "https://www.livemint.com/companies/news/drdo-asks-bharat-forge-led-consortium-to-form-spv-for-15-000-crore-amca-fighter-prototype-project-11798306826447.html",
+     "source": "Mint, companies",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Ambuja Cements gets GST orders involving ₹102 crore in tax & penalty; plans to file appeal",
+     "url": "https://www.thehindu.com/business/Industry/ambuja-cements-gets-gst-orders-involving-102-crore-in-tax-penalty-plans-to-file-appeal/article71860117.ece",
+     "source": "The Hindu, industry",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Noida International Airport starts operations; Uttar Pradesh develops 13 airports under UDAN scheme: Check complete list",
+     "url": "https://www.livemint.com/industry/infrastructure/noida-international-airport-starts-operations-uttar-pradesh-develops-13-airports-under-udan-scheme-check-complete-list-11798275389754.html",
+     "source": "Mint, industry",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+     "source": "TechCrunch AI",
+     "published": "2026-12-27",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "India's fiscal deficit seen narrowing to 4-4.1% in FY28, debt ratio to fall",
+     "url": "https://www.thehindubusinessline.com/economy/indias-fiscal-deficit-seen-narrowing-to-4-41-in-fy28-debt-ratio-to-fall/article71858399.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "SpiceJet denies fund diversion, says Ajay Singh invested over ₹500 crore",
+     "url": "https://www.business-standard.com/companies/news/spicejet-denies-fund-diversion-says-ajay-singh-invested-over-500-crore-126122600566_1.html",
+     "source": "Business Standard, companies",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Delhi-Mumbai Expressway to get new interchange near Rajasthan's Dausa-Bandikui industrial hub? Here's what we know",
+     "url": "https://www.livemint.com/industry/infrastructure/delhimumbai-expressway-to-get-new-interchange-near-rajasthans-dausa-bandikui-industrial-hub-heres-what-we-know-11798304825037.html",
+     "source": "Mint, industry",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Who is Anupam Kumar? Why KFC and Pizza Hut India operator Devyani International CFO resigned, and what's next",
+     "url": "https://www.livemint.com/companies/people/who-is-anupam-kumar-why-kfc-and-pizza-hut-india-operator-devyani-international-cfo-resigned-and-whats-next-11798270899906.html",
+     "source": "Mint, companies",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "ICSI sees record turnout in council polls; women elected across all regions",
+     "url": "https://www.business-standard.com/industry/news/icsi-sees-record-turnout-in-council-polls-women-elected-across-all-regions-126122600529_1.html",
+     "source": "Business Standard",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Who is R Anandakrishnan? Why the TVS veteran resigned from Sundaram Clayton board—and what’s next",
+     "url": "https://www.livemint.com/companies/people/who-is-r-anandakrishnan-why-the-tvs-veteran-resigned-from-sundaram-clayton-board-and-what-s-next-11798283279179.html",
+     "source": "Mint, companies",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Bank of Maharashtra’s ₹92 cr cyberattack: What's Pune auto driver’s connection to case? Details here",
+     "url": "https://www.livemint.com/companies/news/bank-of-maharashtra-rs-92-crore-cyberattack-what-pune-auto-driver-s-connection-to-case-details-how-fraud-happened-11798276203534.html",
+     "source": "Mint, companies",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Akshayakalpa targets ₹850 crore revenue in FY27; high-protein milk crosses ₹100-crore ARR",
+     "url": "https://www.thehindubusinessline.com/companies/akshayakalpa-targets-850-crore-revenue-in-fy27-high-protein-milk-crosses-100-crore-arr/article71859733.ece",
+     "source": "BusinessLine, companies",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "GMR Hyd Intl Airport crosses 100-destination milestone",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/gmr-hyd-intl-airport-crosses-100-destination-milestone/article71858689.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "India's first space unicorn Skyroot to build ₹400 crore rocket campus in Andhra Pradesh: What's inside?",
+     "url": "https://www.livemint.com/companies/news/indias-first-space-unicorn-skyroot-to-build-400-crore-rocket-campus-in-andhra-pradesh-whats-inside-11798288832269.html",
+     "source": "Mint, companies",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Ambuja Cements gets GST orders involving ₹102 cr in tax & penalty, plans to file appeal",
+     "url": "https://www.thehindubusinessline.com/companies/ambuja-cements-gets-gst-orders-involving-102-cr-in-tax-penalty-plans-to-file-appeal/article71858848.ece",
+     "source": "BusinessLine, companies",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Samsonite sharpens India’s export push as American Tourister demand rises",
+     "url": "https://www.thehindu.com/business/Industry/samsonite-sharpens-indias-export-push-as-american-tourister-demand-rises/article71859760.ece",
+     "source": "The Hindu, industry",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+     "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+     "source": "TechCrunch AI",
+     "published": "2026-12-26",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "BHEL clears key testing milestone for propulsion systems of 80 Vande Bharat trains | Key Details",
+     "url": "https://www.livemint.com/companies/news/bhel-clears-key-testing-milestone-for-propulsion-systems-of-80-vande-bharat-trains-key-details-11798269750012.html",
+     "source": "Mint, companies",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "SpiceJet denies fund diversion, calls Ajay Singh property claims false; what about pending salaries and flights?",
+     "url": "https://www.livemint.com/companies/news/spicejet-denies-fund-diversion-calls-ajay-singh-property-claims-false-what-about-pending-salaries-and-flights-11798286129612.html",
+     "source": "Mint, companies",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "SpiceJet denies fund diversion allegations, says efforts underway to revive airline",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/spicejet-denies-fund-diversion-allegations-says-efforts-underway-to-revive-airline/article71859024.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "High waste cotton price hits open end spinning mills",
+     "url": "https://www.thehindu.com/news/cities/Coimbatore/high-waste-cotton-price-hits-open-end-spinning-mills/article71859732.ece",
+     "source": "The Hindu, industry",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Govt targets award of ₹3,619 crore offshore seismic survey contracts in January",
+     "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/govt-targets-award-of-3619-crore-offshore-seismic-survey-contracts-in-january/137056956",
+     "source": "ET EnergyWorld",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Bharat Forge beats Tata and L&T to build India’s fifth-generation fighter; Baba Kalyani calls it ‘defining moment’",
+     "url": "https://www.livemint.com/companies/news/bharat-forge-beats-tata-and-l-t-to-build-india-s-fifth-generation-fighter-baba-kalyani-calls-it-defining-moment-11798272343771.html",
+     "source": "Mint, companies",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Cyberattacks hit SBI, BoI, 6 other Indian banks: Is your bank on the list? What happened? How to keep your money safe",
+     "url": "https://www.livemint.com/industry/banking/cyberattacks-hit-sbi-boi-6-other-indian-banks-is-your-bank-on-the-list-what-happened-how-to-keep-your-money-safe-11798292058625.html",
+     "source": "Mint, industry",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "EU trade pact opens doors for Indian exporters, but tough standards pose challenge",
+     "url": "https://www.thehindubusinessline.com/economy/eu-trade-pact-opens-doors-for-indian-exporters-but-tough-standards-pose-challenge/article71858902.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Dubai issues new rental laws: Judges-only hearings, 50% fee refund, and mandatory lease registration — What to know",
+     "url": "https://www.livemint.com/industry/real-estate/dubai-issues-new-rental-laws-judges-only-hearings-50-fee-refund-and-mandatory-lease-registration-what-to-know-11798304491777.html",
+     "source": "Mint, industry",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Gold prices slide, lenders feel the heat: Why RBI is weighing relief for gold loan NBFCs, borrowers",
+     "url": "https://www.livemint.com/industry/banking/gold-prices-slide-lenders-feel-the-heat-why-rbi-is-weighing-relief-for-gold-loan-nbfcs-borrowers-11798285244218.html",
+     "source": "Mint, industry",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "The Warren Buffett shield is ticking: Who guards Berkshire and its $400 billion cash pile after 2034?",
+     "url": "https://www.livemint.com/companies/news/the-warren-buffett-shield-is-ticking-who-guards-berkshire-and-its-400-billion-cash-pile-after-2034-11798301061587.html",
+     "source": "Mint, companies",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "India-UK free trade deal implementation propels ties in 2026",
+     "url": "https://www.thehindubusinessline.com/economy/india-uk-free-trade-deal-implementation-propels-ties-in-2026/article71858570.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-26",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "Wheat sowing falls 7.6% so far, raising output concerns",
+     "url": "https://www.thehindubusinessline.com/economy/agri-business/wheat-sowing-falls-76-so-far-raising-output-concerns/article71858895.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Today’s Gold Rate in India: Gold prices steady in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur",
+     "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-december-26-2026/article71858644.ece",
+     "source": "BusinessLine, commodities",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Today’s Gold Rate in India: Gold prices steady in Delhi, Mumbai, Kolkata, Chennai, Bengaluru",
+     "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-26-2026/article71858643.ece",
+     "source": "BusinessLine, commodities",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Crude Check: Bears thwart recovery",
+     "url": "https://www.thehindubusinessline.com/portfolio/commodity-analysis/crude-checkbears-thwart-recovery/article71858591.ece",
+     "source": "BusinessLine, commodities",
+     "published": "2026-12-26",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "India achieves 44% of FY27 offshore drilling target in first seven months",
+     "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/india-achieves-44-of-fy27-offshore-drilling-target-in-first-seven-months/137057053",
+     "source": "ET EnergyWorld",
+     "published": "2026-12-26",
+     "why": "Not about gas or AI."
+    },
+    {
+     "title": "7 Commodities That Could Choke the Clean Energy Boom",
+     "url": "https://oilprice.com/Metals/Commodities/7-Commodities-That-Could-Choke-the-Clean-Energy-Boom.html",
+     "source": "OilPrice.com",
+     "published": "2026-12-26",
+     "why": "Not about gas or AI."
+    },
+    {
+     "title": "Trump Signs Farm Policy Package in Biofuel Boost",
+     "url": "https://www.rigzone.com/news/wire/trump_signs_farm_policy_package_in_biofuel_boost-26-dec-2026-185403-article/",
+     "source": "Rigzone",
+     "published": "2026-12-26",
+     "why": "Not about gas or AI."
+    },
+    {
+     "title": "SoftBank hits pause on SB Energy IPO as Masayoshi Son’s $500 billion AI dream runs into a funding hurdle",
+     "url": "https://www.livemint.com/companies/news/why-masayoshi-sons-500-billion-data-center-bet-is-getting-tested-by-unit-ipo-pause-11798280842896.html",
+     "source": "Mint, companies",
+     "published": "2026-12-26",
+     "why": "Already on the page: \"Masayoshi Son's $500 Billion Data Center Bet Tested by Unit IPO Pause\"."
+    }
+   ],
+   "failed": [
+    "PSU Watch: no stories in the feed"
+   ],
+   "feeds": 38,
+   "unread": 0
+  }
+ ],
+ "stories": [
+  {
+   "id": "4f3b4034c05b3343",
+   "url": "https://www.energyconnects.com/news/gas-lng/2026/december/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban/",
+   "title": "Russian LNG Rushes to Make It to EU Before Looming Import Ban",
+   "source": "Energy Connects",
+   "published": "2026-12-26",
+   "dateFrom": "feed",
+   "day": "2026-12-27",
+   "gas": true,
+   "ai": false,
+   "angle": "",
+   "topic": "LNG",
+   "region": "Europe",
+   "importance": 2,
+   "why": "Tankers carrying Russian liquefied natural gas are rushing to make it to the European Union by New Year’s Eve, as the region’s ban on seaborne supplies from the country looms.",
+   "also": [],
+   "basis": "feed",
+   "run": "20261227053103",
+   "rank": 5
+  }
+ ]
+}
