@@ -23,7 +23,7 @@
   }
   function head() {
     const out = aside().length, n = V.counts(st.stories), r = st.runs[0]; if (!r) return;
-    $("status").textContent = `${n.all} stories picked from ${n.all + out}`;
+    $("status").textContent = `${n.all} ${n.all === 1 ? "story" : "stories"} picked from ${n.all + out}`;
     const lost = (r.failed || []).map((x) => x.split(":")[0]);
     $("how").textContent = `Last sorted ${V.niceDay(r.day, { day: "numeric", month: "long" })} at ${clock(r.at)}, India time${r.feeds ? `, from ${r.feeds - lost.length} news feeds` : ""}.${lost.length ? ` Could not read ${lost.join(", ")}.` : ""}${r.unread ? ` ${r.unread} stories were left for the next run.` : ""}`;
   }

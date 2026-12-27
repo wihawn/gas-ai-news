@@ -8,6 +8,9 @@
   const order = (a, b) => rank(b) - rank(a) || (b.published || "").localeCompare(a.published || "") || a.title.localeCompare(b.title);
   const same = (a, b) => (a || "").toLowerCase().replace(/[^a-z0-9]/g, "") === (b || "").toLowerCase().replace(/[^a-z0-9]/g, "");
   const paper = (x) => String(x ?? "").split(",")[0];              // "BusinessLine, companies" is one paper's section
+  // Two headlines on one event: half of the shorter one's words and figures, and at least three, are in the other.
+  const words = (s) => new Set((s.title.toLowerCase().match(/[a-z]{4,}|\d+/g) || []).filter((w) => !/^(from|with|over|says|that|after)$/.test(w)));
+  const twin = (a, b) => { const x = words(a), y = words(b), k = [...x].filter((w) => y.has(w)).length; return k >= 3 && k * 2 >= Math.min(x.size, y.size); };
   let n = 0;                                                       // the place of each block in the opening animation
 
   const india = (s) => s.region === "India" || /\b(India|Indian|India’s|India's)\b/.test(s.title);
@@ -48,7 +51,7 @@
     const gas = l.filter((s) => s.gas), top = (gas.length ? gas : l).slice(0, 7), used = new Set(top.map((s) => s.url));
     const both = week.filter((s) => !used.has(s.url)).sort((a, b) => b.day.localeCompare(a.day) || order(a, b)), few = both.slice(0, 4);
     for (const s of both) used.add(s.url);
-    const more = gas.length < 6 ? recent.filter((s) => s.gas && !used.has(s.url)).sort(order).slice(0, top.length > 1 ? 6 : 9) : [];
+    const more = gas.length < 6 ? recent.filter((s) => s.gas && !used.has(s.url)).sort(order).reduce((a, s) => [...top, ...a].some((x) => twin(x, s)) ? a : [...a, s], []).slice(0, top.length > 1 ? 6 : 9) : [];
     const before = more.length ? `<section class="recent rise" style="--n:${n++}"><h2>From the days before</h2><ul class="next">${more.map((s) => item(s, { tag: 1 })).join("")}</ul></section>` : "";
     const rest = l.filter((s) => !used.has(s.url)), home = rest.filter((s) => s.gas && india(s));
     return `<div class="front${few.length ? "" : " one"}"><div>${top.length ? `<article class="lead rise ${kind(top[0])}" style="--n:${n++}">${inside(top[0], { tag: 1 })}</article>` : `<p class="empty">No new stories on this day.</p>`}${top.length > 1 ? `<ul class="next rise" style="--n:${n++}">${top.slice(1).map((s) => item(s, { tag: 1 })).join("")}</ul>` : ""}${before}</div>${few.length ? `<aside class="week rise" style="--n:${n++}"><h2>Where AI meets gas</h2><ul>${few.map((s) => item(s)).join("")}</ul>${both.length > few.length ? `<button class="all" data-all="both">See all ${week.length} from the last seven days</button>` : ""}</aside>` : ""}</div>
