@@ -1,0 +1,243 @@
+{
+ "runs": [
+  {
+   "day": "2026-12-28",
+   "at": "2026-12-28T00:16:07+00:00",
+   "by": "Llama 3.2",
+   "model": "llama3.2",
+   "read": 28,
+   "kept": 2,
+   "aside": [
+    {
+     "title": "Google rolls out safeguards to stop Gemini from being used to break cryptography",
+     "url": "https://siliconangle.com/2026/12/27/google-rolls-out-safeguards-to-stop-gemini-from-being-used-to-break-cryptography/",
+     "source": "SiliconANGLE",
+     "published": "2026-12-28",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "Trump flip-flops on chip export bill, says he won’t sign it after all, but will allow it to become law",
+     "url": "https://siliconangle.com/2026/12/27/trump-flip-flops-on-chip-export-bill-says-he-wont-sign-it-after-all-but-will-allow-it-to-become-law/",
+     "source": "SiliconANGLE",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Once a Premium+ perk, X’s long-form Articles are now free for anyone to publish",
+     "url": "https://siliconangle.com/2026/12/27/once-a-premium-perk-xs-long-form-articles-are-now-free-for-anyone-to-publish/",
+     "source": "SiliconANGLE",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "More than 50 Chinese payment firms targeted by hackers using AI tools",
+     "url": "https://siliconangle.com/2026/12/27/more-than-50-chinese-payment-firms-targeted-by-hackers-using-ai-tools/",
+     "source": "SiliconANGLE",
+     "published": "2026-12-28",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "Ghaziabad land pooling gets a new twist: Landowners can choose 25% developed plots or 50% raw land: Who is eligible?",
+     "url": "https://www.livemint.com/industry/infrastructure/ghaziabad-land-pooling-gets-a-new-twist-landowners-can-choose-25-developed-plots-or-50-raw-land-who-is-eligible-11798383008724.html",
+     "source": "Mint, industry",
+     "published": "2026-12-27",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Saraswat Bank’s digital channels, internet banking on hold amid cyber incident: How customers can keep accounts safe",
+     "url": "https://www.livemint.com/companies/news/saraswat-bank-s-digital-channels-internet-banking-on-hold-amid-cyber-incident-how-customers-can-keep-accounts-safe-11798393067353.html",
+     "source": "Mint, companies",
+     "published": "2026-12-27",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Why H-1B approvals surged for Infosys and TCS even as registrations plunged over 90%: All you need to know",
+     "url": "https://www.livemint.com/companies/news/why-h-1b-approvals-surged-for-infosys-and-tcs-even-as-registrations-plunged-over-90-all-you-need-to-know-11798383392757.html",
+     "source": "Mint, companies",
+     "published": "2026-12-27",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Netflix pays nearly $4 billion for next two FIFA World Cups, but why are US lawmakers raising concerns?",
+     "url": "https://www.livemint.com/companies/news/netflix-pays-nearly-4-billion-for-next-two-fifa-world-cups-but-why-are-us-lawmakers-raising-concerns-11798392061062.html",
+     "source": "Mint, companies",
+     "published": "2026-12-27",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Yes Bank to consider fundraising amid reports of SMFG plans to up stake",
+     "url": "https://www.livemint.com/companies/news/yes-bank-to-consider-fundraising-amid-reports-of-smfg-plans-to-up-stake-11798387140145.html",
+     "source": "Mint, companies",
+     "published": "2026-12-27",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Asia-Pacific ends 2026 on high cyber alert",
+     "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+     "source": "TechCrunch AI",
+     "published": "2026-12-27",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "Mercedes-Benz CEO wants business model overhaul as China sales plunge 31%: What’s driving the change?",
+     "url": "https://www.livemint.com/companies/news/mercedesbenz-ceo-wants-business-model-overhaul-as-china-sales-plunge-31-per-cent-what-s-driving-the-change-11798378544657.html",
+     "source": "Mint, companies",
+     "published": "2026-12-27",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Japan Life Insurers Revamp Products in Battle for Savings",
+     "url": "https://www.livemint.com/companies/japan-life-insurers-revamp-products-in-battle-for-savings-11798406831229.html",
+     "source": "Mint, companies",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Inspire by Duolingo, Hyderabad CEO announces 12-days paid break for 100+ employees, wins internet: ‘Need to apply here’",
+     "url": "https://www.livemint.com/companies/news/inspire-by-duolingo-hyderabad-ceo-announces-12-days-paid-break-for-100-employees-wins-internet-need-to-apply-here-11798386567412.html",
+     "source": "Mint, companies",
+     "published": "2026-12-27",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Railways’ achievements in 2026: Vande Bharat Sleeper, hydrogen trains, new routes and what changed for passengers",
+     "url": "https://www.livemint.com/industry/infrastructure/railways-achievements-in-2026-vande-bharat-sleeper-hydrogen-trains-new-routes-and-what-changed-for-passengers-11798382192136.html",
+     "source": "Mint, industry",
+     "published": "2026-12-27",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Govt may sell ₹3,500 crore BSNL land parcel, eyes wider asset monetisation",
+     "url": "https://www.business-standard.com/industry/news/govt-may-sell-3-500-crore-bsnl-land-parcel-eyes-wider-asset-monetisation-126122700605_1.html",
+     "source": "Business Standard",
+     "published": "2026-12-27",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Axis Bank reports cyber incident amid spate of attacks on Indian lenders",
+     "url": "https://www.business-standard.com/companies/news/axis-bank-reports-cyber-incident-amid-spate-of-attacks-on-indian-lenders-126122700798_1.html",
+     "source": "Business Standard, companies",
+     "published": "2026-12-27",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Yes Bank board to weigh equity fundraise amid reports of SMBC stake hike",
+     "url": "https://www.business-standard.com/companies/news/yes-bank-board-to-weigh-equity-fundraise-amid-reports-of-smbc-stake-hike-126122700650_1.html",
+     "source": "Business Standard, companies",
+     "published": "2026-12-27",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Newgen Software founder, chairman and MD Diwakar Nigam passes away",
+     "url": "https://www.business-standard.com/companies/news/newgen-software-founder-chairman-and-md-diwakar-nigam-passes-away-126122700603_1.html",
+     "source": "Business Standard, companies",
+     "published": "2026-12-27",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+     "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+     "source": "TechCrunch AI",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Ex-Citi banker Pramit Jhaveri onboards Akasa Air as minority investor",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/ex-citi-banker-pramit-jhaveri-onboards-akasa-air-as-minority-investor/article71862115.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-27",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Who was Diwakar Nigam? Newgen Software founder-CMD passes away; the IIT alumnus was NASSCOM founding member",
+     "url": "https://www.livemint.com/companies/people/who-was-diwakar-nigam-newgen-software-founder-cmd-passes-away-the-iit-alumnus-was-nasscom-founding-member-11798380395595.html",
+     "source": "Mint, companies",
+     "published": "2026-12-27",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Textile Ministry eyes wider exporter base to achieve $100-billion target, leverage FTAs",
+     "url": "https://www.thehindubusinessline.com/economy/textile-ministry-eyes-wider-exporter-base-to-achieve-100-billion-target-leverage-ftas/article71862233.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-27",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "India plans common framework to curb misleading health product ads",
+     "url": "https://www.livemint.com/industry/advertising/cdsco-draft-guidelines-misleading-ads-drugs-cosmetics-medical-devices-india-11798085000942.html",
+     "source": "Mint, industry",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+     "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+     "source": "TechCrunch AI",
+     "published": "2026-12-28",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "BLS International Services eyes France-based TLScontact",
+     "url": "https://www.thehindubusinessline.com/companies/bls-international-services-eyes-france-based-tlscontact/article71861599.ece",
+     "source": "BusinessLine, companies",
+     "published": "2026-12-27",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Axis Bank says it detected cybersecurity incident but no impact on operations",
+     "url": "https://www.thehindu.com/business/Industry/axis-bank-says-it-detected-cybersecurity-incident-but-no-impact-on-operations/article71862963.ece",
+     "source": "The Hindu, industry",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    }
+   ],
+   "failed": [
+    "PSU Watch: no stories in the feed"
+   ],
+   "feeds": 38,
+   "unread": 0
+  }
+ ],
+ "stories": [
+  {
+   "id": "547085b4b6363e16",
+   "url": "https://www.energyconnects.com/news/gas-lng/2026/december/eu-s-gas-buffer-depletion-slows-with-stocks-back-at-2021-levels/",
+   "title": "EU’s Gas-Buffer Depletion Slows With Stocks Back at 2021 Levels",
+   "source": "Energy Connects",
+   "published": "2026-12-26",
+   "dateFrom": "feed",
+   "day": "2026-12-28",
+   "gas": true,
+   "ai": false,
+   "angle": "",
+   "topic": "LNG",
+   "region": "Europe",
+   "importance": 1,
+   "why": "EU gas buffer levels slowed to 2021 levels, indicating a decrease in depletion.",
+   "also": [],
+   "basis": "feed",
+   "run": "20261228054511",
+   "rank": 3
+  },
+  {
+   "id": "fcadf059076389de",
+   "url": "https://www.powermag.com/navigating-speed-to-power-in-2027-cross-currents-challenge-grids-utilities-and-large-load-customers/",
+   "title": "Navigating Speed-to-Power in 2027: Cross Currents Challenge Grids, Utilities and Large Load Customers",
+   "source": "POWER magazine",
+   "published": "2026-12-28",
+   "dateFrom": "feed",
+   "day": "2026-12-28",
+   "gas": false,
+   "ai": true,
+   "angle": "",
+   "topic": "Power and data centers",
+   "region": "Americas",
+   "importance": 1,
+   "why": "Historically rising electricity demand from AI, cloud computing and industrial electrification is expected to challenge grids and utilities in 2027.",
+   "also": [],
+   "basis": "article",
+   "run": "20261228054511",
+   "rank": 0
+  }
+ ]
+}
