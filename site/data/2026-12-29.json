@@ -1,0 +1,1817 @@
+{
+ "runs": [
+  {
+   "day": "2026-12-29",
+   "at": "2026-12-29T03:22:16+00:00",
+   "by": "Llama 3.2",
+   "model": "llama3.2",
+   "read": 200,
+   "kept": 30,
+   "aside": [
+    {
+     "title": "Cert-In flags actively exploited Apple flaw, urges users to update devices",
+     "url": "https://www.business-standard.com/industry/news/cert-in-flags-actively-exploited-apple-flaw-urges-users-to-update-devices-126122800452_1.html",
+     "source": "Business Standard",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Govt sensitive on high airfares, intervenes in extraordinary cases: Naidu",
+     "url": "https://www.business-standard.com/industry/aviation/govt-sensitive-on-high-airfares-intervenes-in-extraordinary-cases-naidu-126122800500_1.html",
+     "source": "Business Standard, industry",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "SpiceJet in talks with investors, no shutdown plans: CMD Ajay Singh",
+     "url": "https://www.business-standard.com/companies/news/spicejet-in-talks-with-investors-no-shutdown-plans-cmd-ajay-singh-126122800431_1.html",
+     "source": "Business Standard, industry",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Ceigall India gets shareholders' nod to raise ₹1,000 cr for growth plans",
+     "url": "https://www.business-standard.com/companies/news/ceigall-india-gets-shareholders-nod-to-raise-1-000-cr-for-growth-plans-126122800553_1.html",
+     "source": "Business Standard, companies",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "The Energy Ramifications of Trump’s Attack on Cuba",
+     "url": "https://heatmap.news/politics/cuba-attacks",
+     "source": "Heatmap",
+     "published": "2026-12-29",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Shift Key Classic: The Year China Shocked the World",
+     "url": "https://heatmap.news/podcast/shift-key-classic-170-china",
+     "source": "Heatmap",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "AlphaGen Executive Questions Return to Regulated Generation as PJM Seeks New Capacity",
+     "url": "https://www.powermag.com/alphagen-executive-questions-return-to-regulated-generation-as-pjm-seeks-new-capacity/",
+     "source": "POWER magazine",
+     "published": "2026-12-29",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "U.S. Oil Reserve Sinks to 255.7 Million Barrels, Lowest Since 1982",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Oil-Reserve-Sinks-to-2557-Million-Barrels-Lowest-Since-1982.html",
+     "source": "OilPrice.com",
+     "published": "2026-12-28",
+     "why": "About another fuel, with no mention of gas or AI."
+    },
+    {
+     "title": "U.S. Goods Trade Deficit Hits Record as Gulf Coast Crude Exports Slump",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Goods-Trade-Deficit-Hits-Record-as-Gulf-Coast-Crude-Exports-Slump.html",
+     "source": "OilPrice.com",
+     "published": "2026-12-29",
+     "why": "About another fuel, with no mention of gas or AI."
+    },
+    {
+     "title": "Why Iraq Won't Leave OPEC in 2027",
+     "url": "https://oilprice.com/Energy/Crude-Oil/Why-Iraq-Wont-Leave-OPEC-in-2027.html",
+     "source": "OilPrice.com",
+     "published": "2026-12-29",
+     "why": "About another fuel, with no mention of gas or AI."
+    },
+    {
+     "title": "Rare Earth Stocks Climb as Trump Lets China Chip Bill Pass",
+     "url": "https://oilprice.com/Metals/Commodities/Rare-Earth-Stocks-Climb-as-Trump-Lets-China-Chip-Bill-Pass.html",
+     "source": "OilPrice.com",
+     "published": "2026-12-28",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "Where Investors Are Turning in 2027 as Easy AI Profits Dry Up",
+     "url": "https://oilprice.com/Energy/Energy-General/Where-Investors-Are-Turning-in-2027-as-Easy-AI-Profits-Dry-Up.html",
+     "source": "OilPrice.com",
+     "published": "2026-12-29",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "Asia Bargains for Better Term Oil Supply Deals for 2027",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Asia-Bargains-for-Better-Term-Oil-Supply-Deals-for-2027.html",
+     "source": "OilPrice.com",
+     "published": "2026-12-28",
+     "why": "About another fuel, with no mention of gas or AI."
+    },
+    {
+     "title": "India Adds Record Renewable Energy Capacity in 2026",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/India-Adds-Record-Renewable-Energy-Capacity-in-2026.html",
+     "source": "OilPrice.com",
+     "published": "2026-12-29",
+     "why": "About another fuel, with no mention of gas or AI."
+    },
+    {
+     "title": "Maharashtra Revises Rooftop Solar Banking and Surplus Power Settlement Rules",
+     "url": "https://www.mercomindia.com/maharashtra-revises-rooftop-solar-banking-and-surplus-power-settlement-rules",
+     "source": "Mercom India",
+     "published": "2026-12-29",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Researchers take control of Amazon’s Health AI assistant with plain-English prompts",
+     "url": "https://siliconangle.com/2026/12/28/researchers-take-control-of-amazons-health-ai-assistant-with-plain-english-prompts/",
+     "source": "SiliconANGLE",
+     "published": "2026-12-29",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "Hackers breach Ansible Galaxy automation workflow registry",
+     "url": "https://siliconangle.com/2026/12/28/hackers-breach-ansible-galaxy-automation-workflow-registry/",
+     "source": "SiliconANGLE",
+     "published": "2026-12-29",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "Anthropic removes Claude Desktop module that collected user device data",
+     "url": "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/",
+     "source": "SiliconANGLE",
+     "published": "2026-12-29",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "Myndlab’s AI app builder now has users approve designs before its agents start coding",
+     "url": "https://siliconangle.com/2026/12/28/myndlabs-ai-app-builder-now-has-users-approve-designs-before-its-agents-start-coding/",
+     "source": "SiliconANGLE",
+     "published": "2026-12-29",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "Singapore charges Megaspeed over Nvidia server shipments",
+     "url": "https://siliconangle.com/2026/12/28/singapore-charges-megaspeed-over-nvidia-server-shipments/",
+     "source": "SiliconANGLE",
+     "published": "2026-12-29",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "Donut Robotics to show off a humanoid robot users control with their brain waves",
+     "url": "https://siliconangle.com/2026/12/28/donut-robotics-to-show-off-a-humanoid-robot-users-control-with-their-brain-waves/",
+     "source": "SiliconANGLE",
+     "published": "2026-12-29",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Russian Group Begins Bringing Türkiye’s First Nuclear Power Plant Online",
+     "url": "https://www.powermag.com/russian-group-begins-bringing-turkiyes-first-nuclear-power-plant-online/",
+     "source": "POWER magazine",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Understanding OpenAI’s Skydive: It’s a copilot seat, not an autopilot",
+     "url": "https://siliconangle.com/2026/12/28/understanding-openais-skydive-its-a-co-pilot-seat-not-an-autopilot/",
+     "source": "SiliconANGLE",
+     "published": "2026-12-29",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "Balcony solar took off in the US in 2026. What’s in store for 2027?",
+     "url": "https://www.canarymedia.com/articles/balcony-solar/balcony-plug-in-solar-panels-us-states",
+     "source": "Canary Media",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Why U.S. Power Forecasting Requires a New Approach to PPA Data",
+     "url": "https://www.powermag.com/why-u-s-power-forecasting-requires-a-new-approach-to-ppa-data/",
+     "source": "POWER magazine",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Maharashtra Eases Renewable Energy Banking Rules, Revises Open Access Norms",
+     "url": "https://www.mercomindia.com/maharashtra-eases-renewable-energy-banking-rules-revises-open-access-norms",
+     "source": "Mercom India",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Tighter fuel-efficiency rules, technology shifts to shape auto sector in 2027: Experts",
+     "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/tighter-fuel-efficiency-rules-technology-shifts-to-shape-auto-sector-in-2027-experts/137103008",
+     "source": "ET EnergyWorld",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Noida to develop 5.49-km six-lane elevated road linking Sector 3 and Sector 60",
+     "url": "https://www.livemint.com/industry/infrastructure/noida-to-develop-5-49-km-six-lane-elevated-road-linking-sector-3-and-sector-60-11798447239063.html",
+     "source": "Mint, industry",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Chip smuggling scandal: Singapore charges Megaspeed over illegal transfer of AI servers worth $160 million to China",
+     "url": "https://www.livemint.com/companies/news/chip-smuggling-scandal-singapore-charges-megaspeed-over-illegal-transfer-of-ai-servers-worth-160-million-to-china-11798507008605.html",
+     "source": "Mint, companies",
+     "published": "2026-12-29",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "Maharashtra Notifies Grid Code Rules for Storage, Renewable Integration",
+     "url": "https://www.mercomindia.com/maharashtra-notifies-grid-code-rules-for-storage-renewable-integration",
+     "source": "Mercom India",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "U.S. attacks on Havana’s military facilities bring into focus Cuba’s oil situation",
+     "url": "https://www.worldoil.com/news/2026/12/28/u-s-attacks-on-havana-s-military-facilities-bring-into-focus-cuba-s-oil-situation/",
+     "source": "World Oil",
+     "published": "2026-12-28",
+     "why": "About another fuel, with no mention of gas or AI."
+    },
+    {
+     "title": "Recruiters feel the heat as AI eats into hiring mandates",
+     "url": "https://www.livemint.com/industry/recruitment-firms-ai-hiring-mandates-11798451884438.html",
+     "source": "Mint, industry",
+     "published": "2026-12-29",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "Scorecard: Looking Back at Data Center Frontier’s 2026 Industry Predictions",
+     "url": "https://www.datacenterfrontier.com/machine-learning/article/55427153/scorecard-looking-back-at-data-center-frontiers-2026-industry-predictions",
+     "source": "Data Center Frontier",
+     "published": "2026-12-28",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "Kirloskar family dispute: Brothers move to oust Sanjay as KBL managing director",
+     "url": "https://www.livemint.com/companies/news/kirloskar-brothers-sanjay-kirloskar-md-reappointment-atul-rahul-kil-vote-11798453715270.html",
+     "source": "Mint, companies",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "POWER Digest [January 2027]",
+     "url": "https://www.powermag.com/power-digest-january-2027/",
+     "source": "POWER magazine",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "CERC Approves Transmission Charges for 3 GW Renewable Energy Zone",
+     "url": "https://www.mercomindia.com/cerc-approves-transmission-charges-for-3-gw-renewable-energy-zone",
+     "source": "Mercom India",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "RBI using AI tools for compliance, data tracking; new use cases being explored",
+     "url": "https://www.livemint.com/industry/banking/rbi-using-ai-tools-for-compliance-data-tracking-new-use-cases-being-explored-11798463872788.html",
+     "source": "Mint, industry",
+     "published": "2026-12-28",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "Venu Srinivasan, Vijay Singh exit two Tata trusts; vice-chairman roles under scrutiny",
+     "url": "https://www.livemint.com/companies/news/venu-srinivasan-vijay-singh-exit-two-tata-trusts-vice-chairman-roles-under-scrutiny-11798479794059.html",
+     "source": "Mint, companies",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Amid recent AI-powered attacks, finance ministry asks public sector banks to review cybersecurity preparedness",
+     "url": "https://www.livemint.com/industry/banking/amid-recent-ai-powered-attacks-finance-ministry-asks-public-sector-banks-to-review-cybersecurity-preparedness-11798511120800.html",
+     "source": "Mint, industry",
+     "published": "2026-12-29",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "100 GW nuclear leap: India lays groundwork for new power play",
+     "url": "https://economictimes.indiatimes.com/industry/energy/power/100-gw-nuclear-leap-india-lays-groundwork-for-new-power-play-npcil-renewable-energy-shanti-act/articleshow/137104149.cms",
+     "source": "The Economic Times, oil and gas",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "‘Absolutely unwarranted’: IIFL’s Nirmal Jain slams tax notice",
+     "url": "https://www.livemint.com/companies/news/absolutely-unwarranted-iifl-nirmal-jain-slams-tax-notice-11798466269397.html",
+     "source": "Mint, companies",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "The deeper data points behind PhonePe's first profit",
+     "url": "https://www.livemint.com/companies/the-deeper-data-points-behind-phonepes-first-profit-11798455411558.html",
+     "source": "Mint, companies",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "India to build its own bullet trains as Japanese trains face 2034 delay: What Ashwini Vaishnaw said",
+     "url": "https://www.livemint.com/industry/infrastructure/india-to-build-its-own-bullet-trains-as-japanese-trains-face-2034-delay-what-ashwini-vaishnaw-said-11798472967217.html",
+     "source": "Mint, industry",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Bandhan Bank says detected a cyber security incident, banking services unaffected - what we know so far",
+     "url": "https://www.livemint.com/companies/news/bandhan-bank-says-detected-a-cyber-security-incident-banking-services-unaffected-what-we-know-so-far-11798512894958.html",
+     "source": "Mint, companies",
+     "published": "2026-12-29",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Mint Explainer | Why Tata is ramping up battle with Chinese carmakers globally",
+     "url": "https://www.livemint.com/industry/mint-explainer-tata-ramping-up-battle-chinese-carmakers-globally-jlr-tata-motors-11798458071833.html",
+     "source": "Mint, industry",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Samsung hit by data breach: Hackers steal 1,625 employee records through vendor, South Korea launches probe",
+     "url": "https://www.livemint.com/companies/news/samsung-hit-by-data-breach-hackers-steal-1-625-employee-records-through-vendor-south-korea-launches-probe-11798455243380.html",
+     "source": "Mint, companies",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Kirloskar family feud deepens as KIL opposes Sanjay Kirloskar’s reappointment",
+     "url": "https://www.thehindu.com/business/Industry/kirloskar-family-feud-deepens-as-kil-opposes-sanjay-kirloskars-reappointment/article71865436.ece",
+     "source": "The Hindu, industry",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "More Retail turns to quick commerce for growth, delays IPO plans",
+     "url": "https://www.livemint.com/companies/more-retail-turns-to-quick-commerce-for-growth-11798451862274.html",
+     "source": "Mint, companies",
+     "published": "2026-12-29",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Land disputes, poor monitoring, inter-agency coordination delays stall MPLADS works: Centre",
+     "url": "https://www.thehindubusinessline.com/news/land-disputes-poor-monitoring-inter-agency-coordination-delays-stall-mplads-works-centre/article71864668.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Asian Importers Seek Stronger Oil Contract Safeguards",
+     "url": "https://www.rigzone.com/news/wire/asian_importers_seek_stronger_oil_contract_safeguards-28-dec-2026-185407-article/",
+     "source": "Rigzone",
+     "published": "2026-12-28",
+     "why": "About another fuel, with no mention of gas or AI."
+    },
+    {
+     "title": "IEEMA seeks ₹25,000-crore national mission for electrical equipment sector in Union Budget",
+     "url": "https://www.thehindubusinessline.com/economy/ieema-seeks-25000-crore-national-mission-for-electrical-equipment-sector-in-union-budget/article71864911.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "India’s energy conundrum: From crisis management to strategic resilience",
+     "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/indias-energy-conundrum-from-crisis-management-to-strategic-resilience/137108734",
+     "source": "ET EnergyWorld",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Grauer & Weil, RENA Technologies Form ₹150 Million Solar Manufacturing JV",
+     "url": "https://www.mercomindia.com/grauer-weil-rena-technologies-form-₹150-million-solar-manufacturing-jv",
+     "source": "Mercom India",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Mercuria Set to Bring First Oil Imports to Argentina Since 2018",
+     "url": "https://www.energyconnects.com/news/oil/2026/december/mercuria-set-to-bring-first-oil-imports-to-argentina-since-2018/",
+     "source": "Energy Connects",
+     "published": "2026-12-28",
+     "why": "About another fuel, with no mention of gas or AI."
+    },
+    {
+     "title": "How YourNest is building an anti-hype deeptech portfolio around chips, energy and factories",
+     "url": "https://www.livemint.com/companies/how-yournest-is-building-an-anti-hype-deeptech-portfolio-around-chips-energy-and-factories-11798447880315.html",
+     "source": "Mint, companies",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Maharashtra Notifies Deviation Settlement Rules for Solar, Wind Projects",
+     "url": "https://www.mercomindia.com/maharashtra-notifies-deviation-settlement-rules-for-solar-wind-projects",
+     "source": "Mercom India",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Global Data Center Battle Spills into Courts",
+     "url": "https://www.datacenterknowledge.com/business/global-data-center-battle-spills-into-courts",
+     "source": "Data Center Knowledge",
+     "published": "2026-12-28",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "Rupee fell the most in six months on slower FII inflow",
+     "url": "https://www.thehindubusinessline.com/money-and-banking/rupee-fell-the-most-in-six-months-on-slower-fii-inflow/article71865755.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Govt proposes graded penalties, points system in New Motor Vehicles Bill",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/govt-proposes-graded-penalties-points-system-in-new-motor-vehicles-bill/article71864460.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Sundaram Clayton confirms receipt of SEBI notice over company secretary’s appointment",
+     "url": "https://www.thehindubusinessline.com/companies/sundaram-clayton-confirms-receipt-of-sebi-notice-over-company-secretarys-appointment/article71865475.ece",
+     "source": "BusinessLine, companies",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Thermal power plants’ coal stocks rise to 27.2 MT; critical units decline to 55",
+     "url": "https://www.thehindu.com/business/Economy/thermal-power-plants-coal-stocks-rise-to-272-mt-critical-units-decline-to-55/article71865661.ece",
+     "source": "The Hindu, industry",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Banks' recovery rate under IBC nearly halves to 19.9% in FY26: RBI",
+     "url": "https://www.business-standard.com/industry/banking/banks-recovery-rate-under-ibc-nearly-halves-to-19-9-in-fy26-rbi-126122801094_1.html",
+     "source": "Business Standard, industry",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Centre moves a bill to strengthen land acquisition process for roads",
+     "url": "https://www.thehindubusinessline.com/economy/policy/centre-moves-a-bill-to-strengthen-land-acquisition-process-for-roads/article71864411.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Govt to fast-track e-Rupee PDS pilot, merge ration apps into unified portal: House panel report",
+     "url": "https://www.thehindubusinessline.com/economy/policy/govt-to-fast-track-e-rupee-pds-pilot-merge-ration-apps-into-unified-portal-house-panel-report/article71864536.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Odisha seeks integration of PMAY, rooftop solar schemes at national level",
+     "url": "https://www.business-standard.com/industry/news/odisha-seeks-integration-of-pmay-rooftop-solar-schemes-at-national-level-126122801199_1.html",
+     "source": "Business Standard",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+     "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+     "source": "TechCrunch AI",
+     "published": "2026-12-29",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "Equitas Small Finance Bank raises $80 million, with $50 million from IFC",
+     "url": "https://www.business-standard.com/companies/news/equitas-sfb-raises-80-million-50-million-ifc-funding-mse-lending-126122800444_1.html",
+     "source": "Business Standard, companies",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Kirloskar Industries opposes Sanjay Kirloskar's reappointment as KBL MD, flags governance concerns",
+     "url": "https://www.thehindubusinessline.com/companies/kirloskar-industries-opposes-sanjay-kirloskars-reappointment-as-kbl-md-flags-governance-concerns/article71864933.ece",
+     "source": "BusinessLine, companies",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+     "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+     "source": "TechCrunch AI",
+     "published": "2026-12-29",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "No official document from Kerala on excess ethanol in petrol: Oil Ministry",
+     "url": "https://www.thehindubusinessline.com/economy/no-official-document-from-kerala-on-excess-ethanol-in-petrol-oil-ministry/article71865929.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Old loan frauds push bank fraud amount to ₹48,379 crore in FY26",
+     "url": "https://www.livemint.com/industry/old-loan-frauds-push-bank-fraud-amount-to-48-379-crore-in-fy26-11798463237139.html",
+     "source": "Mint, industry",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "IEEMA seeks ₹25,000 cr electrical equipment manufacturing mission in Budget",
+     "url": "https://www.business-standard.com/industry/news/ieema-seeks-25-000-cr-electrical-equipment-manufacturing-mission-in-budget-126122801044_1.html",
+     "source": "Business Standard",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Govt introduces bills to strengthen protection of GIs, trademarks, designs",
+     "url": "https://www.business-standard.com/industry/news/govt-introduces-bills-to-strengthen-protection-of-gis-trademarks-designs-126122801107_1.html",
+     "source": "Business Standard",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Svatantra Microfin becomes first NBFC-MFI to secure AA+ rating from Icra",
+     "url": "https://www.business-standard.com/companies/news/svatantra-microfin-becomes-first-nbfc-mfi-to-secure-aa-rating-from-icra-126122801249_1.html",
+     "source": "Business Standard, companies",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Christmas sales surge on qcom platforms; Zepto up 70%, BigBasket 200%",
+     "url": "https://www.business-standard.com/industry/news/christmas-sales-surge-on-qcom-platforms-zepto-up-70-bigbasket-200-126122800906_1.html",
+     "source": "Business Standard",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Farmers shift to best suited crops amid water scarcity",
+     "url": "https://www.thehindubusinessline.com/economy/agri-business/farmers-shift-to-best-suited-crops-amid-water-scarcity/article71865297.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Cybersecurity a top priority, will deploy all resources needed: Meity secy",
+     "url": "https://www.business-standard.com/industry/news/cybersecurity-a-top-priority-will-deploy-all-resources-needed-meity-secy-126122800977_1.html",
+     "source": "Business Standard",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Panel urges FSSAI to set added sugar limits for children's packaged food",
+     "url": "https://www.business-standard.com/industry/news/panel-urges-fssai-to-set-added-sugar-limits-for-children-s-packaged-food-126122800795_1.html",
+     "source": "Business Standard",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "China dominates Indian auto component makers' technology tie-ups in 2026",
+     "url": "https://www.business-standard.com/industry/auto/china-dominates-indian-auto-component-makers-technology-tie-ups-in-2026-126122800845_1.html",
+     "source": "Business Standard, industry",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "IBC delays persist as 94% of Apr-Sep resolutions exceed 330-day deadline",
+     "url": "https://www.business-standard.com/companies/news/ibc-delays-persist-as-94-of-apr-sep-resolutions-exceed-330-day-deadline-126122800981_1.html",
+     "source": "Business Standard, companies",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "SpiceJet in talks with multiple investors, Ajay Singh assures staff airline will not shut down",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/spicejet-in-talks-with-multiple-investors-ajay-singh-assures-staff-airline-will-not-shut-down/article71864448.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "India's housing sales rise in 2026 despite global turmoil: Anarock",
+     "url": "https://www.business-standard.com/industry/news/india-housing-sales-rise-1-per-cent-2026-global-turmoil-anarock-126122800634_1.html",
+     "source": "Business Standard",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Bank branches, digital banking units expand as ATM network shrinks: RBI",
+     "url": "https://www.business-standard.com/industry/banking/bank-branches-digital-banking-units-expand-as-atm-network-shrinks-rbi-126122801223_1.html",
+     "source": "Business Standard, industry",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Gates Expands Philanthropic Reach With New $10 Billion Nonprofit",
+     "url": "https://www.livemint.com/companies/gates-expands-philanthropic-reach-with-new-10-billion-nonprofit-11798490057489.html",
+     "source": "Mint, companies",
+     "published": "2026-12-29",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Indian realty PE investment falls 20% as domestic capital share hits 77%",
+     "url": "https://www.business-standard.com/industry/news/indian-realty-pe-investment-falls-20-as-domestic-capital-share-hits-77-126122800730_1.html",
+     "source": "Business Standard",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "National highways body urges ministry to revise WPI linking factor",
+     "url": "https://www.business-standard.com/industry/news/nhibf-urges-morth-to-reconsider-wpi-linking-factor-highway-projects-126122800625_1.html",
+     "source": "Business Standard",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Blackstone to proceed with IIFL Finance investment despite tax proceedings",
+     "url": "https://www.business-standard.com/companies/news/blackstone-to-proceed-with-iifl-finance-investment-despite-tax-proceedings-126122801148_1.html",
+     "source": "Business Standard, companies",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Growth of factory output dips sharply to 2.8% in November",
+     "url": "https://www.thehindubusinessline.com/economy/growth-of-factory-output-dipped-sharply-to-28-in-november/article71864768.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "SpiceJet co-founder Singh offers to exit embattled airline he once rescued",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/spicejet-co-founder-singh-offers-to-exit-embattled-airline-he-once-rescued/article71864930.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Banks outpace NBFCs in gold loan growth, market share rises to 55.6%: RBI",
+     "url": "https://www.business-standard.com/industry/banking/banks-outpace-nbfcs-in-gold-loan-growth-market-share-rises-to-55-6-rbi-126122801270_1.html",
+     "source": "Business Standard, industry",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "China’s Installed Solar Capacity Rises 15.7% YoY to 1,344 GW in November",
+     "url": "https://www.mercomindia.com/chinas-installed-solar-capacity-rises-15-7-yoy-to-1344-gw-in-november",
+     "source": "Mercom India",
+     "published": "2026-12-29",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "SpiceJet's Ajay Singh offers to quit; staff storm HQ over unpaid salaries",
+     "url": "https://www.business-standard.com/industry/aviation/ajay-singh-offers-to-step-down-as-spicejet-staff-storm-airline-headquarters-126122801088_1.html",
+     "source": "Business Standard, industry",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Standard Chartered faces another online banking outage in December: What happened and which services were affected?",
+     "url": "https://www.livemint.com/companies/standard-chartered-faces-another-online-banking-outage-in-december-what-happened-and-which-services-were-affected-11798513321683.html",
+     "source": "Mint, companies",
+     "published": "2026-12-29",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Bank fraud cases down 24%, value swells 12% in first half of FY27",
+     "url": "https://www.business-standard.com/industry/banking/bank-fraud-cases-down-24-value-swells-12-in-first-half-of-fy27-126122801216_1.html",
+     "source": "Business Standard, industry",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Mexico Allocates 9 GW of Solar and Wind Power Projects",
+     "url": "https://www.mercomindia.com/mexico-allocates-9-gw-of-solar-and-wind-power-projects",
+     "source": "Mercom India",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "India-Bangladesh trade through Petrapole likely to resume on Tuesday",
+     "url": "https://www.thehindubusinessline.com/economy/india-bangladesh-trade-through-petrapole-likely-to-resume-on-tuesday/article71866017.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Deendayal Port Authority in Gujarat signs 30 year concession pact with Essar",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/deendayal-port-authority-in-gujarat-signs-30-year-concession-pact-with-essar/article71864451.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Kirloskar Industries opposes another term for Sanjay Kirloskar at KBL",
+     "url": "https://www.thehindubusinessline.com/companies/kirloskar-industries-opposes-another-term-for-sanjay-kirloskar-at-kbl/article71865311.ece",
+     "source": "BusinessLine, companies",
+     "published": "2026-12-29",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "J&K circular economy policy proposes special clusters to recycle horticulture waste",
+     "url": "https://www.thehindubusinessline.com/economy/jk-circular-economy-policy-proposes-special-clusters-to-recycle-horticulture-waste/article71865456.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Govt weighs ₹1,400 crore wind turbine component push",
+     "url": "https://www.livemint.com/industry/energy/centre-weighs-rs-1400-crore-incentive-scheme-for-wind-turbine-component-11798428365625.html",
+     "source": "Mint, industry",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "From ₹20 lakh to ₹2 crore: Yamuna Expressway plot prices soar, but buyers still wait for basic facilities | Report",
+     "url": "https://www.livemint.com/industry/real-estate/from-20-lakh-to-2-crore-yamuna-expressway-plot-prices-soar-but-buyers-still-wait-for-basic-facilities-report-11798447668161.html",
+     "source": "Mint, industry",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Dhaka wants Hasina’s extradition but she wants to return on her own: Govt sources",
+     "url": "https://www.thehindubusinessline.com/economy/dhaka-wants-hasinas-extradition-but-she-wants-to-return-on-her-own-govt-sources/article71865993.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Oil Prices Shrug Off Cuba Strikes",
+     "url": "https://www.rigzone.com/news/oil_prices_shrug_off_cuba_strikes-28-dec-2026-185408-article/",
+     "source": "Rigzone",
+     "published": "2026-12-28",
+     "why": "About another fuel, with no mention of gas or AI."
+    },
+    {
+     "title": "Outbound M&A accounts for nearly half of India’s deal value in 2026: EY",
+     "url": "https://www.thehindubusinessline.com/companies/outbound-ma-accounts-for-nearly-half-of-indias-deal-value-in-2026-ey/article71865099.ece",
+     "source": "BusinessLine, companies",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Tata Trusts given January 15 deadline to end feud as Tata Sons AGM, Chandrasekaran’s term and IPO hang in the balance",
+     "url": "https://www.livemint.com/companies/news/tata-trusts-given-january-15-deadline-to-end-feud-as-tata-sons-agm-chandrasekaran-s-term-and-ipo-hang-in-balance-11798468484301.html",
+     "source": "Mint, companies",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Banks' gross NPAs fall to multi-decadal low of 1.5% at end-September: RBI",
+     "url": "https://www.business-standard.com/finance/news/banks-gross-npas-fall-to-multi-decadal-low-of-1-5-at-end-september-rbi-126122800857_1.html",
+     "source": "Business Standard, industry",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Nikhil Kamath raises ‘fake’ product concerns on Amazon, says consumers may prefer buying directly from brands",
+     "url": "https://www.livemint.com/companies/news/nikhil-kamath-raises-fake-product-concerns-on-amazon-says-consumers-may-prefer-buying-directly-from-brands-11798468925276.html",
+     "source": "Mint, companies",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "MENA Weekly Round-Up: Türkiye’s Wind, Solar Power Capacity Reaches 45.61 GW",
+     "url": "https://www.mercomindia.com/mena-weekly-round-up-turkiyes-wind-solar-power-capacity-reaches-45-61-gw",
+     "source": "Mercom India",
+     "published": "2026-12-29",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Lineage Power Secures ₹3.67 Billion Battery Energy Storage Order",
+     "url": "https://www.mercomindia.com/lineage-power-secures-₹3-67-billion-battery-energy-storage-order",
+     "source": "Mercom India",
+     "published": "2026-12-29",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Petroecuador Halts Output at Key Refinery",
+     "url": "https://www.rigzone.com/news/wire/petroecuador_halts_output_at_key_refinery-28-dec-2026-185412-article/",
+     "source": "Rigzone",
+     "published": "2026-12-28",
+     "why": "About another fuel, with no mention of gas or AI."
+    },
+    {
+     "title": "Gujarat unveils new tourism policy; rolls out sops for concerts, gaming & creative industries",
+     "url": "https://www.thehindubusinessline.com/economy/policy/gujarat-unveils-new-tourism-policy-rolls-out-sops-for-concerts-gaming-creative-industries/article71864532.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Homebuyers urge PM to take RERA 2.0 away from housing ministry — ‘Asking the cat to guard the milk’",
+     "url": "https://www.livemint.com/industry/real-estate/homebuyers-urge-pm-to-take-rera-2-0-away-from-housing-ministry-asking-the-cat-to-guard-the-milk-11798457328659.html",
+     "source": "Mint, industry",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "'Time to bet on local again': Zerodha's Nikhil Kamath on why buyers may ditch Amazon, Flipkart for independent brands",
+     "url": "https://www.livemint.com/companies/news/time-to-bet-on-local-again-zerodhas-nikhil-kamath-on-why-buyers-may-ditch-amazon-flipkart-for-independent-brands-11798460578492.html",
+     "source": "Mint, companies",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "SpiceJet will not shut down: CMD Ajay Singh",
+     "url": "https://www.thehindu.com/business/Industry/spicejet-cmd-rules-out-shutdown/article71865806.ece",
+     "source": "The Hindu, industry",
+     "published": "2026-12-29",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "OMCs bore ₹5,323 crore burden to cap jet fuel price hikes during April-June: Govt",
+     "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/omcs-bore-5323-crore-burden-to-cap-jet-fuel-price-hikes-during-april-june-govt/137109661",
+     "source": "ET EnergyWorld",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Your best engineers are retiring. UptimeAI brings AI agents to POWERGEN to keep their know-how",
+     "url": "https://www.power-eng.com/events/your-best-engineers-are-retiring-uptimeai-brings-ai-agents-to-powergen-to-keep-their-know-how/",
+     "source": "Power Engineering",
+     "published": "2026-12-28",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "Iraq transfers oil shipping risks to buyers amid Hormuz disruptions",
+     "url": "https://www.oilandgas360.com/iraq-transfers-oil-shipping-risks-to-buyers-amid-hormuz-disruptions/",
+     "source": "Oil & Gas 360",
+     "published": "2026-12-29",
+     "why": "About another fuel, with no mention of gas or AI."
+    },
+    {
+     "title": "Oil prices hold steady despite U.S. military action in Cuba",
+     "url": "https://www.oilandgas360.com/oil-prices-hold-steady-despite-u-s-military-action-in-cuba/",
+     "source": "Oil & Gas 360",
+     "published": "2026-12-28",
+     "why": "About another fuel, with no mention of gas or AI."
+    },
+    {
+     "title": "IRCTC to operate Bharat Gaurav train from Madurai covering five pilgrimage destinations, including Ayodhya",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/irctc-to-operate-bharat-gaurav-train-from-madurai-covering-five-pilgrimage-destinations-including-ayodhya/article71865878.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Airline body urges action to prevent another collapse as SpiceJet struggles",
+     "url": "https://www.business-standard.com/industry/aviation/airline-body-urges-action-to-prevent-another-collapse-as-spicejet-struggles-126122801179_1.html",
+     "source": "Business Standard, industry",
+     "published": "2026-12-29",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Tata Trusts told to resolve trustee differences by Jan 15 or face legal action",
+     "url": "https://www.thehindubusinessline.com/companies/tata-trusts-told-to-resolve-trustee-differences-by-jan-15-or-face-legal-action/article71866058.ece",
+     "source": "BusinessLine, companies",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "U.S. Strategic Petroleum Reserve inventories fall to record low",
+     "url": "https://www.oilandgas360.com/u-s-strategic-petroleum-reserve-inventories-fall-to-record-low/",
+     "source": "Oil & Gas 360",
+     "published": "2026-12-29",
+     "why": "About another fuel, with no mention of gas or AI."
+    },
+    {
+     "title": "Kotak Mahindra Bank gets RBI nod to elevate Hansraj, Kashyap as joint MDs",
+     "url": "https://www.business-standard.com/industry/banking/kotak-mahindra-bank-gets-rbi-nod-to-elevate-hansraj-kashyap-as-joint-mds-126122801261_1.html",
+     "source": "Business Standard, industry",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "India's GDP growth to slow to 7% in Q4 FY27, inflation seen at 5.9%: FICCI Survey",
+     "url": "https://www.thehindubusinessline.com/economy/indias-gdp-growth-to-slow-to-7-in-q4-fy27-inflation-seen-at-59-ficci-survey/article71864439.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Ceigall India gets shareholders nod to raise ₹1,000 crore",
+     "url": "https://www.thehindubusinessline.com/markets/ceigall-india-gets-shareholders-nod-to-raise-1000-crore/article71864638.ece",
+     "source": "BusinessLine, companies",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Govt says 18 airports under UDAN do not have scheduled flights now",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/govt-says-18-airports-under-udan-do-not-have-scheduled-flights-now/article71864735.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Centre approves semicon SEZ proposed by Lam Research subsidiary in Karnataka",
+     "url": "https://www.thehindubusinessline.com/economy/centre-approves-semicon-sez-proposed-by-lam-research-subsidiary-in-karnataka/article71865451.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "New Year’s Eve party rush to drive up quick-commerce, food delivery orders",
+     "url": "https://www.thehindubusinessline.com/economy/new-years-eve-party-rush-to-drive-up-quick-commerce-food-delivery-orders/article71865774.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Proxy adviser questions independence of Sundaram Clayton board; shares slide 10%",
+     "url": "https://www.livemint.com/companies/proxy-adviser-sundaram-clayton-share-price-tvs-group-promoter-conflict-11798451479102.html",
+     "source": "Mint, companies",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "After 125 million journeys, DigiYatra Foundation eyes global leap and end-to-end travel by March 27",
+     "url": "https://www.thehindubusinessline.com/companies/after-125-million-journeys-digiyatra-foundation-eyes-global-leap-and-end-to-end-travel-by-march-27/article71865599.ece",
+     "source": "BusinessLine, companies",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Can a word-guessing game keep AI under control?",
+     "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+     "source": "TechCrunch AI",
+     "published": "2026-12-29",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "NextFloat offshore wind project receives Horizon Europe 'go' decision",
+     "url": "https://www.offshore-mag.com/renewable-energy/news/55427363/nextfloat-offshore-wind-project-receives-horizon-europe-go-decision",
+     "source": "Offshore Magazine",
+     "published": "2026-12-29",
+     "why": "About another fuel, with no mention of gas or AI."
+    },
+    {
+     "title": "India’s rabi sowing tops 90% of normal area, even as wheat acreage trails by 10%",
+     "url": "https://www.thehindubusinessline.com/economy/agri-business/indias-rabi-sowing-tops-90-of-normal-area-even-as-wheat-acreage-trails-by-10/article71865043.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "SpiceJet crisis: FIA seeks Centre’s intervention to safeguard Indian carriers",
+     "url": "https://www.thehindubusinessline.com/companies/spicejet-crisis-fia-seeks-centres-intervention-to-safeguard-indian-carriers/article71865795.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "ALMM solar cell: Net metering, open access projects can submit time extension claims till January 15",
+     "url": "https://www.thehindubusinessline.com/economy/almm-solar-cell-net-metering-open-access-projects-can-submit-time-extension-claims-till-january-15/article71865778.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Vedanta Group extended its agri and rural livelihood initiatives to over 60,000 farmers in FY26",
+     "url": "https://www.thehindubusinessline.com/economy/agri-business/vedanta-group-extended-its-agri-and-rural-livelihood-initiatives-to-over-60000-farmers-in-fy26/article71865542.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "RBI’s proactive warnings put banks on alert as AI-driven cyberattacks test resilience",
+     "url": "https://www.thehindubusinessline.com/info-tech/rbis-proactive-warnings-put-banks-on-alert-as-ai-driven-cyberattacks-test-resilience/article71865573.ece",
+     "source": "BusinessLine, companies",
+     "published": "2026-12-28",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "Global supply risks could establish $80 oil as the new benchmark in 2027",
+     "url": "https://www.oilandgas360.com/global-supply-risks-could-establish-80-oil-as-the-new-benchmark-in-2027/",
+     "source": "Oil & Gas 360",
+     "published": "2026-12-29",
+     "why": "About another fuel, with no mention of gas or AI."
+    },
+    {
+     "title": "House panel flags 74% surge in FCI godown rent",
+     "url": "https://www.thehindubusinessline.com/economy/agri-business/house-panel-flags-74-surge-in-fci-godown-rent/article71864983.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Srinagar airport likely to resume flight operations after three-day suspension",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/srinagar-airport-likely-to-resume-flight-operations-after-three-day-suspension/article71864450.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Job postings rise 17% in 2026; early-career demand outpaces experienced roles: Apna",
+     "url": "https://www.thehindubusinessline.com/companies/job-postings-rise-17-in-2026-early-career-demand-outpaces-experienced-roles-apna/article71864622.ece",
+     "source": "BusinessLine, companies",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Standard Chartered hit by second outage this month across Asia, Africa",
+     "url": "https://www.business-standard.com/companies/news/standard-chartered-hit-by-second-outage-this-month-across-asia-africa-126122801385_1.html",
+     "source": "Business Standard, companies",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Worried about your SBI account? 3.75 lakh records reportedly on dark web; only 4,280 customers affected, says govt",
+     "url": "https://www.livemint.com/industry/banking/worried-about-your-sbi-account-3-75-lakh-records-reportedly-on-dark-web-only-4-280-customers-affected-says-govt-11798478391022.html",
+     "source": "Mint, industry",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Demand remains resilient despite high fares: Akasa Air CEO Vinay Dube",
+     "url": "https://www.thehindubusinessline.com/news/demand-remains-resilient-despite-high-fares-akasa-air-ceo-vinay-dube/article71864888.ece",
+     "source": "BusinessLine, companies",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Indian poultry players seek access to broken rice from FCI stocks",
+     "url": "https://www.thehindubusinessline.com/economy/agri-business/indian-poultry-players-seek-access-to-broken-rice-from-fci-stocks/article71865671.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Collection from capital gain tax crossed ₹2 lakh cr in FY26 for second successive years",
+     "url": "https://www.thehindubusinessline.com/economy/collection-from-capital-gain-tax-crossed-2-lakh-cr-in-fy26-for-second-successive-years/article71865668.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Centre introduces Motor Vehicles (Amendment) Bill, 2026",
+     "url": "https://www.thehindubusinessline.com/news/centre-introduces-motor-vehicles-amendment-bill-2026/article71865764.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Crude Falls as Stronger Dollar Limits Gains",
+     "url": "https://www.rigzone.com/news/wire/crude_falls_as_stronger_dollar_limits_gains-28-dec-2026-185416-article/",
+     "source": "Rigzone",
+     "published": "2026-12-29",
+     "why": "About another fuel, with no mention of gas or AI."
+    },
+    {
+     "title": "Lufthansa increases Chennai–Frankfurt flights to daily this winter",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/lufthansa-increases-chennaifrankfurt-flights-to-daily-this-winter/article71865383.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "India’s commodity exporters brace for EU’s deforestation rules",
+     "url": "https://www.thehindubusinessline.com/economy/indias-commodity-exporters-brace-for-eus-deforestation-rules/article71865846.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Vizhinjam port gets dedicated land acquisition unit to fast-track projects",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/vizhinjam-port-gets-dedicated-land-acquisition-unit-to-fast-track-projects/article71864773.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "SpiceJet crisis: Ajay Singh willing to step aside to save the airline",
+     "url": "https://www.thehindubusinessline.com/companies/spicejet-crisis-ajay-singh-willing-to-step-aside-to-save-the-airline/article71865207.ece",
+     "source": "BusinessLine, companies",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Today’s Gold Rate in India December 28: Gold prices down in Delhi, Mumbai, Kolkata, Chennai, Bengaluru",
+     "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-28-2026/article71864440.ece",
+     "source": "BusinessLine, commodities",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Today’s Gold Rate in India December 28: Gold prices down in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur",
+     "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-december-28-2026/article71864441.ece",
+     "source": "BusinessLine, commodities",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Telangana bags ₹1,600 cr Central incentive for AgriStack push",
+     "url": "https://www.thehindubusinessline.com/economy/agri-business/telangana-bags-1600-cr-central-incentive-for-agristack-push/article71864626.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-28",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Russia’s oil and gas revenues expected to reach six-year low despite rising crude prices",
+     "url": "https://www.oilandgas360.com/russias-oil-and-gas-revenues-expected-to-reach-six-year-low-despite-rising-crude-prices/",
+     "source": "Oil & Gas 360",
+     "published": "2026-12-28",
+     "why": "Not about gas or AI."
+    },
+    {
+     "title": "War and Sanctions Are Driving Iran Into the Arms of the Taliban",
+     "url": "https://oilprice.com/Geopolitics/Asia/War-and-Sanctions-Are-Driving-Iran-Into-the-Arms-of-the-Taliban.html",
+     "source": "OilPrice.com",
+     "published": "2026-12-28",
+     "why": "Not about gas or AI."
+    },
+    {
+     "title": "Grid Constraints Threaten UK Truck and Bus Electrification Goals",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Grid-Constraints-Threaten-UK-Truck-and-Bus-Electrification-Goals.html",
+     "source": "OilPrice.com",
+     "published": "2026-12-28",
+     "why": "Not about gas or AI."
+    },
+    {
+     "title": "Phillips 66 increases capital budget to advance Western Gateway pipeline and attractive growth opportunities",
+     "url": "https://pgjonline.com/news/2026/december/phillips-66-increases-capital-budget-to-advance-western-gateway-pipeline-and-attractive-growth-opportunities",
+     "source": "Pipeline & Gas Journal",
+     "published": "2026-12-28",
+     "why": "Not about gas or AI."
+    },
+    {
+     "title": "Net Zero North Sea Storage withdraws Humber Carbon Capture Pipeline project",
+     "url": "https://pgjonline.com/news/2026/december/net-zero-north-sea-storage-withdraws-humber-carbon-capture-pipeline-project",
+     "source": "Pipeline & Gas Journal",
+     "published": "2026-12-28",
+     "why": "Not about gas or AI."
+    },
+    {
+     "title": "NJ Board of Public Utilities approves American Water, Essential Utilities proposed merger",
+     "url": "https://pgjonline.com/news/2026/december/nj-board-of-public-utilities-approves-american-water-essential-utilities-proposed-merger",
+     "source": "Pipeline & Gas Journal",
+     "published": "2026-12-28",
+     "why": "Not about gas or AI."
+    },
+    {
+     "title": "Paratus Energy's Seagems receives conditional Brazil subsea award for Jade",
+     "url": "https://www.worldoil.com/news/2026/12/28/paratus-energy-s-seagems-receives-conditional-brazil-subsea-award-for-jade/",
+     "source": "World Oil",
+     "published": "2026-12-28",
+     "why": "Not about gas or AI."
+    },
+    {
+     "title": "US DOE Proposes Rule Restricting Power Grid Equipment Imports",
+     "url": "https://www.rigzone.com/news/us_doe_proposes_rule_restricting_power_grid_equipment_imports-28-dec-2026-185411-article/",
+     "source": "Rigzone",
+     "published": "2026-12-28",
+     "why": "Not about gas or AI."
+    },
+    {
+     "title": "Borgland Dolphin starts Repsol work offshore Spain, on contract through 2031",
+     "url": "https://www.worldoil.com/news/2026/12/28/borgland-dolphin-starts-repsol-work-offshore-spain-on-contract-through-2031/",
+     "source": "World Oil",
+     "published": "2026-12-28",
+     "why": "Not about gas or AI."
+    },
+    {
+     "title": "OMV JV to build deep geothermal plant in Vienna",
+     "url": "https://www.ogj.com/energy-transition/news/55427240/omv-jv-to-build-deep-geothermal-plant-in-vienna",
+     "source": "Oil & Gas Journal",
+     "published": "2026-12-29",
+     "why": "Not about gas or AI."
+    },
+    {
+     "title": "TGS wins deepwater OBN contract in West Africa",
+     "url": "https://www.worldoil.com/news/2026/12/28/tgs-wins-deepwater-obn-contract-in-west-africa/",
+     "source": "World Oil",
+     "published": "2026-12-28",
+     "why": "Not about gas or AI."
+    },
+    {
+     "title": "CNR completes drilling program offshore Côte d’Ivoire",
+     "url": "https://www.ogj.com/drilling-production/news/55427231/cnr-completes-drilling-program-offshore-cote-divoire",
+     "source": "Oil & Gas Journal",
+     "published": "2026-12-28",
+     "why": "Not about gas or AI."
+    },
+    {
+     "title": "Houthi Attack Kills 2, Injures Dozens in Riyadh",
+     "url": "https://www.rigzone.com/news/wire/houthi_attack_kills_2_injures_dozens_in_riyadh-28-dec-2026-185413-article/",
+     "source": "Rigzone",
+     "published": "2026-12-29",
+     "why": "Not about gas or AI."
+    },
+    {
+     "title": "North America Drops More Than 60 Rigs Week on Week",
+     "url": "https://www.rigzone.com/news/north_america_drops_more_than_60_rigs_week_on_week-28-dec-2026-185414-article/",
+     "source": "Rigzone",
+     "published": "2026-12-28",
+     "why": "Not about gas or AI."
+    },
+    {
+     "title": "L&T, NVIDIA join hands to build gigawatt-scale AI factory in India",
+     "url": "https://www.thehindu.com/business/Industry/lt-nvidia-join-hands-to-build-gigawatt-scale-ai-factory-in-india/article71865398.ece",
+     "source": "The Hindu, industry",
+     "published": "2026-12-28",
+     "why": "AI news with no clear bearing on a gas company."
+    }
+   ],
+   "failed": [
+    "PSU Watch: no stories in the feed"
+   ],
+   "feeds": 38,
+   "unread": 0
+  }
+ ],
+ "stories": [
+  {
+   "id": "6a2293976be6b81d",
+   "url": "https://www.offshore-mag.com/special-reports/article/55427239/offshore-readers-see-ai-and-oil-and-gas-investment-driving-2027-activity",
+   "title": "Offshore readers see AI and oil and gas investment driving 2027 activity",
+   "source": "Offshore Magazine",
+   "published": "2026-12-28",
+   "dateFrom": "feed",
+   "day": "2026-12-29",
+   "gas": true,
+   "ai": true,
+   "angle": "AI as a gas customer",
+   "topic": "Production",
+   "region": "Americas",
+   "importance": 2,
+   "why": "AI and natural gas expected to drive offshore activity in 2027, according to reader poll results.",
+   "also": [],
+   "basis": "article",
+   "run": "20261229084321",
+   "rank": 6
+  },
+  {
+   "id": "1f43e4888e40498e",
+   "url": "https://www.oilandgas360.com/israels-ai-ambitions-raise-questions-about-future-natural-gas-export-capacity/",
+   "title": "Israel’s AI ambitions raise questions about future natural gas export capacity",
+   "source": "Oil & Gas 360",
+   "published": "2026-12-29",
+   "dateFrom": "feed",
+   "day": "2026-12-29",
+   "gas": true,
+   "ai": true,
+   "angle": "AI as a gas customer",
+   "topic": "Technology",
+   "region": "Middle East",
+   "importance": 2,
+   "why": "Growing AI demand raises questions about Israel's natural gas export capacity, potentially impacting future exports.",
+   "also": [],
+   "basis": "article",
+   "run": "20261229084321",
+   "rank": 6
+  },
+  {
+   "id": "d3f24ce9f54ac538",
+   "url": "https://www.datacenterdynamics.com/en/opinions/gas-turbines-as-prime-power-what-changes-when-the-on-site-plant-is-the-utility/",
+   "title": "Gas turbines as prime power: what changes when the on-site plant is the utility",
+   "source": "Data Center Dynamics",
+   "published": "2026-12-28",
+   "dateFrom": "feed",
+   "day": "2026-12-29",
+   "gas": true,
+   "ai": true,
+   "angle": "AI as a gas customer",
+   "topic": "Power and data centers",
+   "region": "Americas",
+   "importance": 2,
+   "why": "Hyperscale campuses plan to use on-site gas turbines for years, presenting a new engineering challenge.",
+   "also": [],
+   "basis": "article",
+   "run": "20261229084321",
+   "rank": 6
+  },
+  {
+   "id": "28fb95e3aaeb8f79",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-and-Algeria-Advance-13-Billion-Trans-Saharan-Gas-Pipeline.html",
+   "title": "Nigeria and Algeria Advance $13 Billion Trans-Saharan Gas Pipeline",
+   "source": "OilPrice.com",
+   "published": "2026-12-28",
+   "dateFrom": "feed",
+   "day": "2026-12-29",
+   "gas": true,
+   "ai": false,
+   "angle": "",
+   "topic": "Pipelines and networks",
+   "region": "Africa",
+   "importance": 2,
+   "why": "Nigeria and Algeria are progressing work on a $13 billion Trans-Saharan Gas Pipeline, with construction expected to begin in early 2027.",
+   "also": [],
+   "basis": "feed",
+   "run": "20261229084321",
+   "rank": 5
+  },
+  {
+   "id": "b8efd8fd529cd812",
+   "url": "https://oilprice.com/Energy/Natural-Gas/Patagonia-Wants-a-Share-of-Argentinas-51-Billion-LNG-Boom.html",
+   "title": "Patagonia Wants a Share of Argentina’s $51 Billion LNG Boom",
+   "source": "OilPrice.com",
+   "published": "2026-12-29",
+   "dateFrom": "feed",
+   "day": "2026-12-29",
+   "gas": true,
+   "ai": false,
+   "angle": "",
+   "topic": "LNG",
+   "region": "Americas",
+   "importance": 2,
+   "why": "Argentina's $51 billion LNG project aims to boost national and local GDP, create thousands of jobs, and make Argentina a major LNG exporter by 2030.",
+   "also": [],
+   "basis": "feed",
+   "run": "20261229084321",
+   "rank": 5
+  },
+  {
+   "id": "2978c4162c72f6bb",
+   "url": "https://www.rigzone.com/news/analysts_explain_usa_natural_gas_price_drop-28-dec-2026-185410-article/",
+   "title": "Analysts Explain USA Natural Gas Price Drop",
+   "source": "Rigzone",
+   "published": "2026-12-28",
+   "dateFrom": "feed",
+   "day": "2026-12-29",
+   "gas": true,
+   "ai": false,
+   "angle": "",
+   "topic": "Prices and storage",
+   "region": "Americas",
+   "importance": 2,
+   "why": "Analysts say the drop is due to increased storage levels and a decrease in demand, with prices expected to remain low for the next few months.",
+   "also": [],
+   "basis": "feed",
+   "run": "20261229084321",
+   "rank": 5
+  },
+  {
+   "id": "da3b827c9f5abe1a",
+   "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/russia-to-redirect-lng-supplies-away-from-europe-as-eu-ban-looms/137104486",
+   "title": "Russia to redirect LNG supplies away from Europe as EU ban looms",
+   "source": "ET EnergyWorld",
+   "published": "2026-12-28",
+   "dateFrom": "feed",
+   "day": "2026-12-29",
+   "gas": true,
+   "ai": false,
+   "angle": "",
+   "topic": "LNG",
+   "region": "Europe",
+   "importance": 2,
+   "why": "Russia plans to redirect LNG supplies away from Europe due to EU ban, affecting a major market for Russian energy.",
+   "also": [],
+   "basis": "feed",
+   "run": "20261229084321",
+   "rank": 5
+  },
+  {
+   "id": "6efa74aa838bb8b9",
+   "url": "https://pgjonline.com/news/2026/december/ngl-energy-partners-and-emg-plan-permian-water-and-power-joint-venture",
+   "title": "NGL Energy Partners and EMG plan Permian water and power joint venture",
+   "source": "Pipeline & Gas Journal",
+   "published": "2026-12-28",
+   "dateFrom": "page",
+   "day": "2026-12-29",
+   "gas": true,
+   "ai": true,
+   "angle": "AI as a gas customer",
+   "topic": "Power and data centers",
+   "region": "Americas",
+   "importance": 2,
+   "why": "NGL Energy Partners and EMG plan joint venture to develop water and power infrastructure for data centers in Texas.",
+   "also": [],
+   "basis": "article",
+   "run": "20261229084321",
+   "rank": 5
+  },
+  {
+   "id": "5a35a7ba21520fa3",
+   "url": "https://www.latitudemedia.com/news/state-clean-energy-policies-leave-a-loophole-for-off-grid-data-centers/",
+   "title": "State clean energy policies leave a loophole for off-grid data centers",
+   "source": "Latitude Media",
+   "published": "2026-12-28",
+   "dateFrom": "feed",
+   "day": "2026-12-29",
+   "gas": true,
+   "ai": true,
+   "angle": "AI as a gas customer",
+   "topic": "Power and data centers",
+   "region": "Americas",
+   "importance": 2,
+   "why": "Off-grid data centers can generate gas behind meters, undermining climate progress, if not addressed by policymakers.",
+   "also": [],
+   "basis": "article",
+   "run": "20261229084321",
+   "rank": 5
+  },
+  {
+   "id": "2a170005257c4ae7",
+   "url": "https://oilprice.com/Energy/Crude-Oil/Europes-Russian-LNG-Ban-Arrives-With-Gas-Storage-at-Five-Year-Low.html",
+   "title": "Europe’s Russian LNG Ban Arrives With Gas Storage at Five-Year Low",
+   "source": "OilPrice.com",
+   "published": "2026-12-29",
+   "dateFrom": "feed",
+   "day": "2026-12-29",
+   "gas": true,
+   "ai": false,
+   "angle": "",
+   "topic": "LNG",
+   "region": "Europe",
+   "importance": 2,
+   "why": "Europe is banning Russian LNG imports, which arrives with gas storage at a five-year low.",
+   "also": [],
+   "basis": "feed",
+   "run": "20261229084321",
+   "rank": 4
+  },
+  {
+   "id": "83d596621559aa11",
+   "url": "https://oilprice.com/Energy/Natural-Gas/Is-Greece-Europes-Last-Great-Gas-Exploration-Frontier.html",
+   "title": "Is Greece Europe’s Last Great Gas Exploration Frontier?",
+   "source": "OilPrice.com",
+   "published": "2026-12-29",
+   "dateFrom": "feed",
+   "day": "2026-12-29",
+   "gas": true,
+   "ai": false,
+   "angle": "",
+   "topic": "Production",
+   "region": "Europe",
+   "importance": 2,
+   "why": "Greece's Helleniq Energy acquires ExxonMobil's 70% interest in Southwest Crete concession, bringing its participation to 100%.",
+   "also": [],
+   "basis": "feed",
+   "run": "20261229084321",
+   "rank": 4
+  },
+  {
+   "id": "baf3cf63f0dff528",
+   "url": "https://www.rigzone.com/news/switzerland_provides_guarantee_to_help_ukraine_buy_gas-28-dec-2026-185406-article/",
+   "title": "Switzerland Provides Guarantee to Help Ukraine Buy Gas",
+   "source": "Rigzone",
+   "published": "2026-12-28",
+   "dateFrom": "feed",
+   "day": "2026-12-29",
+   "gas": true,
+   "ai": false,
+   "angle": "",
+   "topic": "Companies and deals",
+   "region": "Europe",
+   "importance": 2,
+   "why": "Switzerland guarantees up to CHF 50 million for Ukraine to import natural gas for winter needs.",
+   "also": [],
+   "basis": "feed",
+   "run": "20261229084321",
+   "rank": 4
+  },
+  {
+   "id": "0d6eb023840a87df",
+   "url": "https://www.rigzone.com/news/gazprom_starts_work_on_2_northern_gas_pipelines_in_domestic_expansion-28-dec-2026-185415-article/",
+   "title": "Gazprom Starts Work on 2 Northern Gas Pipelines in Domestic Expansion",
+   "source": "Rigzone",
+   "published": "2026-12-28",
+   "dateFrom": "feed",
+   "day": "2026-12-29",
+   "gas": true,
+   "ai": false,
+   "angle": "",
+   "topic": "Pipelines and networks",
+   "region": "Europe",
+   "importance": 2,
+   "why": "Gazprom starts construction on two pipelines in Russia's north as EU bans Russian gas in 2027.",
+   "also": [],
+   "basis": "feed",
+   "run": "20261229084321",
+   "rank": 4
+  },
+  {
+   "id": "65989a70763a6c7c",
+   "url": "https://www.oilandgas360.com/natural-gas-prices-approach-two-month-low-amid-bearish-demand-outlook/",
+   "title": "Natural gas prices approach two-month low amid bearish demand outlook",
+   "source": "Oil & Gas 360",
+   "published": "2026-12-29",
+   "dateFrom": "feed",
+   "day": "2026-12-29",
+   "gas": true,
+   "ai": false,
+   "angle": "",
+   "topic": "Prices and storage",
+   "region": "Americas",
+   "importance": 2,
+   "why": "US natural gas futures fell to their lowest in nearly eight weeks due to bearish demand outlook.",
+   "also": [],
+   "basis": "feed",
+   "run": "20261229084321",
+   "rank": 4
+  },
+  {
+   "id": "f7ed91c84f8abd03",
+   "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/oil-companies-lpg-under-recovery-rises-for-third-straight-month-to-339-per-cylinder-in-november-govt/137104638",
+   "title": "Oil companies' LPG under-recovery rises for third straight month to ₹339 per cylinder in November: Govt",
+   "source": "ET EnergyWorld",
+   "published": "2026-12-28",
+   "dateFrom": "feed",
+   "day": "2026-12-29",
+   "gas": true,
+   "ai": false,
+   "angle": "",
+   "topic": "Prices and storage",
+   "region": "India",
+   "importance": 2,
+   "why": "LPG under-recovery rose to ₹339 per cylinder in November, up from ₹190.35 in August, ₹211.08 in September and ₹257.54 in October.",
+   "also": [
+    {
+     "title": "Oil companies' LPG under-recovery rises for third straight month to ₹339 per cylinder in November: Govt",
+     "url": "https://www.thehindubusinessline.com/economy/oil-companies-lpg-under-recovery-rises-for-third-straight-month-to-339-per-cylinder-in-november-govt/article71864519.ece",
+     "source": "BusinessLine, economy"
+    }
+   ],
+   "basis": "feed",
+   "run": "20261229084321",
+   "rank": 4
+  },
+  {
+   "id": "af7547a4e6e8e073",
+   "url": "https://www.thehindu.com/business/Economy/lpg-under-recovery-at-339-per-cylinder-omcs-accumulated-losses-top-74000-crore/article71865270.ece",
+   "title": "LPG under-recovery at ₹339 per cylinder; OMCs’ accumulated losses top ₹74,000 crore",
+   "source": "The Hindu, industry",
+   "published": "2026-12-28",
+   "dateFrom": "feed",
+   "day": "2026-12-29",
+   "gas": true,
+   "ai": false,
+   "angle": "",
+   "topic": "Prices and storage",
+   "region": "India",
+   "importance": 2,
+   "why": "LPG under-recovery at ₹339 per cylinder, OMCs' accumulated losses top ₹74,000 crore",
+   "also": [],
+   "basis": "feed",
+   "run": "20261229084321",
+   "rank": 4
+  },
+  {
+   "id": "615b5164d3aff258",
+   "url": "https://oilprice.com/Energy/Natural-Gas/Trumps-LNG-Play-to-Pull-Iraq-Out-of-Irans-Orbit.html",
+   "title": "Trump’s LNG Play to Pull Iraq Out of Iran’s Orbit",
+   "source": "OilPrice.com",
+   "published": "2026-12-28",
+   "dateFrom": "feed",
+   "day": "2026-12-29",
+   "gas": true,
+   "ai": false,
+   "angle": "",
+   "topic": "LNG",
+   "region": "Middle East",
+   "importance": 1,
+   "why": "US President Donald Trump aims to use LNG to expand US influence in Iraq, a key country in the region.",
+   "also": [],
+   "basis": "feed",
+   "run": "20261229084321",
+   "rank": 3
+  },
+  {
+   "id": "44d9e851037b68dd",
+   "url": "https://pgjonline.com/news/2026/december/snam-agrees-to-sell-bioenerys-agri-to-f2i-femo-gas-for-429-mm",
+   "title": "Snam agrees to sell Bioenerys Agri to F2i, Femo Gas for €429 MM",
+   "source": "Pipeline & Gas Journal",
+   "published": "2026-12-28",
+   "dateFrom": "page",
+   "day": "2026-12-29",
+   "gas": true,
+   "ai": false,
+   "angle": "",
+   "topic": "Pipelines and networks",
+   "region": "Europe",
+   "importance": 1,
+   "why": "Bioenerys Agri, a gas company, sells to F2i, Femo Gas for €429 MM.",
+   "also": [],
+   "basis": "article",
+   "run": "20261229084321",
+   "rank": 3
+  },
+  {
+   "id": "c28832ff6e876786",
+   "url": "https://www.energyconnects.com/opinion/features/2026/december/the-forces-shaping-the-next-decade-of-us-lng-expansion/",
+   "title": "Americas LNG Summit 2026 explores the next phase of US LNG growth",
+   "source": "Energy Connects",
+   "published": "2026-12-28",
+   "dateFrom": "feed",
+   "day": "2026-12-29",
+   "gas": true,
+   "ai": false,
+   "angle": "",
+   "topic": "LNG",
+   "region": "Americas",
+   "importance": 1,
+   "why": "The US LNG industry will depend on developments beyond the liquefaction terminal to capitalise on growing global demand.",
+   "also": [],
+   "basis": "feed",
+   "run": "20261229084321",
+   "rank": 3
+  },
+  {
+   "id": "ec8e074af9eef419",
+   "url": "https://pgjonline.com/news/2026/december/venture-global-and-ptt-announce-20-yr-lng-sales-and-purchase-agreement",
+   "title": "Venture Global and PTT announce 20-yr LNG sales and purchase agreement",
+   "source": "Pipeline & Gas Journal",
+   "published": "2026-12-28",
+   "dateFrom": "page",
+   "day": "2026-12-29",
+   "gas": true,
+   "ai": false,
+   "angle": "",
+   "topic": "LNG",
+   "region": "Americas",
+   "importance": 1,
+   "why": "PTT to buy 1 million tons of LNG from Venture Global for 20 years starting in 2030.",
+   "also": [],
+   "basis": "article",
+   "run": "20261229084321",
+   "rank": 3
+  },
+  {
+   "id": "405ff2a6ddb52fa1",
+   "url": "https://pgjonline.com/news/2026/december/apa-group-signs-five-year-gas-transportation-agreement-with-agl-energy",
+   "title": "APA Group signs five-year gas transportation agreement with AGL Energy",
+   "source": "Pipeline & Gas Journal",
+   "published": "2026-12-28",
+   "dateFrom": "page",
+   "day": "2026-12-29",
+   "gas": true,
+   "ai": false,
+   "angle": "",
+   "topic": "Pipelines and networks",
+   "region": "Asia-Pacific",
+   "importance": 1,
+   "why": "APA Group signs five-year gas transportation agreement with AGL Energy, covering key east coast pipeline assets",
+   "also": [],
+   "basis": "article",
+   "run": "20261229084321",
+   "rank": 3
+  },
+  {
+   "id": "cd450a85c2468570",
+   "url": "https://www.rigzone.com/news/perenco_allots_part_of_onyx_gas_for_trinidad_and_tobago_electricity-28-dec-2026-185409-article/",
+   "title": "Perenco Allots Part of Onyx Gas for Trinidad and Tobago Electricity",
+   "source": "Rigzone",
+   "published": "2026-12-28",
+   "dateFrom": "feed",
+   "day": "2026-12-29",
+   "gas": true,
+   "ai": false,
+   "angle": "",
+   "topic": "Prices and storage",
+   "region": "Asia-Pacific",
+   "importance": 1,
+   "why": "Perenco allocates Onyx gas for Trinidad and Tobago Electricity Commission at a lower price.",
+   "also": [],
+   "basis": "article",
+   "run": "20261229084321",
+   "rank": 3
+  },
+  {
+   "id": "a7bfa766b0ed30d6",
+   "url": "https://pgjonline.com/news/2026/december/xrg-signs-agreement-with-woodside-to-acquire-interest-in-browse",
+   "title": "XRG signs agreement with Woodside to acquire interest in Browse",
+   "source": "Pipeline & Gas Journal",
+   "published": "2026-12-28",
+   "dateFrom": "page",
+   "day": "2026-12-29",
+   "gas": true,
+   "ai": false,
+   "angle": "",
+   "topic": "Companies and deals",
+   "region": "Asia-Pacific",
+   "importance": 1,
+   "why": "XRG signs agreement to acquire 10.67% interest in Browse Joint Venture from Woodside Energy, subject to regulatory approvals.",
+   "also": [],
+   "basis": "article",
+   "run": "20261229084321",
+   "rank": 3
+  },
+  {
+   "id": "e986158ea19f2ed1",
+   "url": "https://www.worldoil.com/news/2026/12/28/aker-solutions-wins-feed-contract-for-equinor-tie-back-project-to-asgard-b/",
+   "title": "Aker Solutions wins FEED contract for Equinor tie-back project to Åsgard B",
+   "source": "World Oil",
+   "published": "2026-12-28",
+   "dateFrom": "feed",
+   "day": "2026-12-29",
+   "gas": true,
+   "ai": false,
+   "angle": "",
+   "topic": "Companies and deals",
+   "region": "Europe",
+   "importance": 1,
+   "why": "Aker Solutions wins FEED contract for Equinor's Åsgard B gas project in the Norwegian Sea.",
+   "also": [],
+   "basis": "article",
+   "run": "20261229084321",
+   "rank": 2
+  },
+  {
+   "id": "4126e7ec2c6dc3c6",
+   "url": "https://oilprice.com/Energy/Energy-General/The-10-Biggest-Energy-Stories-of-2026.html",
+   "title": "The 10 Biggest Energy Stories of 2026",
+   "source": "OilPrice.com",
+   "published": "2026-12-28",
+   "dateFrom": "feed",
+   "day": "2026-12-29",
+   "gas": false,
+   "ai": true,
+   "angle": "",
+   "topic": "Technology",
+   "region": "Americas",
+   "importance": 1,
+   "why": "EIA forecasts Brent crude oil to average $56 per barrel in 2026, increasing to $96 per barrel by December, due to energy supply disruptions.",
+   "also": [],
+   "basis": "article",
+   "run": "20261229084321",
+   "rank": 1
+  },
+  {
+   "id": "40582b4fd7514a86",
+   "url": "https://pgjonline.com/news/2026/december/mcdermott-completes-multi-scope-subsea-pipeline-campaign-offshore-brazil",
+   "title": "McDermott completes multi-scope subsea pipeline campaign offshore Brazil",
+   "source": "Pipeline & Gas Journal",
+   "published": "2026-12-28",
+   "dateFrom": "page",
+   "day": "2026-12-29",
+   "gas": true,
+   "ai": false,
+   "angle": "",
+   "topic": "Pipelines and networks",
+   "region": "Americas",
+   "importance": 1,
+   "why": "McDermott completed a subsea pipeline campaign in Brazilian waters, marking the first deployment of its Amazon vessel.",
+   "also": [],
+   "basis": "article",
+   "run": "20261229084321",
+   "rank": 1
+  },
+  {
+   "id": "e06dcbf1968dbc0a",
+   "url": "https://www.ogj.com/exploration-development/news/55427223/equinor-awards-feed-contract-for-subsea-tie-back-development",
+   "title": "Equinor awards FEED contract for subsea tie-back development",
+   "source": "Oil & Gas Journal",
+   "published": "2026-12-29",
+   "dateFrom": "feed",
+   "day": "2026-12-29",
+   "gas": true,
+   "ai": false,
+   "angle": "",
+   "topic": "Companies and deals",
+   "region": "Europe",
+   "importance": 1,
+   "why": "Equinor awards contract for Åsgard B to receive gas from Linnorm and Mistral Sør fields' subsea tie-backs.",
+   "also": [],
+   "basis": "article",
+   "run": "20261229084321",
+   "rank": 1
+  },
+  {
+   "id": "3f89a2e3fbe92b9d",
+   "url": "https://heatmap.news/climate-tech/climate-tech-yearbook",
+   "title": "Climate Tech’s 2026 Yearbook",
+   "source": "Heatmap",
+   "published": "2026-12-29",
+   "dateFrom": "feed",
+   "day": "2026-12-29",
+   "gas": false,
+   "ai": true,
+   "angle": "",
+   "topic": "Power and data centers",
+   "region": "Americas",
+   "importance": 1,
+   "why": "Data center buildout drives up Big Tech's emissions, creating an attractive market for clean energy companies.",
+   "also": [],
+   "basis": "article",
+   "run": "20261229084321",
+   "rank": 0
+  },
+  {
+   "id": "d440e29f803e2f88",
+   "url": "https://www.canarymedia.com/articles/data-centers/americans-soured-on-data-centers",
+   "title": "In 2026, Americans soured on data centers and their energy demands",
+   "source": "Canary Media",
+   "published": "2026-12-28",
+   "dateFrom": "feed",
+   "day": "2026-12-29",
+   "gas": false,
+   "ai": true,
+   "angle": "",
+   "topic": "Power and data centers",
+   "region": "Americas",
+   "importance": 1,
+   "why": "Growing public backlash may influence AI buildout energy sources, as data centers are unpopular with the public.",
+   "also": [],
+   "basis": "article",
+   "run": "20261229084321",
+   "rank": 0
+  },
+  {
+   "id": "5ff44bdce45a5c1b",
+   "url": "https://www.powermag.com/ai-has-an-electricity-problem-and-ai-can-help-solve-it/",
+   "title": "AI Has an Electricity Problem and AI Can Help Solve It",
+   "source": "POWER magazine",
+   "published": "2026-12-28",
+   "dateFrom": "feed",
+   "day": "2026-12-29",
+   "gas": false,
+   "ai": true,
+   "angle": "",
+   "topic": "Technology",
+   "region": "Global",
+   "importance": 1,
+   "why": "AI's growth depends on increasing electricity supply, but AI can help optimize energy use.",
+   "also": [],
+   "basis": "article",
+   "run": "20261229084321",
+   "rank": 0
+  }
+ ]
+}
