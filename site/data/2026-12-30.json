@@ -2,6 +2,432 @@
  "runs": [
   {
    "day": "2026-12-30",
+   "at": "2026-12-30T08:00:25+00:00",
+   "by": "Llama 3.2",
+   "model": "llama3.2",
+   "read": 61,
+   "kept": 2,
+   "aside": [
+    {
+     "title": "India's tech workforce additions fall 13.5% to 257,000 in 2026: Quess Corp",
+     "url": "https://www.business-standard.com/industry/news/india-s-tech-workforce-additions-fall-13-5-to-257-000-in-2026-quess-corp-126123000338_1.html",
+     "source": "Business Standard",
+     "published": "2026-12-30",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Retail space leasing in malls, high streets drops 2% in 2026: Cushman",
+     "url": "https://www.business-standard.com/industry/news/retail-space-leasing-in-malls-high-streets-drops-2-in-2026-cushman-126123000258_1.html",
+     "source": "Business Standard",
+     "published": "2026-12-30",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Oil Prices Slip as Massive U.S. Crude Build Overshadows Houthi Attacks",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Massive-US-Crude-Build-Overshadows-Houthi-Attacks.html",
+     "source": "OilPrice.com",
+     "published": "2026-12-30",
+     "why": "About another fuel, with no mention of gas or AI."
+    },
+    {
+     "title": "India’s Oil Refiners Could Derail the Rupee’s Recovery",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Oil-Refiners-Could-Derail-the-Rupees-Recovery.html",
+     "source": "OilPrice.com",
+     "published": "2026-12-30",
+     "why": "About another fuel, with no mention of gas or AI."
+    },
+    {
+     "title": "Meta’s AI chief Alexandr Wang said humans are ‘retards’ and predicted they’ll soon become ‘obsolete’",
+     "url": "https://siliconangle.com/2026/12/29/metas-ai-chief-alexandr-wang-said-humans-are-retards-and-predicted-theyll-soon-become-obsolete/",
+     "source": "SiliconANGLE",
+     "published": "2026-12-30",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "Top Five States for Rooftop Solar Installations in 2026 [Infographics]",
+     "url": "https://www.mercomindia.com/top-five-states-for-rooftop-solar-installations-in-2026-infographics",
+     "source": "Mercom India",
+     "published": "2026-12-30",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Congress calls on top tech CEOs to testify on AI regulation",
+     "url": "https://siliconangle.com/2026/12/29/congress-calls-on-top-tech-ceos-to-testify-on-ai-regulation/",
+     "source": "SiliconANGLE",
+     "published": "2026-12-30",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "Explained: Why airfares in India are soaring this holiday season and could remain elevated through Jan 2027",
+     "url": "https://www.livemint.com/industry/explained-why-airfares-in-india-are-soaring-this-holiday-season-and-could-remain-elevated-through-jan-2027-11798591524919.html",
+     "source": "Mint, industry",
+     "published": "2026-12-30",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Daily News Wrap-Up: Lowest Standalone Storage Auctions in 2026",
+     "url": "https://www.mercomindia.com/daily-news-wrap-up-lowest-standalone-storage-auctions-in-2026",
+     "source": "Mercom India",
+     "published": "2026-12-30",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Bihar Power Regulator Caps Rooftop Solar Net Metering Capacity at 500 kW",
+     "url": "https://www.mercomindia.com/bihar-power-regulator-caps-rooftop-solar-net-metering-capacity-at-500-kw",
+     "source": "Mercom India",
+     "published": "2026-12-30",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Solar Cell Manufacturing Capacity Under ALMM-II Nears 50 GW",
+     "url": "https://www.mercomindia.com/solar-cell-manufacturing-capacity-under-almm-ii-nears-50-gw",
+     "source": "Mercom India",
+     "published": "2026-12-30",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Bengaluru-based deeptech startup Minus Zero to wind down operations after five years, announces co-founder: Here’s why",
+     "url": "https://www.livemint.com/companies/news/bengalurubased-deeptech-startup-minus-zero-to-wind-down-operations-after-five-years-announces-co-founder-here-s-why-11798601067784.html",
+     "source": "Mint, companies",
+     "published": "2026-12-30",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Air India's ₹60 crore CEO deal fits a Tata pattern: big pay, big losses at unlisted companies",
+     "url": "https://www.livemint.com/companies/tatagroupceopayfy26airindiatewoldegebremariamjlrchandrasekaran-11798533859845.html",
+     "source": "Mint, companies",
+     "published": "2026-12-30",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Meta AI chief Alexandr Wang apologizes after facing backlash over ‘We’re such retards. Humans are so stupid’ remark",
+     "url": "https://www.livemint.com/companies/news/meta-ai-chief-alexandr-wang-apologises-after-facing-backlash-over-we-are-such-retards-humans-are-stupid-remark-11798605538428.html",
+     "source": "Mint, companies",
+     "published": "2026-12-30",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "Germany Reforms Electricity Network Tariffs for Consumers and Generators",
+     "url": "https://www.mercomindia.com/germany-reforms-electricity-network-tariffs-for-consumers-and-generators",
+     "source": "Mercom India",
+     "published": "2026-12-30",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Why a hit Bollywood soundtrack usually needs box office success",
+     "url": "https://www.livemint.com/industry/media/bollywood-music-hits-film-success-content-clutter-11798526612900.html",
+     "source": "Mint, industry",
+     "published": "2026-12-30",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Kairus Energies Raises ₹24 Million to Scale Battery Technology Development",
+     "url": "https://www.mercomindia.com/kairus-energies-raises-₹24-million-battery-technology-development",
+     "source": "Mercom India",
+     "published": "2026-12-30",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Delhi-Mumbai Expressway defects, misleading credentials: Why Delhi HC backed NHAI's ban on 2 contractors",
+     "url": "https://www.livemint.com/industry/infrastructure/delhimumbai-expressway-defects-misleading-credentials-why-delhi-hc-backed-nhais-ban-on-2-contractors-11798613915898.html",
+     "source": "Mint, industry",
+     "published": "2026-12-30",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Delhi-NCR housing prices rise 12% in 2026, highest among top seven cities; new launches drop 14%",
+     "url": "https://www.livemint.com/industry/real-estate/delhincr-housing-prices-rise-12-in-2026-highest-among-top-seven-cities-new-launches-drop-14-11798611201252.html",
+     "source": "Mint, industry",
+     "published": "2026-12-30",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "FBI to investigate as Google says hacker stole software code from recently released AI models",
+     "url": "https://www.livemint.com/companies/news/fbi-to-investigate-as-google-says-hacker-stole-software-code-from-recently-released-ai-models-11798598159619.html",
+     "source": "Mint, companies",
+     "published": "2026-12-30",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "Indian state oil refiners shift bulk of dollar purchases back to open market: Report",
+     "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/indian-state-oil-refiners-shift-bulk-of-dollar-purchases-back-to-open-market-report/137158831",
+     "source": "ET EnergyWorld",
+     "published": "2026-12-30",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "ITI Invites Bids for Rooftop Solar Projects in Delhi under PM Surya Ghar",
+     "url": "https://www.mercomindia.com/iti-invites-bids-for-rooftop-solar-projects-in-delhi-under-pm-surya-ghar",
+     "source": "Mercom India",
+     "published": "2026-12-30",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Axis Communications bets on India growth amid growing demand for smart surveillance",
+     "url": "https://www.thehindubusinessline.com/companies/axis-communications-bets-on-india-growth-amid-growing-demand-for-smart-surveillance/article71869717.ece",
+     "source": "BusinessLine, companies",
+     "published": "2026-12-29",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "Global footwear brands find their stride as Indian peers stumbled in FY26",
+     "url": "https://www.livemint.com/industry/global-footwear-brands-outpace-indian-players-fy26-11798560661248.html",
+     "source": "Mint, industry",
+     "published": "2026-12-30",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Twitter India to get unutilised ITC refunds for providing marketing support to Singapore entity, rules GSTAT",
+     "url": "https://www.thehindubusinessline.com/economy/twitter-india-to-get-unutilised-itc-refunds-for-providing-marketing-support-to-singapore-entity-rules-gstat/article71871278.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-30",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Oil prices dip despite fresh Houthi strikes on Saudi energy facilities",
+     "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities/137158312",
+     "source": "ET EnergyWorld",
+     "published": "2026-12-30",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Purvah Green Power Completes Acquisition of 1.4 GW ReNew Portfolio",
+     "url": "https://www.mercomindia.com/purvah-green-power-completes-acquisition-of-1-4-gw-renew-portfolio",
+     "source": "Mercom India",
+     "published": "2026-12-30",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "What awaits India’s aviation sector in 2027? New norms, airline launches give hope amid headwinds",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/what-awaits-indias-aviation-sector-in-2027-new-norms-airline-launches-give-hope-amid-headwinds/article71871435.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-30",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Ashok Leyland completes merger of Hinduja Leyland Finance with NDL Ventures",
+     "url": "https://www.business-standard.com/companies/news/ashok-leyland-hinduja-leyland-finance-ndl-ventures-merger-nclt-126123000250_1.html",
+     "source": "Business Standard, companies",
+     "published": "2026-12-30",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Govt proposes phased green fuel blending targets for international flights",
+     "url": "https://www.business-standard.com/industry/aviation/govt-proposes-phased-green-fuel-blending-targets-for-international-flights-126123000462_1.html",
+     "source": "Business Standard, industry",
+     "published": "2026-12-30",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Funding and M&A Roundup: Entech Secures $85 Million in Syndicated Financing",
+     "url": "https://www.mercomindia.com/funding-ma-roundup-entech-secures-85-million-in-syndicated-financing",
+     "source": "Mercom India",
+     "published": "2026-12-30",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Jio Payments Bank reports cyber incident amid spate of attacks on lenders",
+     "url": "https://www.business-standard.com/companies/news/jio-financial-services-jio-payments-bank-cybersecurity-incident-third-party-vendor-system-126123000373_1.html",
+     "source": "Business Standard, industry",
+     "published": "2026-12-30",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "GIFT City’s treasury business surges 131% in a year; Bosch, AdaniConneX, NMDC among fresh entrants",
+     "url": "https://www.thehindubusinessline.com/markets/gift-citys-treasury-business-surges-131-in-a-year-bosch-adaniconnex-nmdc-among-fresh-entrants/article71871282.ece",
+     "source": "BusinessLine, companies",
+     "published": "2026-12-30",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "House panel flags India’s ‘absent’ capacity in key solar inputs, calls for new scheme",
+     "url": "https://www.thehindu.com/news/national/the-specific-concern-regarding-the-absence-of-domestic-manufacturing-capacity-in-polysilicon-and-the-limited-capacity-in-ingots-and-wafers-remains-unaddressed-the-panel-stated/article71871727.ece",
+     "source": "The Hindu, industry",
+     "published": "2026-12-30",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Pocket FM parent taps US earnings to fund AI push and global expansion",
+     "url": "https://www.business-standard.com/companies/news/pocket-fm-parent-taps-us-earnings-to-fund-ai-push-and-global-expansion-126123000006_1.html",
+     "source": "Business Standard, companies",
+     "published": "2026-12-30",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "Merger News: Ashok Leyland completes amalgamation of subsidiary Hinduja Leyland Finance with NDL Ventures",
+     "url": "https://www.livemint.com/companies/merger-news-ashok-leyland-completes-amalgamation-of-subsidiary-hinduja-leyland-finance-with-ndl-ventures-11798612690898.html",
+     "source": "Mint, companies",
+     "published": "2026-12-30",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Bay circulation to bring rain to TN as western disturbances rule over weather in north",
+     "url": "https://www.thehindubusinessline.com/economy/agri-business/bay-circulation-to-bring-rain-to-tn-as-western-disturbances-rule-over-weather-in-north/article71871508.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-30",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Honda sees rural India driving the next wave of two-wheeler demand",
+     "url": "https://www.thehindubusinessline.com/companies/honda-sees-rural-india-driving-the-next-wave-of-two-wheeler-demand/article71850349.ece",
+     "source": "BusinessLine, companies",
+     "published": "2026-12-30",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "CPWD Invites Bids for Rooftop Solar Projects in Delhi",
+     "url": "https://www.mercomindia.com/cpwd-invites-bids-for-rooftop-solar-projects-in-delhi",
+     "source": "Mercom India",
+     "published": "2026-12-30",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Cement makers eye January price hikes of up to ₹30 per bag",
+     "url": "https://www.thehindubusinessline.com/economy/cement-makers-eye-january-price-hikes-of-up-to-30-per-bag/article71871287.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-30",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Cost disadvantage threatens India’s battery manufacturing ambitions",
+     "url": "https://www.thehindubusinessline.com/economy/cost-disadvantage-threatens-indias-battery-manufacturing-ambitions/article71869546.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-30",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Mamaearth parent Honasa to take control of Fang Oral with ₹85-crore stake purchase",
+     "url": "https://www.thehindubusinessline.com/companies/mamaearth-parent-honasa-to-take-control-of-fang-oral-with-85-crore-stake-purchase/article71871807.ece",
+     "source": "BusinessLine, companies",
+     "published": "2026-12-30",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Tata Trusts dispute: Charity Commissioner asks SRTT to expand board to six, drop two perpetual members",
+     "url": "https://www.thehindu.com/business/Industry/tata-trusts-dispute-charity-commissioner-asks-srtt-to-expand-board-to-six-drop-two-perpetual-members/article71871403.ece",
+     "source": "The Hindu, industry",
+     "published": "2026-12-30",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Telangana’s water crisis forces govt to prioritise drinking needs, alternative crops",
+     "url": "https://www.thehindubusinessline.com/economy/agri-business/telanganas-water-crisis-forces-govt-to-prioritise-drinking-needs-alternative-crops/article71869197.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-30",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Juniper Green Energy inks 300 MW Hybrid PPA with SJVN",
+     "url": "https://www.thehindubusinessline.com/companies/juniper-green-energy-inks-300-mw-hybrid-ppa-with-sjvn/article71871649.ece",
+     "source": "BusinessLine, companies",
+     "published": "2026-12-30",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Oil Retreats as Stockpile Build Helps Counter Mideast Tensions",
+     "url": "https://www.energyconnects.com/news/oil/2026/december/oil-retreats-as-stockpile-surge-helps-counter-mideast-tensions/",
+     "source": "Energy Connects",
+     "published": "2026-12-30",
+     "why": "About another fuel, with no mention of gas or AI."
+    },
+    {
+     "title": "Stock markets rebound sharply in early trade amid easing crude oil prices, foreign fund inflows",
+     "url": "https://www.thehindu.com/business/Industry/stock-markets-rebound-sharply-in-early-trade-amid-easing-crude-oil-prices-foreign-fund-inflows/article71871329.ece",
+     "source": "The Hindu, industry",
+     "published": "2026-12-30",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "India’s tech workforce net additions fall 13.5% to 2.57 lakh in 2026",
+     "url": "https://www.thehindubusinessline.com/economy/indias-tech-workforce-net-additions-fall-135-to-257-lakh-in-2026/article71871677.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-30",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "Ashok Leyland completes merger of Hinduja Leyland Finance with NDL Ventures",
+     "url": "https://www.thehindubusinessline.com/companies/ashok-leyland-completes-merger-of-hinduja-leyland-finance-with-ndl-ventures/article71871406.ece",
+     "source": "BusinessLine, companies",
+     "published": "2026-12-30",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "India's growth to remain resilient in 2027, capex and exports to drive momentum, say economists",
+     "url": "https://www.thehindubusinessline.com/economy/indias-growth-to-remain-resilient-in-2027-capex-and-exports-to-drive-momentum-say-economists/article71870169.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-30",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "RoDTEP, RoSCTL export benefits set to expire on December 31, government yet to decide",
+     "url": "https://www.thehindubusinessline.com/economy/rodtep-rosctl-export-benefits-set-to-expire-on-december-31-government-yet-to-decide/article71871720.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-30",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Dixon shares trim sharp losses after HKC venture ends",
+     "url": "https://www.thehindubusinessline.com/markets/stock-markets/dixon-shares-trim-sharp-losses-after-hkc-venture-ends/article71871685.ece",
+     "source": "BusinessLine, companies",
+     "published": "2026-12-30",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "PLI-Auto, PM E-DRIVE boost Tamil Nadu’s electric mobility ecosystem",
+     "url": "https://www.thehindubusinessline.com/economy/policy/pli-auto-pm-e-drive-boost-tamil-nadus-electric-mobility-ecosystem/article71871292.ece",
+     "source": "BusinessLine, economy",
+     "published": "2026-12-30",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Vedanta targets $50 billion revenue and $20 billion profits in two years",
+     "url": "https://www.thehindubusinessline.com/companies/vedanta-targets-50-billion-revenue-and-20-billion-profits-in-two-years/article71871438.ece",
+     "source": "BusinessLine, companies",
+     "published": "2026-12-30",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Vedanta targets $50 bn revenue in 2 yrs, sharpens focus on 10 businesses",
+     "url": "https://www.business-standard.com/companies/news/vedanta-targets-50-bn-revenue-in-2-yrs-sharpens-focus-on-10-businesses-126123000408_1.html",
+     "source": "Business Standard, companies",
+     "published": "2026-12-30",
+     "why": "Not about gas or AI."
+    },
+    {
+     "title": "ONGC subsidiary approves up to $50,000 equity subscription in US arm, raises capital commitment",
+     "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/ongc-subsidiary-approves-up-to-50000-equity-subscription-in-us-arm-raises-capital-commitment/137158466",
+     "source": "ET EnergyWorld",
+     "published": "2026-12-30",
+     "why": "Not about gas or AI."
+    },
+    {
+     "title": "ONGC steps up investment in US subsidiary OVL USA to $50,000",
+     "url": "https://www.thehindubusinessline.com/companies/ongc-steps-up-investment-in-us-subsidiary-ovl-usa-to-50000/article71871220.ece",
+     "source": "BusinessLine, companies",
+     "published": "2026-12-30",
+     "why": "Not about gas or AI."
+    },
+    {
+     "title": "Turkey’s Karpowership Deploys First Power Barge in Venezuela",
+     "url": "https://www.energyconnects.com/news/oil/2026/december/turkey-s-karpowership-deploys-first-power-barge-in-venezuela/",
+     "source": "Energy Connects",
+     "published": "2026-12-30",
+     "why": "Not about gas or AI."
+    },
+    {
+     "title": "Sensex gains over 680 points, Nifty crosses 25,450 as easing crude prices lift investor sentiment",
+     "url": "https://psuwatch.com/newsupdates/market-updates/sensex-gains-over-680-points-nifty-crosses-25450-as-easing-crude-prices-lift-investor-sentiment",
+     "source": "PSU Watch",
+     "published": "2026-12-30",
+     "why": "Not about gas or AI."
+    }
+   ],
+   "failed": [],
+   "feeds": 38,
+   "unread": 0
+  },
+  {
+   "day": "2026-12-30",
    "at": "2026-12-30T01:54:50+00:00",
    "by": "Llama 3.2",
    "model": "llama3.2",
@@ -1686,6 +2112,46 @@
    "basis": "article",
    "run": "20261230070606",
    "rank": 0
+  },
+  {
+   "id": "bba0f8e7d0f47602",
+   "url": "https://www.thehindubusinessline.com/companies/tata-power-eyes-38-gw-data-centre-opportunity-pipeline-for-2027/article71871806.ece",
+   "title": "Tata Power eyes 3.8 GW+ data centre opportunity pipeline for 2027",
+   "source": "BusinessLine, companies",
+   "published": "2026-12-30",
+   "dateFrom": "feed",
+   "day": "2026-12-30",
+   "gas": false,
+   "ai": true,
+   "angle": "",
+   "topic": "Power and data centers",
+   "region": "India",
+   "importance": 1,
+   "why": "Tata Power engages with 20 operators on renewable, transmission and integrated solutions to support AI growth, under ₹15,000 crore plan.",
+   "also": [],
+   "basis": "article",
+   "run": "20261230132605",
+   "rank": 0
+  },
+  {
+   "id": "06fb8ea93c7c9f40",
+   "url": "https://www.offshore-mag.com/renewable-energy/news/55427592/aikido-technologies-to-deploy-floating-data-center-powered-by-offshore-wind",
+   "title": "Aikido Technologies to deploy floating data center powered by offshore wind",
+   "source": "Offshore Magazine",
+   "published": "2026-12-30",
+   "dateFrom": "feed",
+   "day": "2026-12-30",
+   "gas": false,
+   "ai": true,
+   "angle": "",
+   "topic": "Power and data centers",
+   "region": "Europe",
+   "importance": 1,
+   "why": "Aikido Technologies will deploy a floating data center powered by offshore wind in Norway as part of a two-year demonstration project.",
+   "also": [],
+   "basis": "article",
+   "run": "20261230132605",
+   "rank": -1
   }
  ]
 }
