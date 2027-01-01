@@ -2,6 +2,446 @@
  "runs": [
   {
    "day": "2027-01-01",
+   "at": "2027-01-01T08:25:53+00:00",
+   "by": "Llama 3.2",
+   "model": "llama3.2",
+   "read": 67,
+   "kept": 6,
+   "aside": [
+    {
+     "title": "India favours platform-led child safety over blanket social media ban",
+     "url": "https://www.business-standard.com/industry/news/india-favours-platform-led-child-safety-over-blanket-social-media-ban-127010100105_1.html",
+     "source": "Business Standard",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Force Motors posts 28 pc increase in December sales at 3,782 units",
+     "url": "https://www.business-standard.com/industry/auto/force-motors-posts-28-pc-increase-in-december-sales-at-3-782-units-127010100346_1.html",
+     "source": "Business Standard, industry",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Royal Enfield reports 46% growth in December sales to record 151,000 units",
+     "url": "https://www.business-standard.com/industry/auto/royal-enfield-reports-46-growth-in-december-sales-to-record-151-000-units-127010100347_1.html",
+     "source": "Business Standard, industry",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Skoda Auto India posts record sales of 77,172 units in 2026, up 6.2%",
+     "url": "https://www.business-standard.com/industry/auto/skoda-auto-india-posts-record-sales-of-77-172-units-in-2026-up-6-2-127010100361_1.html",
+     "source": "Business Standard, industry",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Kia India sales hit record 330,842 units in 2026, rise 18% year-on-year",
+     "url": "https://www.business-standard.com/industry/auto/kia-india-sales-hit-record-330-842-units-in-2026-rise-18-year-on-year-127010100337_1.html",
+     "source": "Business Standard, industry",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "M&M reports 28.9% growth in auto sales in December at 111,000 units",
+     "url": "https://www.business-standard.com/industry/auto/m-m-reports-29-pc-growth-in-december-sales-at-1-11-lakh-units-127010100250_1.html",
+     "source": "Business Standard, industry",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Hyundai India posts 12.7% growth in December sales; CY2026 volume up 8.7%",
+     "url": "https://www.business-standard.com/industry/auto/hyundai-india-posts-12-7-growth-in-december-sales-cy2026-volume-up-8-7-127010100225_1.html",
+     "source": "Business Standard, industry",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "SpiceJet to announce June quarter fin results on or before Jan 30",
+     "url": "https://www.business-standard.com/companies/news/spicejet-to-announce-june-quarter-fin-results-on-or-before-jan-30-127010100005_1.html",
+     "source": "Business Standard, companies",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Sensex, Nifty open 2027 lower as crude oil surges above $90; oil marketing, banking stocks decline",
+     "url": "https://psuwatch.com/newsupdates/market-updates/sensex-nifty-open-2027-lower-as-crude-oil-surges-above-90-oil-marketing-banking-stocks-decline",
+     "source": "PSU Watch",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "FCC approves Starcloud’s plan to put 88,000 AI data center satellites into orbit",
+     "url": "https://siliconangle.com/2026/12/31/the-fcc-just-approved-starclouds-plan-to-put-88000-ai-data-center-satellites-into-orbit/",
+     "source": "SiliconANGLE",
+     "published": "2027-01-01",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "ChatGPT Desktop bug sent users’ code to OpenAI servers",
+     "url": "https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/",
+     "source": "SiliconANGLE",
+     "published": "2027-01-01",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "FAA secures option to buy potential 10% stake in AI startup Air Space Intelligence",
+     "url": "https://siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence/",
+     "source": "SiliconANGLE",
+     "published": "2027-01-01",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "Regulatory resets mark India’s pursuit of insurance for all",
+     "url": "https://www.thehindu.com/business/Industry/regulatory-resets-mark-indias-pursuit-of-insurance-for-all/article71876400.ece",
+     "source": "The Hindu, industry",
+     "published": "2026-12-31",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Tata Trusts deadlock: Mumbai Charity Commissioner sets January 15 deadline to appoint three trustees",
+     "url": "https://www.livemint.com/companies/news/tata-trusts-deadlock-mumbai-charity-commissioner-sets-january-15-deadline-to-appoint-three-trustees-11798775861638.html",
+     "source": "Mint, companies",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Rupee poised for muted kickoff to 2027, 94 support tipped to draw RBI defence",
+     "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/rupee-poised-for-muted-kickoff-to-2027-94-support-tipped-to-draw-rbi-defence/137216586",
+     "source": "ET EnergyWorld",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Deep-sea fishing access pass move triggers protest in fisheries sector",
+     "url": "https://www.thehindubusinessline.com/economy/agri-business/deep-sea-fishing-access-pass-move-triggers-protest-in-fisheries-sector/article71879481.ece",
+     "source": "BusinessLine, economy",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "India's online safety framework: What could change for social media users?",
+     "url": "https://www.business-standard.com/industry/news/india-s-online-safety-framework-what-could-change-for-social-media-users-127010100253_1.html",
+     "source": "Business Standard",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Tea trade seeks return to NUSUMIT platform amid glitches in new auction system",
+     "url": "https://www.thehindubusinessline.com/economy/agri-business/tea-trade-seeks-return-to-nusumit-platform-amid-glitches-in-new-auction-system/article71879317.ece",
+     "source": "BusinessLine, economy",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "CAZRI’s climate-resilient moth bean varieties beat 38-day dry spell in Thar Desert",
+     "url": "https://www.thehindubusinessline.com/economy/agri-business/cazris-climate-resilient-moth-bean-varieties-beat-38-day-dry-spell-in-thar-desert/article71879374.ece",
+     "source": "BusinessLine, economy",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "RVNL edges up, but stays near 52-week low",
+     "url": "https://www.thehindubusinessline.com/markets/stock-markets/rvnl-edges-up-but-stays-near-52-week-low/article71879470.ece",
+     "source": "BusinessLine, companies",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "'Setbacks charge very high fees': Anand Mahindra praises Minus Zero founder's candid account of shutting down startup",
+     "url": "https://www.livemint.com/companies/people/setbacks-charge-very-high-fees-anand-mahindra-praises-minus-zero-founders-candid-account-of-shutting-down-startup-11798780686871.html",
+     "source": "Mint, companies",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Bank of Maharashtra glitch leaves govt staff with zero account balances",
+     "url": "https://www.business-standard.com/industry/banking/bank-of-maharashtra-glitch-leaves-govt-staff-with-zero-account-balances-127010100423_1.html",
+     "source": "Business Standard, industry",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Crude oil prices retreat from highs, India's fuel price relief hinges on 2027 outlook",
+     "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/crude-oil-prices-retreat-from-highs-indias-fuel-price-relief-hinges-on-2027-outlook/137216774",
+     "source": "ET EnergyWorld",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Zepto raises ₹444 crore from existing backers in pre-IPO round, listing remains elusive",
+     "url": "https://www.livemint.com/companies/zepto-raises-444-crore-from-existing-backers-in-pre-ipo-round-listing-remains-elusive-11798778770354.html",
+     "source": "Mint, companies",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "India's steel demand to grow 7% in 2027, outpace production growth: BigMint",
+     "url": "https://www.thehindubusinessline.com/economy/indias-steel-demand-to-grow-7-in-2027-outpace-production-growth-bigmint/article71879188.ece",
+     "source": "BusinessLine, economy",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Royal Enfield December sales grow 46% to 1.51 lakh units",
+     "url": "https://www.thehindubusinessline.com/companies/royal-enfield-december-sales-grow-46-to-151-lakh-units/article71879419.ece",
+     "source": "BusinessLine, companies",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Escorts Kubota's December tractor sales decline 16.5% to 6,324 units",
+     "url": "https://www.thehindubusinessline.com/economy/agri-business/escorts-kubotas-december-tractor-sales-decline-165-to-6324-units/article71879276.ece",
+     "source": "BusinessLine, economy",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Audi India retails 4,136 units in 2026, eyes next phase of growth with new launches",
+     "url": "https://www.thehindubusinessline.com/companies/audi-india-retails-4136-units-in-2026-eyes-next-phase-of-growth-with-new-launches/article71879513.ece",
+     "source": "BusinessLine, companies",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "USA Crude Oil Stocks Rise 5MM Barrels Week on Week",
+     "url": "https://www.rigzone.com/news/usa_crude_oil_stocks_rise_5mm_barrels_week_on_week-01-jan-2027-185442-article/",
+     "source": "Rigzone",
+     "published": "2027-01-01",
+     "why": "About another fuel, with no mention of gas or AI."
+    },
+    {
+     "title": "Epiq Capital to launch $225 million third fund later this year",
+     "url": "https://www.livemint.com/companies/epiq-capital-rishi-navani-chinmay-katdare-indian-startups-venture-capital-growth-equity-lenskart-zepto-giva-ai-11798771730059.html",
+     "source": "Mint, companies",
+     "published": "2027-01-01",
+     "why": "AI news with no link to energy."
+    },
+    {
+     "title": "Gross GST collection rises 24% to ₹2.16 lakh crore in December 2026",
+     "url": "https://www.thehindubusinessline.com/economy/gross-gst-collection-rises-24-to-over-216-lakh-crore/article71879363.ece",
+     "source": "BusinessLine, economy",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "India’s growth seen moderating to 7% in 2027; inflation may ease to 4.5-5%",
+     "url": "https://www.thehindubusinessline.com/economy/indias-growth-seen-moderating-to-7-in-2027-inflation-may-ease-to-45-5/article71878868.ece",
+     "source": "BusinessLine, economy",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Two Indian seafarers missing after projectile hits VLCC MT AL FAYA near Strait of Hormuz",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/two-indian-seafarers-missing-after-projectile-hits-vlcc-mt-al-faya-near-strait-of-hormuz/article71879113.ece",
+     "source": "BusinessLine, economy",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "M&M reports 29% growth in December sales at 1.11 lakh units",
+     "url": "https://www.thehindubusinessline.com/companies/mm-reports-29-growth-in-december-sales-at-111-lakh-units/article71879274.ece",
+     "source": "BusinessLine, companies",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+     "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+     "source": "CNBC energy",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Emerging Stocks Clutch Fourth Year of Gains as Oil Heralds Risk",
+     "url": "https://www.energyconnects.com/news/oil/2026/december/emerging-stocks-clutch-fourth-year-of-gains-as-oil-heralds-risk/",
+     "source": "Energy Connects",
+     "published": "2027-01-01",
+     "why": "About another fuel, with no mention of gas or AI."
+    },
+    {
+     "title": "Hyundai, Kia, Force Motors mark record growth in CY2026",
+     "url": "https://www.thehindubusinessline.com/companies/hyundai-kia-force-motors-mark-record-growth-in-cy2026/article71879041.ece",
+     "source": "BusinessLine, economy",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "TotalEnergies to invest another ₹1,550 crore in JV with Adani Green",
+     "url": "https://www.thehindubusinessline.com/companies/totalenergies-to-invest-another-1550-crore-in-jv-with-adani-green/article71879319.ece",
+     "source": "BusinessLine, companies",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+     "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+     "source": "CNBC energy",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Cotton import duty waiver extension a New Year gift for textile industry; offers relief ahead of FTAs",
+     "url": "https://www.thehindubusinessline.com/economy/cotton-import-duty-waiver-extension-a-new-year-gift-for-textile-industry-offers-relief-ahead-of-ftas/article71878931.ece",
+     "source": "BusinessLine, economy",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Meesho shares hit record high on earnings hopes",
+     "url": "https://www.thehindubusinessline.com/markets/stock-markets/meesho-shares-hit-record-high-on-earnings-hopes/article71879395.ece",
+     "source": "BusinessLine, companies",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "SpiceJet to announce June quarter financial results on or before Jan 30",
+     "url": "https://www.thehindu.com/business/Industry/spicejet-to-announce-june-quarter-financial-results-on-or-before-jan-30/article71879088.ece",
+     "source": "The Hindu, industry",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Skoda Auto India posts record sales of 77,172 units in 2026, registers 6.2% growth",
+     "url": "https://www.thehindubusinessline.com/companies/skoda-auto-india-posts-record-sales-of-77172-units-in-2026-registers-62-growth/article71879449.ece",
+     "source": "BusinessLine, companies",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "RBI ramps up cybersecurity efforts to shield banks from rising cyberattacks",
+     "url": "https://www.business-standard.com/industry/banking/rbi-ramps-up-cybersecurity-efforts-to-shield-banks-from-rising-cyberattacks-127010100314_1.html",
+     "source": "Business Standard, industry",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Rice exporters urge Centre to extend RoDTEP scheme through FY28",
+     "url": "https://www.thehindubusinessline.com/economy/agri-business/rice-exporters-urge-centre-to-extend-rodtep-scheme-through-fy28/article71879399.ece",
+     "source": "BusinessLine, economy",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "New Delhi to host 2-day Global Spice Summit from February 3",
+     "url": "https://www.thehindubusinessline.com/economy/agri-business/new-delhi-to-host-2-day-global-spice-summit-from-february-3/article71879425.ece",
+     "source": "BusinessLine, economy",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Steelmakers set for stronger earnings recovery in 2027 as domestic demand, import curbs support prices: Report",
+     "url": "https://www.thehindubusinessline.com/economy/steelmakers-set-for-stronger-earnings-recovery-in-2027-as-domestic-demand-import-curbs-support-prices-report/article71879116.ece",
+     "source": "BusinessLine, economy",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "SpiceJet to announce Q1 results by January 30",
+     "url": "https://www.thehindubusinessline.com/companies/spicejet-to-announce-q1-results-by-january-30/article71878934.ece",
+     "source": "BusinessLine, economy",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "BSE shares rise as new fees kick in",
+     "url": "https://www.thehindubusinessline.com/markets/stock-markets/bse-shares-rise-as-new-fees-kick-in/article71879509.ece",
+     "source": "BusinessLine, companies",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "JSW MG reports 54% growth in December sales",
+     "url": "https://www.thehindubusinessline.com/companies/jsw-mg-reports-54-growth-in-december-sales/article71879482.ece",
+     "source": "BusinessLine, companies",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "India's FY27 fiscal deficit may overshoot budget target by 0.3% of GDP: Report",
+     "url": "https://www.thehindubusinessline.com/economy/indias-fy27-fiscal-deficit-may-overshoot-budget-target-by-03-of-gdp-report/article71879008.ece",
+     "source": "BusinessLine, economy",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Swelect Energy Systems commissions a 5MW solar plant at Davanagere",
+     "url": "https://www.thehindubusinessline.com/companies/swelect-energy-systems-commissions-a-5mw-solar-plant-at-davanagere/article71879505.ece",
+     "source": "BusinessLine, companies",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Budget FY28 may skip broad tariff overhaul, stick to input duty cuts",
+     "url": "https://www.thehindubusinessline.com/economy/budget-fy28-may-skip-broad-tariff-overhaul-stick-to-input-duty-cuts/article71879473.ece",
+     "source": "BusinessLine, economy",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Reddit India arm reports over ₹10 crore revenue in first year of operations, loss narrows",
+     "url": "https://www.livemint.com/industry/media/reddit-india-arm-reports-10-crore-revenue-first-year-operations-loss-narrows-11798724298850.html",
+     "source": "Mint, industry",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Today’s Gold Rate in India January 1: Gold prices down in Delhi, Mumbai, Kolkata, Chennai, Bengaluru",
+     "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-january-1-2027/article71879521.ece",
+     "source": "BusinessLine, commodities",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Today’s Gold Rate in India January 1: Gold prices down in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur",
+     "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-january-1-2027/article71879522.ece",
+     "source": "BusinessLine, commodities",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "FinMin notifies GST amendment laws",
+     "url": "https://www.thehindubusinessline.com/economy/finmin-notifies-gst-amendment-laws/article71879014.ece",
+     "source": "BusinessLine, economy",
+     "published": "2027-01-01",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Oil regulator proposes separate bourse for fuel oil, naphtha, bitumen, pet coke and base oils",
+     "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/oil-regulator-proposes-separate-bourse-for-fuel-oil-naphtha-bitumen-pet-coke-and-base-oils/137216462",
+     "source": "ET EnergyWorld",
+     "published": "2027-01-01",
+     "why": "Not about gas or AI."
+    },
+    {
+     "title": "TotalEnergies to invest another $166 million in JV with Adani Green Energy",
+     "url": "https://www.business-standard.com/companies/news/totalenergies-to-invest-another-166-million-in-jv-with-adani-green-energy-127010100294_1.html",
+     "source": "Business Standard, companies",
+     "published": "2027-01-01",
+     "why": "Not about gas or AI."
+    },
+    {
+     "title": "Could we fix the climate crisis by 2050? This is what it would take",
+     "url": "https://www.theguardian.com/environment/2027/jan/01/could-we-fix-the-climate-crisis-by-2050-what-it-would-take",
+     "source": "The Guardian, gas",
+     "published": "2027-01-01",
+     "why": "Not about gas or AI."
+    },
+    {
+     "title": "India brings 255 iron and steel entities under carbon credit trading scheme",
+     "url": "https://www.thehindubusinessline.com/economy/policy/india-brings-255-iron-and-steel-entities-under-carbon-credit-trading-scheme/article71879446.ece",
+     "source": "BusinessLine, economy",
+     "published": "2027-01-01",
+     "why": "Not about gas or AI."
+    }
+   ],
+   "failed": [],
+   "feeds": 38,
+   "unread": 0
+  },
+  {
+   "day": "2027-01-01",
    "at": "2027-01-01T01:49:07+00:00",
    "by": "Llama 3.2",
    "model": "llama3.2",
@@ -1512,6 +1952,126 @@
    "basis": "article",
    "run": "20270101070950",
    "rank": 1
+  },
+  {
+   "id": "845611ba2909e7c5",
+   "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/petronet-lng-extends-force-majeure-notices-to-gail-iocl-and-bpcl-amid-qatar-supply-disruptions/137216622",
+   "title": "Petronet LNG extends force majeure notices to GAIL, IOCL and BPCL amid Qatar supply disruptions",
+   "source": "ET EnergyWorld",
+   "published": "2027-01-01",
+   "dateFrom": "feed",
+   "day": "2027-01-01",
+   "gas": true,
+   "ai": false,
+   "angle": "",
+   "topic": "LNG",
+   "region": "India",
+   "importance": 2,
+   "why": "Petronet LNG extends force majeure notices to several Indian gas companies due to Qatar supply disruptions.",
+   "also": [],
+   "basis": "feed",
+   "run": "20270101135209",
+   "rank": 7
+  },
+  {
+   "id": "d92e41c7fe5d7fea",
+   "url": "https://www.business-standard.com/companies/news/petronet-renews-force-majeure-on-lng-supplies-as-qatar-disruption-persists-126123100681_1.html",
+   "title": "Petronet renews force majeure on LNG supplies as Qatar disruption persists",
+   "source": "Business Standard, companies",
+   "published": "2027-01-01",
+   "dateFrom": "feed",
+   "day": "2027-01-01",
+   "gas": true,
+   "ai": false,
+   "angle": "",
+   "topic": "LNG",
+   "region": "India",
+   "importance": 2,
+   "why": "Petronet LNG renews force majeure on gas supplies due to QatarEnergy's cargo-loading disruptions lasting through December 31.",
+   "also": [],
+   "basis": "feed",
+   "run": "20270101135209",
+   "rank": 7
+  },
+  {
+   "id": "96f84828404ad01b",
+   "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/aviation-turbine-fuel-prices-cut-for-second-straight-month-lpg-rates-unchanged/137217458",
+   "title": "Aviation turbine fuel prices cut for second straight month; LPG rates unchanged",
+   "source": "ET EnergyWorld",
+   "published": "2027-01-01",
+   "dateFrom": "feed",
+   "day": "2027-01-01",
+   "gas": true,
+   "ai": false,
+   "angle": "",
+   "topic": "Power and data centers",
+   "region": "India",
+   "importance": 2,
+   "why": "Aviation turbine fuel prices cut for second straight month, easing airline costs",
+   "also": [],
+   "basis": "feed",
+   "run": "20270101135209",
+   "rank": 6
+  },
+  {
+   "id": "166ae3af46f7edba",
+   "url": "https://www.thehindubusinessline.com/economy/atf-price-cut-by-1968-per-litre-no-change-in-lpg-rates/article71878866.ece",
+   "title": "ATF price cut by ₹19.68 per litre; no change in LPG rates",
+   "source": "BusinessLine, economy",
+   "published": "2027-01-01",
+   "dateFrom": "feed",
+   "day": "2027-01-01",
+   "gas": true,
+   "ai": false,
+   "angle": "",
+   "topic": "Prices and storage",
+   "region": "India",
+   "importance": 2,
+   "why": "ATF prices reduced by ₹19.68 per litre, no change in LPG rates",
+   "also": [],
+   "basis": "feed",
+   "run": "20270101135209",
+   "rank": 6
+  },
+  {
+   "id": "9d6e246c38085f04",
+   "url": "https://www.thehindu.com/business/Industry/cgds-to-pay-750-penalty-for-every-domestic-piped-gas-connection-short-of-stipulated-target/article71879191.ece",
+   "title": "CGDs to pay ₹750 penalty for every domestic piped gas connection short of stipulated target",
+   "source": "The Hindu, industry",
+   "published": "2027-01-01",
+   "dateFrom": "feed",
+   "day": "2027-01-01",
+   "gas": true,
+   "ai": false,
+   "angle": "",
+   "topic": "Pipelines and networks",
+   "region": "India",
+   "importance": 2,
+   "why": "CGDs will pay ₹750 penalty for every domestic piped gas connection short of the stipulated target of 1.8 crore households.",
+   "also": [],
+   "basis": "feed",
+   "run": "20270101135209",
+   "rank": 5
+  },
+  {
+   "id": "e2dde922a8e1a04e",
+   "url": "https://www.rigzone.com/news/wire/china_lng_imports_set_for_8year_low-01-jan-2027-185450-article/",
+   "title": "China LNG Imports Set For 8-Year Low",
+   "source": "Rigzone",
+   "published": "2027-01-01",
+   "dateFrom": "feed",
+   "day": "2027-01-01",
+   "gas": true,
+   "ai": false,
+   "angle": "",
+   "topic": "LNG",
+   "region": "Asia-Pacific",
+   "importance": 1,
+   "why": "Chinese liquefied natural gas imports are poised to fall to the lowest in eight years.",
+   "also": [],
+   "basis": "feed",
+   "run": "20270101135209",
+   "rank": 3
   }
  ]
 }
