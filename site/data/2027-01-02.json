@@ -2,6 +2,133 @@
  "runs": [
   {
    "day": "2027-01-02",
+   "at": "2027-01-02T07:46:58+00:00",
+   "by": "Llama 3.2",
+   "model": "llama3.2",
+   "read": 17,
+   "kept": 1,
+   "aside": [
+    {
+     "title": "West Asia situation disrupts Air India, IndiGo international flights",
+     "url": "https://www.business-standard.com/industry/aviation/west-asia-situation-disrupts-air-india-indigo-international-flights-127010200161_1.html",
+     "source": "Business Standard, industry",
+     "published": "2027-01-02",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "PC Jeweller raises ₹468 crore through QIP, plans to expand business",
+     "url": "https://www.business-standard.com/companies/news/pc-jeweller-raises-468-crore-through-qip-plans-to-expand-business-127010200220_1.html",
+     "source": "Business Standard, companies",
+     "published": "2027-01-02",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Why is the GI amendment Bill in focus amid EU trade talks | Explained",
+     "url": "https://www.thehindu.com/business/why-is-the-gi-amendment-bill-in-focus-amid-eu-trade-talks/article71882646.ece",
+     "source": "The Hindu, industry",
+     "published": "2027-01-02",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Merger News: ACC-Ambuja Cements amalgamation becomes effective; check share swap ratio, record date",
+     "url": "https://www.livemint.com/companies/merger-news-acc-ambuja-cements-amalgamation-becomes-effective-check-share-swap-ratio-record-date-11798865708540.html",
+     "source": "Mint, companies",
+     "published": "2027-01-02",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Cash-strapped SpiceJet delays June quarterly results to January 30 amid mounting challenges",
+     "url": "https://www.livemint.com/companies/news/cashstrapped-spicejet-delays-june-quarterly-results-to-january-30-amid-mounting-challenges-11798856723186.html",
+     "source": "Mint, companies",
+     "published": "2027-01-02",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Beyond MSP and subsidies: Making Indian agriculture genuinely profitable",
+     "url": "https://www.thehindubusinessline.com/economy/agri-business/beyond-msp-and-subsidies-making-indian-agriculture-genuinely-profitable/article71880305.ece",
+     "source": "BusinessLine, economy",
+     "published": "2027-01-02",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Cupid says FY27 revenue could exceed ₹880 crore guidance, PAT to beat ₹275 crore target",
+     "url": "https://www.livemint.com/companies/news/cupid-says-fy27-revenue-could-exceed-880-crore-guidance-pat-to-beat-275-crore-target-11798851944549.html",
+     "source": "Mint, companies",
+     "published": "2027-01-02",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "US strikes on Iran disrupts flights, Air India warns of delays and cancellations",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/us-strikes-on-iran-disrupts-flights-air-india-warns-of-delays-and-cancellations/article71882567.ece",
+     "source": "BusinessLine, economy",
+     "published": "2027-01-02",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Dubai airport says some flights are delayed or cancelled",
+     "url": "https://www.thehindubusinessline.com/news/world/dubai-airport-says-some-flights-are-delayed-or-cancelled/article71882655.ece",
+     "source": "BusinessLine, economy",
+     "published": "2027-01-02",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Greater Noida Authority received 17,000 crore worth of investments in 2026, says official",
+     "url": "https://www.livemint.com/industry/infrastructure/greater-noida-authority-received-17-000-crore-worth-of-investments-in-2026-says-official-11798860124444.html",
+     "source": "Mint, industry",
+     "published": "2027-01-02",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Air India CEO Tewolde Gebremariam admits ‘much to accomplish’ on customer experience | What you can expect in 2027",
+     "url": "https://www.livemint.com/companies/people/air-india-ceo-tewolde-gebremariam-admits-much-to-accomplish-on-customer-experience-what-you-can-expect-in-2027-11798872849190.html",
+     "source": "Mint, companies",
+     "published": "2027-01-02",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "BYD logs weakest sales growth in 6 years as China EV price war intensifies, overseas expansion slows",
+     "url": "https://www.livemint.com/companies/news/byd-logs-weakest-sales-growth-in-6-years-as-china-ev-price-war-intensifies-overseas-expansion-slows-11798858131955.html",
+     "source": "Mint, companies",
+     "published": "2027-01-02",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Mumbai brothers eye ₹1,000 crore revenue, IPO by expanding their fashion business that has stayed profitable every year",
+     "url": "https://www.livemint.com/companies/mumbai-brothers-eye-1-000-crore-revenue-ipo-by-expanding-their-fashion-business-that-has-stayed-profitable-every-year-11798859103169.html",
+     "source": "Mint, companies",
+     "published": "2027-01-02",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Iran bans oil tanker loading at Persian Gulf terminals, threatens strikes",
+     "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/iran-bans-oil-tanker-loading-at-persian-gulf-terminals-threatens-strikes/137241754",
+     "source": "ET EnergyWorld",
+     "published": "2027-01-02",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "Prime Ministers of Ireland, Armenia among global leaders expected at Vibrant Gujarat Summit 2027",
+     "url": "https://www.thehindubusinessline.com/economy/prime-ministers-of-ireland-armenia-among-global-leaders-expected-at-vibrant-gujarat-summit-2027/article71882651.ece",
+     "source": "BusinessLine, economy",
+     "published": "2027-01-02",
+     "why": "No mention of gas or AI."
+    },
+    {
+     "title": "India brings windfall tax on diesel exports down to nil",
+     "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/india-brings-windfall-tax-on-diesel-exports-down-to-nil/137237455",
+     "source": "ET EnergyWorld",
+     "published": "2027-01-02",
+     "why": "No mention of gas or AI."
+    }
+   ],
+   "failed": [
+    "PSU Watch: no stories in the feed"
+   ],
+   "feeds": 38,
+   "unread": 0
+  },
+  {
+   "day": "2027-01-02",
    "at": "2027-01-02T01:44:14+00:00",
    "by": "Llama 3.2",
    "model": "llama3.2",
@@ -919,6 +1046,26 @@
    ],
    "basis": "article",
    "run": "20270102070833",
+   "rank": 3
+  },
+  {
+   "id": "5ce30eee5d94ef20",
+   "url": "https://www.energyconnects.com/news/oil/2026/december/exxon-said-to-pick-oil-veteran-tucker-to-lead-gas-power-trading/",
+   "title": "Exxon Said to Pick Oil Veteran Tucker to Lead Gas, Power Trading",
+   "source": "Energy Connects",
+   "published": "2026-12-31",
+   "dateFrom": "feed",
+   "day": "2027-01-02",
+   "gas": true,
+   "ai": false,
+   "angle": "",
+   "topic": "Companies and deals",
+   "region": "Global",
+   "importance": 1,
+   "why": "ExxonMobil Holdings Corp. names Matt Tucker as global head of natural gas and power trading to boost revenue and tackle high attrition.",
+   "also": [],
+   "basis": "feed",
+   "run": "20270102131629",
    "rank": 3
   }
  ]
